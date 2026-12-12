@@ -1,0 +1,3360 @@
+{
+  "no-preference": {
+    "before": [
+      {
+        "slug": "eniac",
+        "width": 595.59,
+        "grow": "44",
+        "inlineGrow": "44",
+        "inlineSize": "",
+        "selected": true,
+        "art": 1,
+        "title": 1,
+        "compact": 0,
+        "copy": 1
+      },
+      {
+        "slug": "bleu",
+        "width": 189.52,
+        "grow": "14",
+        "inlineGrow": "14",
+        "inlineSize": "",
+        "selected": false,
+        "art": 0,
+        "title": 0,
+        "compact": 1,
+        "copy": 0
+      },
+      {
+        "slug": "internship",
+        "width": 189.52,
+        "grow": "14",
+        "inlineGrow": "14",
+        "inlineSize": "",
+        "selected": false,
+        "art": 0,
+        "title": 0,
+        "compact": 1,
+        "copy": 0
+      },
+      {
+        "slug": "web-development",
+        "width": 189.52,
+        "grow": "14",
+        "inlineGrow": "14",
+        "inlineSize": "",
+        "selected": false,
+        "art": 0,
+        "title": 0,
+        "compact": 1,
+        "copy": 0
+      },
+      {
+        "slug": "erasmus",
+        "width": 189.52,
+        "grow": "14",
+        "inlineGrow": "14",
+        "inlineSize": "",
+        "selected": false,
+        "art": 0,
+        "title": 0,
+        "compact": 1,
+        "copy": 0
+      }
+    ],
+    "samples": [
+      {
+        "time": 0,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "bleu",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 55,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": false,
+            "art": 1,
+            "title": 0.763559,
+            "compact": 0,
+            "copy": 0.781364
+          },
+          {
+            "slug": "bleu",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0,
+            "title": 0,
+            "compact": 0.852715,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 103,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": false,
+            "art": 1,
+            "title": 0.763559,
+            "compact": 0,
+            "copy": 0.781364
+          },
+          {
+            "slug": "bleu",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0,
+            "title": 0,
+            "compact": 0.852715,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 152,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": false,
+            "art": 1,
+            "title": 0.763559,
+            "compact": 0,
+            "copy": 0.781364
+          },
+          {
+            "slug": "bleu",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0,
+            "title": 0,
+            "compact": 0.852715,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 201,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": false,
+            "art": 1,
+            "title": 0.763559,
+            "compact": 0,
+            "copy": 0.781364
+          },
+          {
+            "slug": "bleu",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0,
+            "title": 0,
+            "compact": 0.852715,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 268,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 568.03,
+            "grow": "41.9629",
+            "inlineGrow": "41.9629",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.919093,
+            "title": 0,
+            "compact": 0,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 217.08,
+            "grow": "16.0371",
+            "inlineGrow": "16.0371",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.080907,
+            "title": 0,
+            "compact": 0.001344,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 302,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 563.97,
+            "grow": "41.6634",
+            "inlineGrow": "41.6634",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.906908,
+            "title": 0,
+            "compact": 0,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 221.14,
+            "grow": "16.3366",
+            "inlineGrow": "16.3366",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.093092,
+            "title": 0,
+            "compact": 0.000499,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 353,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 515.33,
+            "grow": "38.07",
+            "inlineGrow": "38.07",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.768236,
+            "title": 0,
+            "compact": 0.411665,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 269.78,
+            "grow": "19.93",
+            "inlineGrow": "19.93",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.231764,
+            "title": 0.159466,
+            "compact": 0,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 401,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 454.55,
+            "grow": "33.5801",
+            "inlineGrow": "33.5801",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.608444,
+            "title": 0,
+            "compact": 0.709792,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 330.56,
+            "grow": "24.4199",
+            "inlineGrow": "24.4199",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.391556,
+            "title": 0.525417,
+            "compact": 0,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 464,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 353.67,
+            "grow": "26.1271",
+            "inlineGrow": "26.1271",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.373375,
+            "title": 0,
+            "compact": 0.903537,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 431.44,
+            "grow": "31.8729",
+            "inlineGrow": "31.8729",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.626625,
+            "title": 0.783025,
+            "compact": 0,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 506,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 297.56,
+            "grow": "21.9829",
+            "inlineGrow": "21.9829",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.247743,
+            "title": 0,
+            "compact": 0.96702,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 487.55,
+            "grow": "36.0171",
+            "inlineGrow": "36.0171",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.752257,
+            "title": 0.884871,
+            "compact": 0,
+            "copy": 0.193645
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 559,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 246.98,
+            "grow": "18.246",
+            "inlineGrow": "18.246",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.129652,
+            "title": 0,
+            "compact": 0.997376,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 538.13,
+            "grow": "39.754",
+            "inlineGrow": "39.754",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.870348,
+            "title": 0.958994,
+            "compact": 0,
+            "copy": 0.497783
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 606,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 217.08,
+            "grow": "16.0371",
+            "inlineGrow": "16.0371",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.057735,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 568.03,
+            "grow": "41.9629",
+            "inlineGrow": "41.9629",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.942265,
+            "title": 0.989514,
+            "compact": 0,
+            "copy": 0.710489
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 663,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 201.39,
+            "grow": "14.8772",
+            "inlineGrow": "14.8772",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.020519,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 583.72,
+            "grow": "43.1228",
+            "inlineGrow": "43.1228",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.979481,
+            "title": 0.998479,
+            "compact": 0,
+            "copy": 0.846098
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 707,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 193.39,
+            "grow": "14.2865",
+            "inlineGrow": "14.2865",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.003829,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 591.72,
+            "grow": "43.7135",
+            "inlineGrow": "43.7135",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.996171,
+            "title": 0.999976,
+            "compact": 0,
+            "copy": 0.933507
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 757,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 190.27,
+            "grow": "14.0559",
+            "inlineGrow": "14.0559",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0.000041,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 594.84,
+            "grow": "43.9441",
+            "inlineGrow": "43.9441",
+            "inlineSize": "",
+            "selected": true,
+            "art": 0.999959,
+            "title": 1,
+            "compact": 0,
+            "copy": 0.980485
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 819,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.53,
+            "grow": "14.0021",
+            "inlineGrow": "14.0021",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.58,
+            "grow": "43.9979",
+            "inlineGrow": "43.9979",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 0.998359
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 853,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 0.999996
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 901,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 951,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 1001,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 1052,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 1103,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      }
+    ],
+    "frames": [
+      -3,
+      8,
+      8,
+      9,
+      8,
+      225,
+      17,
+      33,
+      33,
+      33,
+      17,
+      25,
+      17,
+      17,
+      25,
+      17,
+      25,
+      25,
+      25,
+      25,
+      33,
+      17,
+      33,
+      25,
+      17,
+      17,
+      17,
+      17,
+      17,
+      25,
+      8,
+      8,
+      25,
+      8,
+      8,
+      9,
+      8,
+      9,
+      8,
+      8,
+      9,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "events": [
+      {
+        "time": 0,
+        "slug": "bleu",
+        "x": 725.6099853515625,
+        "type": "pointerover"
+      },
+      {
+        "time": 3,
+        "slug": "bleu",
+        "x": 725.6099853515625,
+        "type": "pointermove"
+      },
+      {
+        "time": 13,
+        "slug": "bleu",
+        "type": "selection"
+      }
+    ],
+    "reduced": false,
+    "errors": []
+  },
+  "reduce": {
+    "before": [
+      {
+        "slug": "eniac",
+        "width": 595.59,
+        "grow": "44",
+        "inlineGrow": "44",
+        "inlineSize": "",
+        "selected": true,
+        "art": 1,
+        "title": 1,
+        "compact": 0,
+        "copy": 1
+      },
+      {
+        "slug": "bleu",
+        "width": 189.52,
+        "grow": "14",
+        "inlineGrow": "14",
+        "inlineSize": "",
+        "selected": false,
+        "art": 0,
+        "title": 0,
+        "compact": 1,
+        "copy": 0
+      },
+      {
+        "slug": "internship",
+        "width": 189.52,
+        "grow": "14",
+        "inlineGrow": "14",
+        "inlineSize": "",
+        "selected": false,
+        "art": 0,
+        "title": 0,
+        "compact": 1,
+        "copy": 0
+      },
+      {
+        "slug": "web-development",
+        "width": 189.52,
+        "grow": "14",
+        "inlineGrow": "14",
+        "inlineSize": "",
+        "selected": false,
+        "art": 0,
+        "title": 0,
+        "compact": 1,
+        "copy": 0
+      },
+      {
+        "slug": "erasmus",
+        "width": 189.52,
+        "grow": "14",
+        "inlineGrow": "14",
+        "inlineSize": "",
+        "selected": false,
+        "art": 0,
+        "title": 0,
+        "compact": 1,
+        "copy": 0
+      }
+    ],
+    "samples": [
+      {
+        "time": 0,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "bleu",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 54,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 107,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 157,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 204,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 257,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 306,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 354,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 401,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 451,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 507,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 556,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 606,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 657,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 701,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 756,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 807,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 856,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 902,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 952,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 1007,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 1056,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      },
+      {
+        "time": 1103,
+        "panels": [
+          {
+            "slug": "eniac",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "bleu",
+            "width": 595.59,
+            "grow": "44",
+            "inlineGrow": "44",
+            "inlineSize": "",
+            "selected": true,
+            "art": 1,
+            "title": 1,
+            "compact": 0,
+            "copy": 1
+          },
+          {
+            "slug": "internship",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "web-development",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          },
+          {
+            "slug": "erasmus",
+            "width": 189.52,
+            "grow": "14",
+            "inlineGrow": "14",
+            "inlineSize": "",
+            "selected": false,
+            "art": 0,
+            "title": 0,
+            "compact": 1,
+            "copy": 0
+          }
+        ]
+      }
+    ],
+    "frames": [
+      -2,
+      8,
+      17,
+      8,
+      8,
+      17,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      9,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      9,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      9,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      9,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      9,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      9,
+      9,
+      8,
+      8,
+      9,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "events": [
+      {
+        "time": 0,
+        "slug": "bleu",
+        "x": 725.6099853515625,
+        "type": "pointerover"
+      },
+      {
+        "time": 3,
+        "slug": "bleu",
+        "x": 725.6099853515625,
+        "type": "pointermove"
+      },
+      {
+        "time": 22,
+        "slug": "bleu",
+        "type": "selection"
+      }
+    ],
+    "reduced": true,
+    "errors": []
+  }
+}
