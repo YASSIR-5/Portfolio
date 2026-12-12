@@ -1,95 +1,140 @@
 "use client";
 
-import { useState } from "react";
-import { CheckCircle2, ShieldX } from "lucide-react";
-import { copy } from "@/content/site";
-import { packetCases, reportChecks, vlans } from "@/content/network";
+import { ArrowUpRight } from "lucide-react";
+import { useRef } from "react";
+import { ShowcaseBack, ShowcaseCue, ShowcaseProjects } from "@/components/ProjectShowcaseNav";
+import { projectTransitionRules } from "@/components/project-return";
 import { useLanguage } from "@/components/SiteShell";
-import { NextProject, ProjectHero, ScrollScene } from "@/components/ProjectLayout";
-import { NetworkTopology } from "@/components/NetworkTopology";
-import { MediaLightbox, type MediaItem } from "@/components/MediaLightbox";
+import { useShowcaseMotion } from "@/components/useShowcaseMotion";
+import { copy } from "@/content/site";
+import "./internship.css";
 
 const media = "/media/internship/";
-const figures: MediaItem[] = [
-  { image: media + "topology.webp", alt: copy("Topologie d’origine", "Original topology"), caption: copy("Rapport final, p. 13", "Final report, p. 13") },
-  { image: media + "switch.webp", alt: copy("Configuration du switch et du trunk", "Switch and trunk configuration"), caption: copy("Rapport final, p. 15", "Final report, p. 15") },
-  { image: media + "router.webp", alt: copy("Interfaces du routeur", "Router interfaces"), caption: copy("Rapport final, p. 16", "Final report, p. 16") },
-  ...["admin", "cctv", "reception"].map((name, index) => {
-    const n = 19 + index;
-    return { image: media + name + ".webp", alt: copy(`Tests Packet Tracer · p. ${n}`, `Packet Tracer tests · p. ${n}`), caption: copy(`Rapport final, p. ${n}`, `Final report, p. ${n}`) };
-  }),
-];
+const vlanNames = [
+  ["10", "ADMIN"],
+  ["20", "MANAGEMENT"],
+  ["30", "CCTV"],
+  ["40", "ACCUEIL"],
+  ["50", "SERVER"],
+] as const;
 
-function PacketFlowReplay({ openImage }: { openImage: (index: number) => void }) {
-  const { language } = useLanguage();
-  const [active, setActive] = useState(0);
-  const [replayKey, setReplayKey] = useState(0);
-  const entry = packetCases[active];
-  return <div className="packet-player">
-    <div className="chip-row">{packetCases.map((item, index) => <button key={index} className="chip" aria-pressed={index === active} onClick={() => { setActive(index); setReplayKey((value) => value + 1); }}>{item.name[language]}</button>)}</div>
-    <NetworkTopology packet={entry} replayKey={replayKey} />
-    <div className="packet-evidence">
-      <div>
-        <div className={`test-result ${entry.pass ? "pass" : "deny"}`} aria-live="polite">
-          {entry.pass ? <CheckCircle2 size={20} /> : <ShieldX size={20} />}
-          {entry.pass ? copy("Trafic autorisé", "Traffic allowed")[language] : copy("Trafic bloqué par le routeur", "Traffic blocked by the router")[language]}
-        </div>
-        <p>{entry.note[language]}</p>
-        <button className="chip" onClick={() => setReplayKey((value) => value + 1)}>{copy("Rejouer le test", "Replay test")[language]}</button>
-      </div>
-      <button className="image-button" onClick={() => openImage(entry.page - 16)} aria-label={copy("Agrandir la preuve du rapport", "Enlarge the report evidence")[language]}>
-        <img src={media + entry.image + ".webp"} alt={copy(`Capture du rapport final, page ${entry.page}`, `Final report screenshot, page ${entry.page}`)[language]} loading="lazy" />
-      </button>
-    </div>
-  </div>;
-}
+const results = [
+  { image: "admin", title: copy("Administration", "Administration"), width: 1030, height: 1013,
+    text: copy("Le poste reçoit sa configuration par DHCP et joint le serveur par son adresse IP ou par le nom résolu par DNS.", "The workstation receives its configuration over DHCP and reaches the server by IP address or by its DNS name.") },
+  { image: "cctv", title: copy("Vidéoprotection", "CCTV"), width: 1028, height: 1030,
+    text: copy("Le poste CCTV atteint le serveur qui représente le service NVR. Les ACL bloquent l’accès aux postes utilisateurs.", "The CCTV workstation reaches the server representing the NVR service. ACLs block access to user workstations.") },
+  { image: "reception", title: copy("Accueil", "Reception"), width: 1031, height: 1023,
+    text: copy("Le poste d’accueil atteint le serveur, tandis que le trafic vers le poste Admin est refusé.", "The reception workstation reaches the server, while traffic to the Admin workstation is blocked.") },
+];
 
 export default function Internship() {
   const { language } = useLanguage();
-  const [vlanId, setVlanId] = useState("10");
-  const [lightbox, setLightbox] = useState<number | null>(null);
-  const vlan = vlans.find(({ id }) => vlanId === id) ?? vlans[0];
-  return <>
-    <ProjectHero slug="internship" label={copy("Akram Info · Marrakech, Maroc", "Akram Info · Marrakech, Morocco")}
-      title={copy("Infrastructure réseau", "Network infrastructure")} lead={copy("Conception et sécurisation d’une infrastructure segmentée dans Cisco Packet Tracer.", "Designing and securing a segmented network in Cisco Packet Tracer.")}
-      image={media + "topology.webp"} alt={figures[0].alt} />
-    <ScrollScene title={copy("Six semaines chez Akram Info", "Six weeks at Akram Info")}
-      description={copy("Du 25 mai au 4 juillet 2026 à Marrakech. J’ai analysé les besoins, conçu le réseau, configuré une maquette Cisco Packet Tracer et vérifié les échanges documentés.", "From 25 May to 4 July 2026 in Marrakech. I analysed requirements, designed the network, configured a Cisco Packet Tracer lab, and verified the documented flows.")}>
-      <div className="fact-strip"><div><strong>5</strong><span>VLAN</span></div><div><strong>6</strong><span>{copy("Terminaux simulés", "Simulated endpoints")[language]}</span></div><div><strong>802.1Q</strong><span>Trunk</span></div><div><strong>9</strong><span>{copy("Tests documentés", "Documented tests")[language]}</span></div></div>
-    </ScrollScene>
-    <ScrollScene label={copy("Topologie · rapport p. 13", "Topology · report p. 13")} title={copy("Du routeur aux postes", "From router to endpoints")}
-      description={copy("Le Cisco 2911 route les cinq réseaux via un seul trunk. Le switch Cisco 2960 relie les postes et le serveur aux VLAN.", "A Cisco 2911 routes the five networks through one trunk. A Cisco 2960 connects clients and the server to their VLANs.")} className="reveal-network">
-      <NetworkTopology selected={vlanId} onSelect={setVlanId} />
-      <button className="chip original-topology" onClick={() => setLightbox(0)}>{copy("Voir la topologie du rapport", "View the source topology")[language]}</button>
-    </ScrollScene>
-    <ScrollScene title={copy("Cinq segments réseau", "Five network segments")}
-      description={copy("Chaque VLAN isole une fonction. Le routeur assure le routage inter-VLAN et applique des ACL sur les interfaces concernées.", "Each VLAN isolates a function. The router handles inter-VLAN routing and applies ACLs at the relevant interfaces.")}>
-      <div className="vlan-panel">
-        <div className="vlan-buttons">{vlans.map((network) => <button key={network.id} type="button" className="chip" aria-pressed={network.id === vlanId} onClick={() => setVlanId(network.id)}>
-          <span className="status-dot" style={{ background: network.color }} /> VLAN {network.id}<span>{network.name[language]}</span>
-        </button>)}</div>
-        <dl aria-live="polite">
-          <div><dt>{copy("Fonction", "Role")[language]}</dt><dd>{vlan.name[language]}</dd></div>
-          <div><dt>{copy("Sous-réseau", "Subnet")[language]}</dt><dd>10.0.{vlan.id}.0/24</dd></div>
-          <div><dt>{copy("Passerelle", "Gateway")[language]}</dt><dd>10.0.{vlan.id}.1</dd></div>
-          <div><dt>{copy("Ports d’accès", "Access ports")[language]}</dt><dd>{vlan.ports}</dd></div>
-        </dl>
+  const route = useRef<HTMLDivElement>(null);
+  useShowcaseMotion(route);
+  return <div className="stage-story" ref={route}>
+    <style>{projectTransitionRules}</style>
+    <ShowcaseBack />
+    <section className="stage-hero" aria-labelledby="stage-title" data-showcase-hero>
+      <div className="stage-hero__art" data-hero-art aria-hidden="true">
+        <img src="/media/home/stage/expanded.webp" alt="" width={2560} height={1440} fetchPriority="high" />
       </div>
-    </ScrollScene>
-    <ScrollScene label={copy("Reconstitution · Cisco Packet Tracer", "Reconstruction · Cisco Packet Tracer")}
-      title={copy("Suivre un paquet", "Trace a packet")}
-      description={copy("Rejouez des tests réussis ou bloqués à partir des captures du rapport. Les trajets illustrent les résultats observés dans la maquette.", "Replay allowed and blocked tests from the report screenshots. The paths illustrate the results observed in the lab.")}>
-      <PacketFlowReplay openImage={setLightbox} />
-    </ScrollScene>
-    <ScrollScene title={copy("Validation de la maquette", "Lab validation")}
-      description={copy("Le tableau du rapport final documente neuf vérifications portant sur DHCP, DNS, le routage et les règles de filtrage.", "The final report documents nine checks covering DHCP, DNS, routing, and ACL filtering.")}>
-      <div className="validation-grid">
-        <ul className="check-list">{reportChecks.map((check) => <li key={check.en}><CheckCircle2 size={16} />{check[language]}</li>)}</ul>
-        <div className="validation-images">{figures.slice(1, 3).map((figure, index) => <button className="image-button" key={figure.image} onClick={() => setLightbox(index + 1)} aria-label={figure.alt[language]}><img src={figure.image} alt={figure.alt[language]} loading="lazy" /></button>)}</div>
+      <div className="stage-hero__copy">
+        <p className="stage-kicker stage-mask"><span data-masked>Akram Info · Marrakech</span></p>
+        <h1 className="stage-mask" id="stage-title"><span data-masked>{copy("Infrastructure réseau.", "Network infrastructure.")[language]}</span></h1>
+        <p className="stage-hero__lead stage-mask"><span data-masked>{copy("Conception et simulation d’une infrastructure réseau sécurisée destinée à un nouveau site de l’entreprise.", "Design and simulation of a secure network infrastructure for a new company site.")[language]}</span></p>
+        <p className="stage-hero__date stage-mask"><span data-masked>
+          {language === "fr" ? <><time dateTime="2026-05-25">25 mai</time> – <time dateTime="2026-07-04">4 juillet 2026</time></> :
+            <><time dateTime="2026-05-25">25 May</time> – <time dateTime="2026-07-04">4 July 2026</time></>}
+        </span></p>
       </div>
-      <a className="chip evidence-link" href={media + "packet-tracer-excerpt.pdf"} download>{copy("Télécharger l’extrait technique", "Download technical excerpt")[language]}</a>
-    </ScrollScene>
-    <MediaLightbox items={figures} active={lightbox} onChange={setLightbox} />
-    <NextProject current="internship" />
-  </>;
+      <div className="stage-hero__cue" data-hero-cue>
+        <ShowcaseCue target="stage-company" label={copy("Découvrir le stage", "Explore the internship")} className="stage-cue" />
+      </div>
+    </section>
+
+    <section className="stage-company" id="stage-company" aria-labelledby="stage-company-title" data-reveal-scene>
+      <div className="stage-copy">
+        <h2 className="stage-mask" id="stage-company-title"><span data-masked>Akram Info.</span></h2>
+        <p>{copy("Akram Info est une entreprise de services informatiques à Marrakech. Elle vend et répare du matériel informatique et téléphonique, et assure aussi sa distribution en gros.", "Akram Info is an IT services company in Marrakech. It sells and repairs computer and phone equipment and distributes it wholesale.")[language]}</p>
+        <p>{copy("J’ai effectué mon stage dans un nouveau dépôt consacré à la réparation et à la distribution, où j’ai observé la gestion des stocks, la préparation des commandes et le travail en atelier.", "I interned at a new site dedicated to repairs and distribution, where I observed inventory management, order preparation and workshop operations.")[language]}</p>
+      </div>
+      <figure className="stage-company__photos">
+        <div><img data-photo-drift src={media + "akram-info-workspace.webp"} width={1170} height={868} loading="lazy" decoding="async" alt={copy("Espace de travail et rayonnages de matériel informatique chez Akram Info", "Workspace and shelves of computer equipment at Akram Info")[language]} /></div>
+        <div><img data-photo-drift src={media + "akram-info-interior.webp"} width={710} height={900} loading="lazy" decoding="async" alt={copy("Intérieur du local d’activité d’Akram Info", "Interior of the Akram Info premises")[language]} /></div>
+      </figure>
+    </section>
+
+    <section className="stage-assignment" aria-labelledby="stage-assignment-title" data-reveal-scene>
+      <div className="stage-copy">
+        <p className="stage-kicker">{copy("La mission", "The assignment")[language]}</p>
+        <h2 className="stage-mask" id="stage-assignment-title"><span data-masked>{copy("Concevoir une infrastructure fiable.", "Designing a reliable infrastructure.")[language]}</span></h2>
+      </div>
+      <div className="stage-copy stage-assignment__details">
+        <p>{copy("Au départ, un routeur et un switch reliaient les postes du dépôt. Les équipements d’administration, de direction, d’accueil et de vidéoprotection partageaient le même réseau.", "The site initially connected its devices through a router and a switch. Administration, management, reception and CCTV shared the same network.")[language]}</p>
+        <p>{copy("Ma mission était de concevoir et de tester dans Cisco Packet Tracer une architecture qui sépare ces usages, centralise DHCP et DNS et limite les communications entre zones aux besoins du dépôt.", "My assignment was to design and test a Cisco Packet Tracer model that separated these uses, centralized DHCP and DNS, and limited traffic between zones to what the site needed.")[language]}</p>
+      </div>
+    </section>
+
+    <section className="stage-architecture" aria-labelledby="stage-architecture-title" data-reveal-scene>
+      <div className="stage-copy">
+        <h2 className="stage-mask" id="stage-architecture-title"><span data-masked>{copy("Une architecture structurée.", "A structured architecture.")[language]}</span></h2>
+        <p>{copy("Un switch Cisco 2960 relie les équipements à leur VLAN. Un trunk 802.1Q transporte les cinq VLAN vers un routeur Cisco 2911 qui assure le routage inter-VLAN. Le VLAN 50 héberge le serveur DHCP et DNS de la maquette.", "A Cisco 2960 switch connects each device to its VLAN. An 802.1Q trunk carries the five VLANs to a Cisco 2911 router for inter-VLAN routing. VLAN 50 hosts the simulation’s DHCP and DNS server.")[language]}</p>
+      </div>
+      <figure className="stage-architecture__diagram">
+        <img src={media + "topology.webp"} width={1009} height={702} loading="lazy" decoding="async" alt={copy("Topologie Cisco Packet Tracer avec un routeur, un switch, cinq postes clients et un serveur", "Cisco Packet Tracer topology with a router, a switch, five workstations and a server")[language]} />
+        <figcaption>
+          <span>{copy("Topologie de la maquette Cisco Packet Tracer", "Cisco Packet Tracer lab topology")[language]}</span>
+          <a target="_blank" rel="noreferrer" href={media + "topology.webp"}>{copy("Agrandir le schéma", "View full-size diagram")[language]} <ArrowUpRight size={14} aria-hidden="true" /></a>
+        </figcaption>
+      </figure>
+      <div className="stage-architecture__addresses">
+        <table>
+          <caption>{copy("Plan d’adressage de la maquette", "Simulation addressing plan")[language]}</caption>
+          <thead><tr><th scope="col">VLAN</th><th scope="col">{copy("Zone", "Zone")[language]}</th><th scope="col">{copy("Sous-réseau", "Subnet")[language]}</th><th scope="col">{copy("Passerelle", "Gateway")[language]}</th></tr></thead>
+          <tbody>{vlanNames.map(([id, name]) =>
+            <tr key={id}><th scope="row">{id}</th><td>{name}</td><td>10.0.{id}.0/24</td><td>10.0.{id}.1</td></tr>)}</tbody>
+        </table>
+      </div>
+    </section>
+
+    <section className="stage-configuration" aria-labelledby="stage-configuration-title" data-reveal-scene>
+      <div className="stage-copy">
+        <h2 className="stage-mask" id="stage-configuration-title"><span data-masked>{copy("De la conception à la configuration.", "From design to configuration.")[language]}</span></h2>
+        <p>{copy("J’ai créé les VLAN et rattaché les ports du switch à leurs zones. Sur le routeur, une sous-interface par VLAN fournit la passerelle sur le même lien physique, selon la méthode router-on-a-stick.", "I created the VLANs and assigned the switch ports to their zones. On the router, one subinterface per VLAN provides its gateway over the same physical connection using router-on-a-stick.")[language]}</p>
+        <p>{copy("DHCP attribue les paramètres réseau aux postes clients et DNS résout le nom interne de la maquette. Les ACL appliquées en entrée contrôlent les échanges des VLAN ADMIN, CCTV et ACCUEIL. Le management peut joindre les autres zones pour la supervision.", "DHCP assigns network settings to the workstations and DNS resolves the lab’s internal name. Inbound ACLs control traffic from the ADMIN, CCTV and ACCUEIL VLANs. Management can reach other zones for supervision.")[language]}</p>
+      </div>
+      <div className="stage-configuration__evidence">
+        <figure>
+          <img src={media + "switch.webp"} width={998} height={772} loading="lazy" decoding="async" alt={copy("Sortie Cisco montrant les ports des cinq VLAN et le trunk 802.1Q actif", "Cisco output showing ports for five VLANs and an active 802.1Q trunk")[language]} />
+          <figcaption>SW1-Core · {copy("VLAN et trunk", "VLANs and trunk")[language]}</figcaption>
+        </figure>
+        <figure>
+          <img src={media + "router.webp"} width={1005} height={318} loading="lazy" decoding="async" alt={copy("Sortie Cisco montrant les cinq sous-interfaces actives du routeur", "Cisco output showing five active router subinterfaces")[language]} />
+          <figcaption>R1-Gateway · {copy("Sous-interfaces", "Subinterfaces")[language]}</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section className="stage-results" aria-labelledby="stage-results-title" data-reveal-scene>
+      <div className="stage-copy">
+        <h2 className="stage-mask" id="stage-results-title"><span data-masked>{copy("Vérifier le fonctionnement.", "Verifying the system.")[language]}</span></h2>
+        <p>{copy("Dans Packet Tracer, j’ai vérifié l’attribution des adresses par DHCP, la résolution DNS et le routage avec des pings. Les tests ont contrôlé les deux cas, les échanges autorisés et ceux qui devaient être bloqués.", "In Packet Tracer, I checked DHCP address assignment, DNS resolution and routing with pings. The tests covered both traffic that should pass and traffic that should be blocked.")[language]}</p>
+      </div>
+      <div className="stage-results__evidence">
+        {results.map(({ image, title, text, width, height }) => <figure key={image}>
+          <img src={media + image + ".webp"} alt={copy("Capture des tests simulés depuis le poste ", "Simulated tests from the workstation ")[language] + title[language]} width={width} height={height} loading="lazy" decoding="async" />
+          <figcaption><h3>{title[language]}</h3><p>{text[language]}</p></figcaption>
+        </figure>)}
+      </div>
+    </section>
+
+    <section className="stage-reflection" aria-labelledby="stage-reflection-title" data-reveal-scene>
+      <div className="stage-copy">
+        <h2 className="stage-mask" id="stage-reflection-title"><span data-masked>{copy("De la théorie à la pratique.", "From theory to practice.")[language]}</span></h2>
+        <p>{copy("Ce stage m’a permis de mettre en pratique mes connaissances en réseaux informatiques, en configuration d’équipements Cisco et en sécurisation d’une infrastructure. J’ai également développé une démarche de conception, de documentation et de validation technique.", "This internship allowed me to apply my knowledge of computer networks, Cisco equipment configuration and infrastructure security. I also developed a structured approach to technical design, documentation and validation.")[language]}</p>
+      </div>
+    </section>
+
+    <ShowcaseProjects current="internship" />
+  </div>;
 }

@@ -7,6 +7,7 @@ import { flushSync } from "react-dom";
 import { Github, Linkedin, Mail, X } from "lucide-react";
 import { copy, projects, ui, type Language } from "@/content/site";
 import contact from "@/content/public-contact.json";
+import { hasProjectShowcase } from "./project-return";
 
 const LanguageContext = createContext<{
   language: Language;
@@ -93,7 +94,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
   const [language, updateLanguage] = useState<Language>("fr");
   const pathname = usePathname();
   const project = pathname.split("/")[1];
-  const showProjectChrome = pathname !== "/" && project !== "eniac" && project !== "bleu";
+  const showProjectChrome = pathname !== "/" && !hasProjectShowcase(project);
   const setLanguage = (value: Language) => {
     const applyLanguage = () => {
       updateLanguage(value);
