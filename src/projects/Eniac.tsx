@@ -198,7 +198,14 @@ export default function Eniac() {
         <p className="eniac-mask eniac-hero__subtitle"><span data-masked>{copy("Un assistant intelligent, conçu de zéro.", "An intelligent assistant, built from scratch.")[language]}</span></p>
         <div className="eniac-hero__description">{introduction.map((text) => <p key={text.en}>{text[language]}</p>)}</div>
       </div>
-      <a className="eniac-hero__cue" href="#eniac-engineering" aria-label={copy("Découvrir la conception", "Explore the engineering")[language]}>
+      <a className="eniac-hero__cue" href="#eniac-engineering" aria-label={copy("Découvrir la conception", "Explore the engineering")[language]}
+        onClick={(event) => {
+          if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+          const assembly = document.getElementById("eniac-engineering");
+          if (!assembly) return;
+          event.preventDefault();
+          assembly.scrollIntoView({ behavior: matchMedia(motionAllowed).matches ? "smooth" : "instant" });
+        }}>
         <ArrowDown size={20} strokeWidth={1.5} aria-hidden="true" />
       </a>
     </section>
