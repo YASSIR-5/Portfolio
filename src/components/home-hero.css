@@ -209,7 +209,8 @@
   color: inherit;
   font-weight: inherit;
   background: transparent;
-  text-decoration: none;
+  text-decoration: underline transparent 1px;
+  text-underline-offset: .27em;
   transition: color .22s ease, text-decoration-color .22s ease;
 }
 
@@ -223,7 +224,7 @@
 .home-hero__nav .language-control [aria-pressed="true"] { text-decoration: underline; text-underline-offset: .27em; text-decoration-thickness: 1px; }
 .home-hero__nav-group > a:hover,
 .home-hero__nav .link-button:hover,
-.home-hero__nav .language-control button:hover { color: #fff3da; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .27em; }
+.home-hero__nav .language-control button:hover { color: #fff3da; text-decoration-color: currentColor; }
 
 .home-hero__cue-wrap {
   position: absolute;

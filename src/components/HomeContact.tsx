@@ -17,15 +17,15 @@ const contactLinks = [
 export default function HomeContact() {
   const { language } = useLanguage();
 
-  return <section className="home-contact" id="contact" aria-labelledby="home-contact-title" tabIndex={-1}>
-    <div className="home-contact__backdrop" aria-hidden="true">
+  return <section className="home-contact" aria-labelledby="home-contact-title">
+    <div className="home-contact__backdrop" data-curtain-backdrop aria-hidden="true">
       <img className="home-contact__image" src={`${homeMedia}/contact.webp`} alt="" width={2560} height={1440}
         loading="lazy" decoding="async" />
     </div>
     <HomeCurve section="contact" />
     <div className="home-contact__content">
       <h2 className="home-scene-heading" id="home-contact-title">
-        <span data-scene-heading>Contact<span>.</span></span>
+        <span>Contact<span>.</span></span>
       </h2>
       <p className="home-contact__greeting">
         {copy("Au plaisir d’échanger avec vous.", "I look forward to hearing from you.")[language]}

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import { flushSync } from "react-dom";
 import { Github, Linkedin, Mail, X } from "lucide-react";
 import { copy, projects, ui, type Language } from "@/content/site";
 import contact from "@/content/public-contact.json";
@@ -92,8 +93,15 @@ export default function SiteShell({ children }: { children: ReactNode }) {
   const [language, updateLanguage] = useState<Language>("fr");
   const pathname = usePathname();
   const setLanguage = (value: Language) => {
-    updateLanguage(value);
-    localStorage.setItem("portfolio-language", value);
+    const applyLanguage = () => {
+      updateLanguage(value);
+      localStorage.setItem("portfolio-language", value);
+    };
+    if (pathname === "/" && document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.startViewTransition(() => flushSync(applyLanguage));
+    } else {
+      applyLanguage();
+    }
   };
   useEffect(() => {
     const saved = localStorage.getItem("portfolio-language");

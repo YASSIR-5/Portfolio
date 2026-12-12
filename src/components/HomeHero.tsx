@@ -108,7 +108,7 @@ export default function HomeHero() {
         </div>
         <div className="home-hero__shade" />
         <div className="home-hero__foreground">
-          <img src={art + "gold-arc.webp"} className="home-hero__arc home-hero__ornament" alt="" width="1290" height="134" />
+          <img src={heroAssets.goldArc} className="home-hero__arc home-hero__ornament" alt="" width="1290" height="134" />
         </div>
       </div>
 

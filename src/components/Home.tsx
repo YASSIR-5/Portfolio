@@ -7,8 +7,12 @@ import "./home-sections.css";
 export default function Home() {
   return <main className="home-page" id="main">
     <HomeHero />
-    <ExpandingImageAccordion />
-    <HomeContact />
+    <div className="home-scene" id="projects" tabIndex={-1}>
+      <ExpandingImageAccordion />
+    </div>
+    <div className="home-scene" id="contact" tabIndex={-1}>
+      <HomeContact />
+    </div>
     <HomeScroll />
   </main>;
 }

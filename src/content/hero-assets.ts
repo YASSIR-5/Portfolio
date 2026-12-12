@@ -1,6 +1,7 @@
 const heroArt = "/media/personal/hero/";
 
 export const heroAssets = {
+  goldArc: heroArt + "gold-arc.webp",
   workshop: heroArt + "workshop.webp",
   workshopSrcSet: heroArt + "workshop-compact.webp 1116w, " + heroArt + "workshop.webp 1672w",
   workshopSizes: "(max-width: 760px) 900px, 100vw",

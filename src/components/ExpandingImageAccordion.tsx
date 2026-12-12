@@ -1,7 +1,7 @@
 "use client";
 
 import { useLayoutEffect, useRef, useState, type CSSProperties } from "react";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown } from "lucide-react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { homeDesktop, homeMedia, homeProjects } from "@/content/home";
@@ -111,11 +111,11 @@ export default function ExpandingImageAccordion() {
     motion.current = timeline;
   }, [active]);
 
-  return <section className="home-projects" id="projects" aria-labelledby="home-projects-title" tabIndex={-1}>
-    <div className="home-projects__backdrop" aria-hidden="true" />
+  return <section className="home-projects" aria-labelledby="home-projects-title">
+    <div className="home-projects__backdrop" data-curtain-backdrop aria-hidden="true" />
     <HomeCurve section="projects" />
     <h2 className="home-scene-heading home-projects__title" id="home-projects-title">
-      <span data-scene-heading>{copy("Projets & expériences", "Projects & experiences")[language]}<span>.</span></span>
+      <span>{copy("Projets & expériences", "Projects & experiences")[language]}<span>.</span></span>
     </h2>
     <div className="home-projects__track" ref={track}
       onPointerLeave={(event) => {
@@ -177,7 +177,7 @@ export default function ExpandingImageAccordion() {
             </div>
             <ProjectTransition slug={slug} className="home-panel__route" aria-label={`${ui.explore[language]} · ${articleName}`}
               onFocus={() => { if (isDesktop()) setActive(slug); }}>
-              <span>{ui.explore[language]}</span><ArrowUpRight aria-hidden="true" size={20} strokeWidth={1.5} />
+              <span>{ui.explore[language]}</span>
             </ProjectTransition>
           </div>
         </article>;
