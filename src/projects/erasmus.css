@@ -1,0 +1,258 @@
+.project-page[data-route-slug="erasmus"] { background: #192f25; color: #f3dfc0; }
+.erasmus-story {
+  --cream: #f3dfc0;
+  --quiet: #d5c4a8;
+  --gold: #d7b783;
+  --gutter: clamp(24px, 8.5vw, 154px);
+  color: var(--cream);
+  overflow: clip;
+}
+.erasmus-story section { position: relative; }
+.erasmus-story h1, .erasmus-story h2 {
+  font-family: var(--display);
+  font-weight: 525;
+  letter-spacing: -.037em;
+  line-height: .96;
+  text-wrap: balance;
+}
+.erasmus-story h2 { font-size: clamp(2.85rem, 6.7vw, 7.25rem); }
+.erasmus-story p { line-height: 1.52; text-wrap: pretty; }
+.erasmus-mask { overflow: hidden; padding-block: .04em .105em; }
+.erasmus-mask > span { display: block; }
+
+.erasmus-hero {
+  isolation: isolate;
+  overflow: clip;
+  min-height: max(750px, 100svh);
+  display: grid;
+  align-items: end;
+  background: #172e24;
+}
+.erasmus-hero__art {
+  position: absolute;
+  inset: -2% 0 0;
+  z-index: -2;
+  view-transition-name: project-media;
+}
+.erasmus-hero__art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
+.erasmus-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 20% 0 0;
+  background: linear-gradient(0deg,#172e24 3%,#11211bc7 31%,#10191833 70%,transparent);
+  pointer-events: none;
+}
+.erasmus-hero__logo {
+  position: absolute;
+  z-index: 1;
+  inset: max(23px,env(safe-area-inset-top)) max(25px,env(safe-area-inset-right)) auto auto;
+  width: clamp(104px, 11vw, 170px);
+  max-height: 64px;
+  height: auto;
+  object-fit: contain;
+  padding: clamp(8px,1vw,12px);
+  background: #10251cdd;
+}
+.erasmus-hero__copy {
+  margin-left: var(--gutter);
+  padding-block: clamp(230px,48vh,500px) 101px;
+  max-width: min(670px,73vw);
+}
+.erasmus-hero h1 {
+  margin-left: -.035em;
+  font-size: clamp(6.6rem, 13.2vw, 14rem);
+  line-height: .83;
+}
+.erasmus-story .erasmus-hero__lead {
+  margin: .05em 0 .45em;
+  max-width: 24ch;
+  font: 520 clamp(1.43rem, 3.04vw, 3.18rem)/1.07 var(--display);
+}
+.erasmus-hero__copy > p:last-child { color: #f4e7ca; font-size: clamp(.94rem,1.22vw,1.19rem); max-width: 47ch; }
+.erasmus-hero__cue { position: absolute; z-index: 1; bottom: 25px; left: var(--gutter); }
+.erasmus-cue {
+  width: 46px; height: 46px;
+  display: grid; place-items: center;
+  border: 1px solid #e7d1a283;
+  border-radius: 50%;
+  transition: background-color .3s ease, border-color .3s ease;
+}
+.erasmus-cue svg { transition: transform .3s ease; }
+.erasmus-cue:hover { background: #e7d1a221; border-color: var(--cream); }
+.erasmus-cue:hover svg { transform: translateY(3px); }
+
+.erasmus-experience, .erasmus-reflection, .erasmus-film {
+  padding: clamp(75px, 12vw, 170px) var(--gutter);
+  display: grid;
+  grid-template-columns: minmax(0,1.21fr) minmax(0,1fr);
+  align-items: center;
+  gap: clamp(22px,6.6vw,105px);
+}
+.erasmus-experience { background: linear-gradient(#172e24,#20392c 60%,#192e24); }
+.erasmus-copy p, .erasmus-gallery__intro p, .erasmus-film p {
+  max-width: 46ch;
+  font-size: clamp(.97rem,1.34vw,1.3rem);
+}
+.erasmus-copy p + p { margin-top: .95em; }
+
+.erasmus-gallery { background: #15291f; }
+.erasmus-gallery__intro {
+  padding: clamp(73px,9vw,140px) var(--gutter) clamp(29px,5vw,85px);
+  background: linear-gradient(#192e24,#15291f);
+}
+.erasmus-gallery__intro p { color: var(--quiet); margin-top: .75rem; }
+.erasmus-gallery__stage {
+  position: relative;
+  background: radial-gradient(ellipse at 50% 49%, #31483b, #192e24 61%, #13251c);
+}
+.erasmus-gallery__space {
+  display: grid;
+  justify-items: center;
+  gap: clamp(28px,5vw,72px);
+  padding: 45px var(--gutter);
+}
+.erasmus-photo {
+  isolation: isolate;
+  position: relative;
+  display: block;
+  width: min(100%,520px);
+  aspect-ratio: var(--photo-ratio,1);
+  padding: 0;
+  border: 0;
+  background: #203529;
+  color: var(--cream);
+  box-shadow: 0 23px 57px #06120d8d;
+  cursor: zoom-in;
+}
+.erasmus-photo img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.erasmus-photo:focus-visible { outline: 2px solid #f3dfc0; outline-offset: 3px; }
+.erasmus-photo__corner { position: absolute; width: 0; height: 0; pointer-events: none; }
+.erasmus-photo__corner[data-corner="top-left"] { top: 0; left: 0; }
+.erasmus-photo__corner[data-corner="top-right"] { top: 0; left: 100%; }
+.erasmus-photo__corner[data-corner="bottom-right"] { top: 100%; left: 100%; }
+.erasmus-photo__corner[data-corner="bottom-left"] { top: 100%; left: 0; }
+.erasmus-photo[data-in-viewer] { opacity: 0 !important; }
+.erasmus-gallery__progress { display: none; }
+.erasmus-gallery__stage[data-motion] { height: max(530px,100svh); overflow: clip; }
+.erasmus-gallery__stage[data-motion] .erasmus-gallery__space {
+  --perspective: clamp(700px,91vw,1440px);
+  position: absolute;
+  inset: 0;
+  display: block;
+  padding: 0;
+  perspective: var(--perspective);
+  perspective-origin: center;
+  transform-style: preserve-3d;
+}
+.erasmus-gallery__stage[data-motion] .erasmus-photo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: clamp(230px,33vw,485px);
+  transform-style: preserve-3d;
+  transform-origin: center;
+  backface-visibility: hidden;
+}
+.erasmus-gallery__stage[data-motion] .erasmus-gallery__progress {
+  display: block;
+  position: absolute;
+  left: var(--gutter);
+  bottom: max(24px,5svh);
+  width: min(19vw,180px);
+  height: 1px;
+  background: #d7b78350;
+  pointer-events: none;
+}
+.erasmus-gallery__progress span {
+  position: absolute;
+  inset: 0;
+  background: var(--gold);
+  transform: scaleX(var(--spiral-progress,0));
+  transform-origin: left center;
+}
+
+.erasmus-viewer {
+  --viewer-progress: 0;
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  background: transparent;
+  color: #f3dfc0;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  touch-action: none;
+}
+.erasmus-viewer::backdrop { background: transparent; }
+.erasmus-viewer__shade {
+  position: absolute;
+  inset: 0;
+  background: #080e0c;
+  opacity: calc(var(--viewer-progress) * .9);
+  pointer-events: none;
+}
+.erasmus-viewer__image {
+  position: absolute;
+  inset: 0 auto auto 0;
+  display: block;
+  max-width: none;
+  object-fit: fill;
+  transform-origin: 0 0;
+  box-shadow: 0 23px 57px #06120d8d;
+}
+.erasmus-viewer__close {
+  position: absolute;
+  z-index: 1;
+  top: max(20px,env(safe-area-inset-top));
+  right: max(20px,env(safe-area-inset-right));
+  width: 46px; height: 46px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  border: 1px solid #e7d1a283;
+  background: #192f25cf;
+  color: inherit;
+  opacity: clamp(0,calc((var(--viewer-progress) - .32) * 1.48),1);
+  cursor: pointer;
+  transition: background-color .26s ease;
+}
+.erasmus-viewer__close:hover { background: #345344; }
+.erasmus-viewer__caption {
+  position: absolute;
+  bottom: max(22px,env(safe-area-inset-bottom));
+  left: 18px; right: 18px;
+  text-align: center;
+  opacity: clamp(0,calc((var(--viewer-progress) - .54) * 2.2),1);
+  pointer-events: none;
+}
+
+.erasmus-reflection {
+  background: linear-gradient(#13251c,#20382b 58%,#14251d);
+}
+.erasmus-reflection figure { overflow: hidden; box-shadow: 0 24px 70px #05120b60; }
+.erasmus-reflection img { display: block; width: 100%; height: auto; }
+.erasmus-reflection h2 { margin-bottom: .15em; }
+.erasmus-film { display: block; background: #172d22; }
+.erasmus-film video { display: block; width: 100%; max-width: 1240px; aspect-ratio: 16/9; margin-top: 2rem; background: #0c180f; }
+
+@media (max-width: 760px) {
+  .erasmus-story { --gutter: clamp(19px,6vw,43px); }
+  .erasmus-hero { min-height: max(710px,100svh); }
+  .erasmus-hero__art { inset: max(70px,12svh) -5% auto; }
+  .erasmus-hero__art img { height: auto; object-fit: contain; }
+  .erasmus-hero::after { inset: 24% 0 0; background: linear-gradient(0deg,#172e24 7%,#172e24 72%,transparent); }
+  .erasmus-hero__copy { max-width: 100%; margin: 0 var(--gutter); padding: 51svh 0 94px; }
+  .erasmus-hero h1 { font-size: clamp(5.5rem,24vw,8.5rem); }
+  .erasmus-experience, .erasmus-reflection { grid-template-columns: 1fr; }
+  .erasmus-gallery__stage[data-motion] .erasmus-gallery__space { --perspective: 720px; }
+  .erasmus-gallery__stage[data-motion] .erasmus-photo { width: min(68vw,345px); }
+  .erasmus-gallery__stage[data-motion] .erasmus-gallery__progress { width: min(27vw,140px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .erasmus-cue, .erasmus-cue svg, .erasmus-viewer__close { transition: none; }
+}

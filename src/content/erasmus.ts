@@ -9,6 +9,7 @@ export type GalleryPhoto = MediaItem & {
 };
 
 export const galleryPhotos: GalleryPhoto[] = [
+  { id: "group", image: "/media/erasmus/group-photo.webp", alt: copy("Photo de groupe du projet Erasmus+ à Berlin", "Group photograph from the Erasmus+ project in Berlin"), caption: copy("Le groupe à Berlin", "The group in Berlin"), category: copy("Berlin", "Berlin") },
   { id: "arrival", image: "/media/erasmus/photo-1.webp", alt: copy("Métro aérien à Berlin", "Elevated train in Berlin"), caption: copy("Découvrir Berlin", "Exploring Berlin"), category: copy("Berlin", "Berlin"), placeholder: true },
   { id: "workshop", image: "/media/erasmus/photo-2.webp", alt: copy("Carnets sur une table de travail", "Notebooks on a workshop table"), caption: copy("Travailler sur le climat", "Working on climate change"), category: copy("Ateliers", "Workshops"), placeholder: true },
   { id: "landscape", image: "/media/erasmus/photo-3.webp", alt: copy("Sentier au bord d’un lac", "Path beside a lake"), caption: copy("Explorer le territoire", "Exploring the area"), category: copy("Climat", "Climate"), placeholder: true },
