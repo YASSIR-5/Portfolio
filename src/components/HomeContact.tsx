@@ -3,7 +3,6 @@
 import { ArrowUpRight, ArrowUp } from "lucide-react";
 import { homeContact, homeMedia } from "@/content/home";
 import { copy } from "@/content/site";
-import { HomeCurve } from "./HomeCurve";
 import { useLanguage } from "./SiteShell";
 
 const contactLinks = [
@@ -18,12 +17,11 @@ export default function HomeContact() {
   const { language } = useLanguage();
 
   return <section className="home-contact" aria-labelledby="home-contact-title">
-    <div className="home-contact__backdrop" data-curtain-backdrop aria-hidden="true">
+    <div className="home-contact__backdrop" aria-hidden="true">
       <img className="home-contact__image" src={`${homeMedia}/contact.webp`} alt="" width={2560} height={1440}
-        loading="lazy" decoding="async" />
+        decoding="async" />
     </div>
-    <HomeCurve section="contact" />
-    <div className="home-contact__content">
+    <div className="home-contact__content" data-scene-content>
       <h2 className="home-scene-heading" id="home-contact-title">
         <span>Contact<span>.</span></span>
       </h2>
@@ -43,7 +41,7 @@ export default function HomeContact() {
         )}
       </dl>
     </div>
-    <div className="home-contact__signoff">
+    <div className="home-contact__signoff" data-scene-content>
       <small>© Yassir Ait Ali</small>
       <a href="#main">
         {copy("Retour en haut", "Return to top")[language]}<ArrowUp aria-hidden="true" size={16} strokeWidth={1.5} />
