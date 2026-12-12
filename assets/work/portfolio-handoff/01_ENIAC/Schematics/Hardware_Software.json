@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "title": "Hardware and software interfaces",
+  "scope": "Source-backed runtime interfaces with physical wiring gaps marked",
+  "verification": "Static inspection of local v2.7 working tree; no hardware or network execution.",
+  "nodes": [
+    {
+      "id": "mic",
+      "label": "USB microphone",
+      "description": "USB PnP Sound Device",
+      "domain": "Hardware"
+    },
+    {
+      "id": "pi",
+      "label": "Raspberry Pi 3 A+",
+      "description": "Linux audio, Python and GPIO",
+      "domain": "Hardware"
+    },
+    {
+      "id": "lcd",
+      "label": "ILI9341 LCD",
+      "description": "2.8 inch SPI, 240 × 320 panel",
+      "domain": "Hardware"
+    },
+    {
+      "id": "supply",
+      "label": "Power and storage",
+      "description": "Micro-USB supply; microSD per docs",
+      "domain": "Hardware"
+    },
+    {
+      "id": "network",
+      "label": "Network services",
+      "description": "Groq, Edge TTS, YouTube",
+      "domain": "Remote"
+    },
+    {
+      "id": "speaker",
+      "label": "Physical audio path",
+      "description": "Connector and amplifier unverified",
+      "domain": "Hardware"
+    }
+  ],
+  "edges": [
+    {
+      "source": "mic",
+      "target": "pi",
+      "event": "USB / audio stream",
+      "condition": "48 kHz input shared by wake detector and VAD",
+      "sourceReference": "eniac/audio/microphone.py"
+    },
+    {
+      "source": "pi",
+      "target": "lcd",
+      "event": "SPI and control",
+      "condition": "CE0, D24, D25. Code rotation 90° and 320×240 drawing canvas.",
+      "sourceReference": "eniac/display/face_display.py"
+    },
+    {
+      "source": "supply",
+      "target": "pi",
+      "event": "Power and boot media",
+      "condition": "Documented, physical supply and card require confirmation",
+      "sourceReference": "docs/reference/ENIAC_Project.md"
+    },
+    {
+      "source": "pi",
+      "target": "network",
+      "event": "Network requests",
+      "condition": "Groq STT/chat/search, Edge TTS, yt-dlp music",
+      "sourceReference": "eniac/brain/groq_client.py"
+    },
+    {
+      "source": "network",
+      "target": "pi",
+      "event": "Network data",
+      "condition": "Text, MP3 chunks and streamed/cached media",
+      "sourceReference": "eniac/audio/tts.py"
+    },
+    {
+      "source": "pi",
+      "target": "speaker",
+      "event": "Linux audio output",
+      "condition": "Physical output chain and mounted speaker unresolved",
+      "sourceReference": "eniac/audio/music.py"
+    }
+  ],
+  "layoutRows": [
+    [
+      "mic",
+      "pi",
+      "lcd"
+    ],
+    [
+      "supply",
+      "network",
+      "speaker"
+    ]
+  ]
+}
