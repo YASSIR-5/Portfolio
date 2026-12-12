@@ -2,16 +2,16 @@ import { projects, type ProjectSlug } from "@/content/site";
 
 type HomePosition = { scroll: number; project: ProjectSlug };
 
-export function rememberEniacDeparture() {
+export function rememberProjectDeparture(slug: ProjectSlug) {
   const project = document.querySelector<HTMLElement>("[data-home-panel][data-expanded=true]")?.dataset.homePanel;
-  const selection = projects.find(({ slug }) => slug === project)?.slug ?? "eniac";
+  const selection = projects.find(({ slug }) => slug === project)?.slug ?? slug;
   const saved: HomePosition = { scroll: window.scrollY, project: selection };
   history.scrollRestoration = "manual";
-  history.replaceState({ ...history.state, eniacHomePosition: saved }, "");
+  history.replaceState({ ...history.state, portfolioHomePosition: saved }, "");
 }
 
-export function eniacHomePosition(): HomePosition | null {
-  const saved = history.state?.eniacHomePosition as HomePosition | undefined;
+export function projectHomePosition(): HomePosition | null {
+  const saved = (history.state?.portfolioHomePosition ?? history.state?.eniacHomePosition) as HomePosition | undefined;
   return saved && Number.isFinite(saved.scroll) && projects.some(({ slug }) => slug === saved.project) ? saved : null;
 }
 
@@ -21,7 +21,7 @@ export function cameFromHome() {
   return previous.origin === location.origin && previous.pathname === "/";
 }
 
-export const eniacTransitionRules = `
+export const projectTransitionRules = `
   @view-transition { navigation: auto; }
   ::view-transition-group(project-media) { animation-duration: .62s; }
   @media (prefers-reduced-motion: reduce) {

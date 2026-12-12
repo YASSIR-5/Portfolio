@@ -92,7 +92,8 @@ export function Footer() {
 export default function SiteShell({ children }: { children: ReactNode }) {
   const [language, updateLanguage] = useState<Language>("fr");
   const pathname = usePathname();
-  const showProjectChrome = pathname !== "/" && pathname.split("/")[1] !== "eniac";
+  const project = pathname.split("/")[1];
+  const showProjectChrome = pathname !== "/" && project !== "eniac" && project !== "bleu";
   const setLanguage = (value: Language) => {
     const applyLanguage = () => {
       updateLanguage(value);

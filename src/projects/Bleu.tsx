@@ -1,157 +1,208 @@
 "use client";
 
-import { useState } from "react";
-import { copy } from "@/content/site";
+import { ArrowUpRight } from "lucide-react";
+import { useLayoutEffect, useRef } from "react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { ShowcaseBack, ShowcaseCue, ShowcaseProjects } from "@/components/ProjectShowcaseNav";
+import { projectTransitionRules } from "@/components/project-return";
 import { useLanguage } from "@/components/SiteShell";
-import { NextProject, ProjectHero, ScrollScene } from "@/components/ProjectLayout";
-import { TelemetryExplorer } from "@/components/TelemetryExplorer";
-import FlowExplorer, { type FlowStage } from "@/components/FlowExplorer";
-import { MediaLightbox, type MediaItem } from "@/components/MediaLightbox";
-import architecture from "@/content/evidence/bleu-architecture.json";
-import replay from "@/content/evidence/bleu-replay.json";
-import timeline from "@/content/evidence/bleu-timeline.json";
+import { copy } from "@/content/site";
+import "./bleu.css";
 
 const media = "/media/bleu/";
-const implemented = copy("Implémenté", "Implemented");
-const remote = copy("Distant", "Remote");
-const local = copy("Proposé · local", "Proposed · local");
-const architectureNodes: Record<string, Omit<FlowStage, "id">> = {
-  browser: { label: copy("Entrée", "Input"), description: copy("L’astronaute parle ou saisit son message dans l’application.", "The astronaut speaks or types a message in the app."), zone: implemented, coordinate: [9, 52] },
-  api: { label: copy("FastAPI", "FastAPI"), description: copy("L’API contrôle le rôle et orchestre la session.", "The API checks the role and orchestrates the session."), zone: implemented, coordinate: [24, 52] },
-  context: { label: copy("Contexte", "Context"), description: copy("Le contexte combine le profil, le jour de mission, des mesures sélectionnées et l’historique récent.", "Context combines the profile, mission day, selected readings, and recent history."), zone: implemented, coordinate: [40, 32] },
-  groq: { label: copy("GPT-OSS 20B", "GPT-OSS 20B"), description: copy("Le modèle openai/gpt-oss-20b répond via Groq. Le contexte est fourni à l’inférence.", "The openai/gpt-oss-20b model answers through Groq using context supplied at inference time."), zone: remote, coordinate: [58, 24] },
-  fallback: { label: copy("Secours", "Fallback"), description: copy("Des règles et des réponses prédéfinies prennent le relais en l’absence du service. Les captures utilisent ce parcours.", "Rules and prepared replies take over when the service is unavailable. The captures use this path."), zone: implemented, coordinate: [42, 75] },
-  reply: { label: copy("Réponse", "Response"), description: copy("L’interface affiche la réponse. La synthèse vocale est un service distant optionnel.", "The interface displays the reply. Speech synthesis is an optional remote service."), zone: implemented, coordinate: [77, 29] },
-  report: { label: copy("Rapport", "Report"), description: copy("La fin explicite du dialogue produit un rapport à base de règles. La transmission Terre est simulée.", "Ending the check-in explicitly produces a rule-based report. Earth transmission is simulated."), zone: implemented, coordinate: [68, 78] },
-  localvoice: { label: copy("Voix locale", "Local voice"), description: copy("Transcription et synthèse locales envisagées.", "Proposed local transcription and synthesis."), zone: local, coordinate: [20, 75] },
-  ollama: { label: copy("Ollama + Qwen", "Ollama + Qwen"), description: copy("Essai séparé avec qwen3.5:9b-q8_0, rapporté par Yassir. L’intégration et les performances restent à vérifier.", "Yassir reported a separate qwen3.5:9b-q8_0 experiment. Integration and performance remain unverified."), zone: local, coordinate: [58, 54] },
-};
-const currentIds = ["browser", "api", "context", "groq", "fallback", "reply", "report"];
-const futureIds = ["browser", "context", "localvoice", "ollama", "reply"];
-const flow = (ids: string[]) => ids.filter((id) => architecture.nodes.some((node) => node.id === id)).map((id) => ({ id, ...architectureNodes[id] }));
-const currentEdges = architecture.edges.filter((edge) => edge.status === "implemented");
-const futureEdges = architecture.edges.filter((edge) => edge.status === "proposed");
-const collaborators = ["Elian Marzari", "Irmak Avci", "Victor Delannoy", "Adam Khalloufi", "Yassir Ait Ali"];
-const slideNames = [
-  copy("Problème", "Problem"), copy("Solution", "Solution"), copy("Engagement", "Engagement"),
-  copy("Tableau de bord", "Dashboard"), copy("Perspectives", "Future direction"), copy("Équipe", "Team"),
-];
-const slides: MediaItem[] = slideNames.map((name, i) => ({ image: media + `slide-0${i + 1}.webp`, alt: name, caption: name }));
-const screens = {
-  physical: { image: "dashboard", label: copy("Vue physique", "Physical view"), mobile: true },
-  mental: { image: "mental", label: copy("Vue mentale", "Mental wellbeing view"), mobile: true },
-  assistant: { image: "assistant", label: copy("Assistant", "Assistant"), mobile: false },
-  reports: { image: "reports", label: copy("Rapports", "Reports"), mobile: false },
-  crew: { image: "crew", label: copy("Équipage", "Crew"), mobile: false },
-} as const;
-type Screen = keyof typeof screens;
-const steps = [
-  { title: copy("Début de session", "Session opens"), image: "assistant", mascot: "idle" },
-  { title: copy("Le suivi", "Follow-up"), image: "reply", mascot: "thinking" },
-  { title: copy("Rapport et fin", "Report and close"), image: "complete", mascot: "happy" },
+const repository = "https://github.com/kha-adam/nasa-health";
+const motionAllowed = "(prefers-reduced-motion: no-preference)";
+
+const screens = [
+  {
+    desktop: "dashboard", mobile: "dashboard-mobile",
+    title: copy("Le tableau de bord.", "The dashboard."),
+    text: copy("Une vue d’ensemble des mesures de santé et de leur évolution pendant la mission.", "An overview of health indicators and how they change during the mission."),
+  },
+  {
+    desktop: "assistant", mobile: "assistant-mobile",
+    title: copy("Parler à BLEU.", "Talk to BLEU."),
+    text: copy("L’astronaute peut ouvrir une conversation à la voix ou au clavier, avec des sous-titres à l’écran.", "The astronaut can start a conversation by voice or keyboard, with subtitles on screen."),
+  },
+  {
+    desktop: "keyboard", mobile: "keyboard-mobile",
+    title: copy("Prendre des nouvelles.", "Check in."),
+    text: copy("Un échange guidé permet à l’astronaute de raconter sa journée et de faire le point sur son bien-être.", "A guided conversation lets the astronaut reflect on their day and check in on their well-being."),
+  },
+  {
+    desktop: "mental", mobile: "mental-mobile",
+    title: copy("Suivre les tendances.", "Follow the trends."),
+    text: copy("Les vues physique et mentale replacent les mesures et les observations dans le contexte de la mission.", "The physical and mental views put readings and observations in the context of the mission."),
+  },
+  {
+    desktop: "reports", mobile: "reports-focus",
+    title: copy("Retrouver les bilans.", "Revisit the reports."),
+    text: copy("Le prototype conserve les résumés des entretiens dans les rapports et simule leur transmission vers la Terre.", "The prototype keeps check-in summaries in the reports view and simulates their transmission to Earth."),
+  },
 ];
 
 export default function Bleu() {
   const { language } = useLanguage();
-  const [screen, setScreen] = useState<Screen>("physical");
-  const [mobile, setMobile] = useState(false);
-  const [proposed, setProposed] = useState(false);
-  const [turn, setTurn] = useState(0);
-  const [slide, setSlide] = useState(0);
-  const [lightbox, setLightbox] = useState<number | null>(null);
-  const visible = screens[screen];
-  const screenshot = media + visible.image + (mobile && visible.mobile ? "-mobile" : "") + ".webp";
+  const route = useRef<HTMLDivElement>(null);
 
-  return <>
-    <ProjectHero slug="bleu" label={copy("NASA Space Apps Challenge · Hackathon", "NASA Space Apps Challenge · Hackathon")}
-      title={copy("BLEU", "BLEU")} lead={copy("Un assistant IA pour la santé des astronautes, développé en équipe lors d’un hackathon de 48 heures.", "An AI health companion for astronauts, built by a team during a 48-hour hackathon.")}
-      image={media + "earthrise.webp"} alt={copy("Lever de Terre, photographie NASA Apollo 8", "Earthrise, NASA Apollo 8 photograph")}>
-      <div className="bleu-hero-data"><span>48 h</span><small>{copy("Durée du hackathon", "Hackathon duration")[language]}</small></div>
-      <p className="image-credit">NASA · AS08-14-2383</p>
-    </ProjectHero>
+  useLayoutEffect(() => {
+    if (!route.current) return;
+    gsap.registerPlugin(ScrollTrigger);
+    const select = gsap.utils.selector(route.current);
+    const motion = gsap.matchMedia();
 
-    <ScrollScene label={copy("Le défi", "The challenge")} title={copy("Prendre des nouvelles en mission", "Checking in during a mission")}
-      description={copy("Comment faciliter le suivi physique et mental d’un équipage en mission de longue durée ? Nous avons exploré un entretien court couplé à un tableau de bord. Les délais de communication ont motivé une piste d’inférence locale.", "How can a crew keep track of physical and mental wellbeing on a long mission? We explored a short conversation paired with a dashboard. Communication delays motivated an investigation of local inference.")}>
-      <div className="mission-media">
-        <video controls playsInline preload="none" poster={media + "dashboard.webp"} src={media + "hero-loop-silent.mp4"} />
-        <p className="media-caption">{copy("Extrait promotionnel d’origine · sans audio", "Original promotional excerpt · silent")[language]}</p>
+    motion.add(motionAllowed, () => {
+      const hero = select(".bleu-hero")[0];
+      gsap.timeline({ defaults: { ease: "power3.out" } })
+        .fromTo(select(".bleu-hero__art img"), { scale: .94, xPercent: 4, opacity: .25 }, { scale: 1, xPercent: 0, opacity: 1, duration: 1.12 }, 0)
+        .fromTo(select(".bleu-hero [data-masked]"), { yPercent: 110 }, { yPercent: 0, duration: .74, stagger: .09 }, .1)
+        .fromTo(select(".bleu-hero__text p, .bleu-hero__cue"), { opacity: 0, y: 13 }, { opacity: 1, y: 0, duration: .47, stagger: .085 }, .49);
+
+      gsap.to(select(".bleu-hero__art"), { yPercent: 9, ease: "none", scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: true } });
+
+      const earth = select(".bleu-challenge__earth")[0];
+      gsap.fromTo(earth, { yPercent: -11, scale: .96 }, {
+        yPercent: 9, scale: 1.03, ease: "none",
+        scrollTrigger: { trigger: earth.parentElement, start: "top bottom", end: "bottom top", scrub: true },
+      });
+
+      for (const scene of select("[data-bleu-reveal]")) {
+        gsap.from(scene.querySelectorAll("[data-masked]"), {
+          yPercent: 104, ease: "power3.out", duration: .73, stagger: .085,
+          scrollTrigger: { trigger: scene, start: "top 80%", once: true },
+        });
+      }
+      gsap.fromTo(select(".bleu-film__frame"), { clipPath: "inset(5% 7% 9%)", y: 34 }, {
+        clipPath: "inset(0% 0% 0%)", y: 0, ease: "none",
+        scrollTrigger: { trigger: select(".bleu-film__frame")[0], start: "top bottom", end: "top 57%", scrub: true },
+      });
+      gsap.fromTo(select(".bleu-contribution__figure"), { yPercent: 12, rotate: -6 }, {
+        yPercent: -6, rotate: 0, ease: "none",
+        scrollTrigger: { trigger: select(".bleu-contribution")[0], start: "top bottom", end: "bottom top", scrub: true },
+      });
+
+      const stage = select(".bleu-demo__stage")[0];
+      const entries = select(".bleu-demo__entry");
+      stage.dataset.motion = "";
+      const track = { progress: 0 };
+      const timeline = gsap.timeline({
+        defaults: { ease: "power2.inOut" },
+        scrollTrigger: {
+          trigger: stage, start: "top top",
+          end: () => `+=${stage.offsetHeight * (innerWidth < 760 ? 2.85 : 3.25)}`,
+          pin: true, scrub: true, invalidateOnRefresh: true,
+        },
+        onUpdate() { stage.style.setProperty("--demo-progress", String(track.progress)); },
+      });
+      timeline.to(track, { progress: 1, duration: 1, ease: "none" });
+      entries.slice(1).forEach((entry, index) => {
+        const previous = entries[index];
+        const at = .14 + index * .205;
+        const frame = entry.querySelector("picture");
+        const oldFrame = previous.querySelector("picture");
+        const clip = entry.querySelector("figcaption");
+        const oldCopy = previous.querySelector("figcaption");
+        timeline
+          .set(entry, { visibility: "visible", zIndex: index + 2 }, at)
+          .fromTo(frame, { clipPath: "inset(0% 0% 100%)", y: 25, scale: 1.025 },
+            { clipPath: "inset(0% 0% 0%)", y: 0, scale: 1, duration: .116, immediateRender: false }, at)
+          .to(oldFrame, { y: -14, scale: .975, duration: .116 }, at)
+          .fromTo(clip, { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: .089, immediateRender: false }, at + .040)
+          .to(oldCopy, { autoAlpha: 0, y: -9, duration: .072 }, at)
+          .set(previous, { visibility: "hidden" }, at + .129);
+      });
+
+      return () => {
+        delete stage.dataset.motion;
+        stage.style.removeProperty("--demo-progress");
+      };
+    });
+
+    return () => motion.revert();
+  }, []);
+
+  return <div className="bleu-story" ref={route}>
+    <style>{projectTransitionRules}</style>
+    <ShowcaseBack />
+    <section className="bleu-hero" aria-labelledby="bleu-title">
+      <div className="bleu-hero__art" aria-hidden="true">
+        <img src="/media/home/bleu/expanded.webp" alt="" width={2560} height={1440} fetchPriority="high" />
       </div>
-    </ScrollScene>
-
-    <ScrollScene label={copy("Prototype", "Prototype")} title={copy("L’application", "The application")}
-      description={copy("Captures du prototype relancé localement, avec des données d’équipage fictives.", "Captures from a local run of the prototype with fictional crew data.")}>
-      <div className="app-showcase">
-        <div className="app-toolbar">
-          <div className="chip-row">{(Object.keys(screens) as Screen[]).map((id) => <button key={id} className="chip" aria-pressed={screen === id} onClick={() => { setScreen(id); if (!screens[id].mobile) setMobile(false); }}>{screens[id].label[language]}</button>)}</div>
-          {visible.mobile && <div className="chip-row"><button className="chip" aria-pressed={!mobile} onClick={() => setMobile(false)}>{copy("Bureau", "Desktop")[language]}</button><button className="chip" aria-pressed={mobile} onClick={() => setMobile(true)}>Mobile</button></div>}
+      <div className="bleu-hero__copy">
+        <p className="bleu-kicker bleu-mask"><span data-masked>NASA Space Apps Challenge</span></p>
+        <h1 className="bleu-mask" id="bleu-title"><span data-masked>BLEU<span className="bleu-period">.</span></span></h1>
+        <p className="bleu-hero__subtitle bleu-mask"><span data-masked>{copy("L’intelligence artificielle au service des astronautes.", "Artificial intelligence for astronaut well-being.")[language]}</span></p>
+        <div className="bleu-hero__text">
+          <p>{copy("Développé en équipe lors du NASA Space Apps Challenge, BLEU est un prototype d’application consacré au suivi de la santé et du bien-être des astronautes pendant les missions spatiales de longue durée.", "Developed as a team during the NASA Space Apps Challenge, BLEU is an application prototype focused on monitoring astronauts’ health and well-being during long-duration space missions.")[language]}</p>
+          <p>{copy("En 48 heures, nous avons imaginé et développé une solution associant intelligence artificielle, suivi de la santé et accompagnement interactif.", "In 48 hours, we designed and developed a solution combining artificial intelligence, health monitoring and interactive support.")[language]}</p>
         </div>
-        <figure className={`app-shot ${mobile ? "is-mobile" : ""}`}><img key={screenshot} src={screenshot} alt={visible.label[language]} loading="lazy" /></figure>
-        <details><summary>{copy("Voir le parcours enregistré", "Watch the recorded walkthrough")[language]}</summary>
-          <video controls playsInline preload="none" poster={media + "dashboard.webp"} src={media + "application-walkthrough.mp4"} />
+      </div>
+      <ShowcaseCue target="bleu-challenge" className="bleu-hero__cue" label={copy("Découvrir le projet BLEU", "Explore the BLEU project")} />
+    </section>
+
+    <section className="bleu-challenge" id="bleu-challenge" aria-labelledby="bleu-challenge-title" data-bleu-reveal>
+      <figure className="bleu-challenge__earth">
+        <img src={media + "earthrise.webp"} width={1440} height={1440} loading="lazy" decoding="async" alt={copy("Lever de Terre photographié lors de la mission Apollo 8", "Earthrise photographed on Apollo 8")[language]} />
+      </figure>
+      <div className="bleu-challenge__copy">
+        <h2 className="bleu-mask" id="bleu-challenge-title"><span data-masked>{copy("Loin de la Terre.", "Far from Earth.")[language]}</span></h2>
+        <p>{copy("Lors des missions spatiales de longue durée, l’isolement, le stress et les délais de communication avec la Terre rendent l’accompagnement des astronautes plus complexe.", "During long-duration space missions, isolation, stress and communication delays with Earth make astronaut support more challenging.")[language]}</p>
+        <p>{copy("Notre objectif était d’imaginer un assistant capable de soutenir leur bien-être et de faciliter le suivi de leur santé tout au long de la mission.", "Our objective was to imagine an assistant capable of supporting astronauts’ well-being and facilitating health monitoring throughout their mission.")[language]}</p>
+      </div>
+      <p className="bleu-challenge__credit">NASA · Apollo 8</p>
+    </section>
+
+    <section className="bleu-film" aria-labelledby="bleu-film-title" data-bleu-reveal>
+      <div className="bleu-film__copy">
+        <p className="bleu-kicker">{copy("Notre vidéo", "Our film")[language]}</p>
+        <h2 className="bleu-mask" id="bleu-film-title"><span data-masked>{copy("48 heures pour donner vie à une idée.", "48 hours to bring an idea to life.")[language]}</span></h2>
+      </div>
+      <figure className="bleu-film__frame">
+        <video controls playsInline preload="none" poster={media + "team-submission-poster.webp"}
+          width={1920} height={1080} src={media + "team-submission.mp4"}
+          aria-label={copy("Vidéo originale présentée par l’équipe au hackathon, avec sous-titres en anglais", "Original hackathon submission with English subtitles")[language]} />
+      </figure>
+    </section>
+
+    <section className="bleu-contribution" aria-labelledby="bleu-contribution-title" data-bleu-reveal>
+      <figure className="bleu-contribution__figure">
+        <img src={media + "assistant.webp"} alt={copy("L’assistant BLEU et ses sous-titres dans le prototype", "The BLEU assistant with subtitles in the prototype")[language]} width={1440} height={810} loading="lazy" decoding="async" />
+      </figure>
+      <div className="bleu-contribution__copy">
+        <h2 className="bleu-mask" id="bleu-contribution-title"><span data-masked>{copy("Ma contribution.", "My contribution.")[language]}</span></h2>
+        <p>{copy("Au sein de l’équipe, j’ai participé à la conception de la solution, au développement du prototype et à l’intégration de l’intelligence artificielle.", "As part of the team, I contributed to the design of the solution, prototype development and artificial intelligence integration.")[language]}</p>
+        <p>{copy("Je me suis notamment intéressé au choix des modèles de langage et à leur utilisation pour créer un assistant adapté au contexte des missions spatiales.", "I particularly focused on exploring language models and their use in creating an assistant suited to the context of space missions.")[language]}</p>
+        <p>{copy("J’ai aussi contribué à l’interface de conversation, aux sous-titres et aux graphiques du tableau de bord.", "I also contributed to the conversation interface, subtitles and dashboard charts.")[language]}</p>
+      </div>
+    </section>
+
+    <section className="bleu-demo" aria-labelledby="bleu-demo-title" data-bleu-reveal>
+      <div className="bleu-demo__intro">
+        <h2 className="bleu-mask" id="bleu-demo-title"><span data-masked>{copy("Une interface pensée pour accompagner.", "An interface designed to support.")[language]}</span></h2>
+        <p>{copy("Captures du prototype avec des données d’équipage fictives.", "Prototype screenshots with fictional crew data.")[language]}</p>
+      </div>
+      <div className="bleu-demo__stage">
+        <div className="bleu-demo__rail" aria-hidden="true"><span /></div>
+        {screens.map(({ desktop, mobile, title, text }) =>
+          <figure className="bleu-demo__entry" key={desktop} data-bleu-screen={desktop}>
+            <picture>
+              <source media="(max-width: 760px)" srcSet={media + mobile + ".webp"} />
+              <img src={media + desktop + ".webp"} alt={title[language]} width={1440} height={810} loading="lazy" decoding="async" />
+            </picture>
+            <figcaption><h3>{title[language]}</h3><p>{text[language]}</p></figcaption>
+          </figure>)}
+      </div>
+      <div className="bleu-demo__closing">
+        <details>
+          <summary>{copy("Voir la démonstration enregistrée", "Watch the recorded walkthrough")[language]}</summary>
+          <video controls playsInline preload="none" poster={media + "dashboard.webp"} width={1440} height={810}
+            src={media + "application-walkthrough.mp4"} aria-label={copy("Démonstration enregistrée du prototype", "Recorded walkthrough of the prototype")[language]} />
         </details>
+        <a href={repository} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={17} aria-hidden="true" /></a>
       </div>
-    </ScrollScene>
+    </section>
 
-    <ScrollScene title={copy("Signaux de l’équipage", "Crew signals")}
-      description={copy("Explorez les unités et agrégations des séries du prototype. Les notes de bien-être servent d’illustration de portfolio.", "Explore the prototype's units and time aggregations. The wellbeing ratings are portfolio illustrations.")}>
-      <TelemetryExplorer />
-    </ScrollScene>
-
-    <ScrollScene label={copy("Système d’IA", "AI system")} title={copy("Le parcours d’inférence", "The inference path")}
-      description={copy("L’application actuelle appelle Groq. Un moteur de secours déterministe reste disponible. La piste locale correspond à une proposition distincte issue d’un essai Ollama.", "The current app calls Groq and can use a deterministic fallback. The proposed local design comes from a separate Ollama experiment.")}>
-      <div className="chip-row view-toggle">
-        <button className="chip" aria-pressed={!proposed} onClick={() => setProposed(false)}>{copy("Système actuel", "Current system")[language]}</button>
-        <button className="chip" aria-pressed={proposed} onClick={() => setProposed(true)}>{copy("Piste locale proposée", "Proposed local design")[language]}</button>
-      </div>
-      <FlowExplorer key={String(proposed)} stages={flow(proposed ? futureIds : currentIds)} edges={proposed ? futureEdges : currentEdges} title={copy("Architecture IA BLEU", "BLEU AI architecture")} />
-      <details className="source-diagrams">
-        <summary>{copy("Voir le schéma d’architecture d’origine", "View the source architecture diagram")[language]}</summary>
-        <div>
-          <img src={media + (proposed ? "02-proposed-local-architecture.svg" : "01-current-inference-pipeline.svg")} alt={copy("Schéma d’architecture BLEU", "BLEU architecture diagram")[language]} loading="lazy" />
-          {!proposed && <img src={media + "03-health-alert-report-logic.svg"} alt={copy("Règles de rapport et de signalement", "Reporting and alert rules")[language]} loading="lazy" />}
-        </div>
-      </details>
-    </ScrollScene>
-
-    <ScrollScene label={copy("Rejeu enregistré", "Recorded replay")} title={copy("Un entretien avec BLEU", "A BLEU check-in")}
-      description={copy("Rejeu du mode de secours déterministe, avec des données fictives. Les messages en anglais proviennent de l’enregistrement d’origine.", "Recorded replay of the deterministic fallback with fictional data. The messages are preserved from the original capture.")}>
-      <div className="replay-grid">
-        <figure><img key={turn} src={media + steps[turn].image + ".webp"} alt={steps[turn].title[language]} loading="lazy" /></figure>
-        <div className="replay-console">
-          <img className="mascot" src={media + `mascot-${steps[turn].mascot}.svg`} alt="" />
-          <p className="small-label">{steps[turn].title[language]}</p>
-          <p aria-live="polite" lang="en">{replay.responses[turn].reply}</p>
-          {replay.responses[turn].generated_report && <p className="replay-status">{copy("Rapport généré · envoi Terre simulé · série de 0 à 1", "Report generated · simulated Earth transmission · streak from 0 to 1")[language]}</p>}
-          <div className="chip-row">{steps.map((step, index) => <button key={index} className="chip" aria-pressed={index === turn} onClick={() => setTurn(index)}>{step.title[language]}</button>)}</div>
-        </div>
-      </div>
-      <details className="demo-video"><summary>{copy("Voir l’entretien enregistré", "Watch the recorded check-in")[language]}</summary>
-        <video controls playsInline preload="none" poster={media + "assistant.webp"} src={media + "check-in-walkthrough.mp4"} />
-      </details>
-    </ScrollScene>
-
-    <ScrollScene title={copy("Cinq personnes, 48 heures", "Five people, 48 hours")}
-      description={copy("J’ai piloté l’intégration du LLM et contribué au développement de l’application et de son interface. BLEU est le travail d’une équipe de cinq personnes.", "I led LLM integration and contributed to the application and its interface. BLEU is the work of a five-person team.")}>
-      <div className="fact-strip"><div><strong>48 h</strong><span>Hackathon</span></div><div><strong>5</strong><span>{copy("Membres de l’équipe", "Team members")[language]}</span></div><div><strong>{timeline.commits.length}</strong><span>Commits</span></div><div><strong>27 h 20</strong><span>{copy("Fenêtre de commits", "Commit window")[language]}</span></div></div>
-      <ul className="crew-list">{collaborators.map((name) => <li key={name}>{name}</li>)}</ul>
-      <details><summary>{copy("Chronologie des commits · 14–15 novembre 2026", "Commit timeline · 14–15 November 2026")[language]}</summary>
-        <ol className="commit-list">{timeline.commits.map((commit) => <li key={commit.sha}><time dateTime={commit.timestamp}>{commit.timestamp.slice(8, 10) + " Nov · " + commit.timestamp.slice(11, 16)}</time><span>{commit.author}</span><span lang="en">{commit.subject}</span></li>)}</ol>
-      </details>
-    </ScrollScene>
-
-    <ScrollScene title={copy("La présentation originale", "The original presentation")}>
-      <div className="slide-show">
-        <button className="image-button" onClick={() => setLightbox(slide)} aria-label={copy("Agrandir la diapositive", "Enlarge slide")[language]}><img src={slides[slide].image} alt={slides[slide].alt[language]} loading="lazy" /></button>
-        <div className="chip-row">
-          {slides.map(({ alt }, i) => <button key={i} className="chip" aria-pressed={slide === i} onClick={() => setSlide(i)}>{alt[language]}</button>)}
-        </div>
-      </div>
-      <MediaLightbox items={slides} active={lightbox} onChange={setLightbox} />
-      <div className="chip-row evidence-links">
-        <a className="chip" href={media + "pulsar.pdf"} download>{copy("Présentation PDF", "Presentation PDF")[language]}</a>
-        <a className="chip" href="https://github.com/kha-adam/nasa-health/tree/fefcfdaa8fea41bdb1a41cca6447428302643e5f" target="_blank" rel="noreferrer">{copy("Code source de référence", "Pinned source code")[language]}</a>
-      </div>
-    </ScrollScene>
-    <NextProject current="bleu" />
-  </>;
+    <ShowcaseProjects current="bleu" />
+  </div>;
 }

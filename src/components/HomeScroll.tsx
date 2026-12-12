@@ -4,7 +4,7 @@ import { useLayoutEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { attachCurtain } from "./HomeCurve";
-import { eniacHomePosition } from "./eniac-return";
+import { projectHomePosition } from "./project-return";
 
 const clamp = (value: number, max: number) => Math.min(Math.max(0, value), max);
 
@@ -47,8 +47,8 @@ export default function HomeScroll() {
 
     gsap.registerPlugin(ScrollTrigger);
     let restoration = 0;
-    function restoreEniacPosition() {
-      const saved = eniacHomePosition();
+    function restoreProjectPosition() {
+      const saved = projectHomePosition();
       if (!saved) return;
       cancelAnimationFrame(restoration);
       restoration = requestAnimationFrame(() => {
@@ -56,7 +56,7 @@ export default function HomeScroll() {
         ScrollTrigger.update();
       });
     }
-    window.addEventListener("pageshow", restoreEniacPosition);
+    window.addEventListener("pageshow", restoreProjectPosition);
     const motion = gsap.matchMedia();
     motion.add("(prefers-reduced-motion: no-preference)", () => {
       stage.setAttribute("data-motion", "");
@@ -146,7 +146,7 @@ export default function HomeScroll() {
       const followHash = () => seek(location.hash, "instant");
       stage.addEventListener("click", onHashLink);
       window.addEventListener("hashchange", followHash);
-      if (!eniacHomePosition() && location.hash) followHash();
+      if (!projectHomePosition() && location.hash) followHash();
       return () => {
         stage.removeEventListener("click", onHashLink);
         window.removeEventListener("hashchange", followHash);
@@ -159,9 +159,9 @@ export default function HomeScroll() {
       };
     });
 
-    restoreEniacPosition();
+    restoreProjectPosition();
     return () => {
-      window.removeEventListener("pageshow", restoreEniacPosition);
+      window.removeEventListener("pageshow", restoreProjectPosition);
       cancelAnimationFrame(restoration);
       motion.revert();
     };

@@ -1,13 +1,13 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { ArrowDown, ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { Component, useCallback, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { cameFromHome, eniacTransitionRules } from "@/components/eniac-return";
+import { projectTransitionRules } from "@/components/project-return";
+import { ShowcaseBack, ShowcaseCue, ShowcaseProjects } from "@/components/ProjectShowcaseNav";
 import { useLanguage } from "@/components/SiteShell";
-import { homeMedia, homeProjects } from "@/content/home";
 import { copy, type Language } from "@/content/site";
 import {
   activeMoment, components, eniacCover, eniacMedia, eniacRepository, introduction,
@@ -20,7 +20,6 @@ const motionAllowed = "(prefers-reduced-motion: no-preference)";
 const engineeringTitle = copy("Pensé dans les moindres détails.", "Designed down to the details.");
 const assembledTitle = copy("Des composants à un système complet.", "From individual components to a complete system.");
 const modelLabel = copy("Fusion V3 · Références électroniques", "Fusion V3 · Electronics fit references");
-const websiteProjects = homeProjects.filter(({ slug }) => slug !== "eniac");
 
 class CanvasFallback extends Component<{ children: ReactNode; onFailure: () => void }, { failed: boolean }> {
   state = { failed: false };
@@ -182,12 +181,8 @@ export default function Eniac() {
   }, []);
 
   return <div className="eniac-showcase" ref={route}>
-    <style>{eniacTransitionRules}</style>
-    <a className="eniac-back" href="/" aria-label={copy("Retour à l’accueil", "Back to homepage")[language]} onClick={(event) => {
-      if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || !cameFromHome()) return;
-      event.preventDefault();
-      history.back();
-    }}><ArrowLeft size={23} strokeWidth={1.55} aria-hidden="true" /></a>
+    <style>{projectTransitionRules}</style>
+    <ShowcaseBack />
 
     <section className="eniac-hero" aria-labelledby="eniac-title">
       <div className="eniac-hero__art" aria-hidden="true">
@@ -198,16 +193,7 @@ export default function Eniac() {
         <p className="eniac-mask eniac-hero__subtitle"><span data-masked>{copy("Un assistant intelligent, conçu de zéro.", "An intelligent assistant, built from scratch.")[language]}</span></p>
         <div className="eniac-hero__description">{introduction.map((text) => <p key={text.en}>{text[language]}</p>)}</div>
       </div>
-      <a className="eniac-hero__cue" href="#eniac-engineering" aria-label={copy("Découvrir la conception", "Explore the engineering")[language]}
-        onClick={(event) => {
-          if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
-          const assembly = document.getElementById("eniac-engineering");
-          if (!assembly) return;
-          event.preventDefault();
-          assembly.scrollIntoView({ behavior: matchMedia(motionAllowed).matches ? "smooth" : "instant" });
-        }}>
-        <ArrowDown size={20} strokeWidth={1.5} aria-hidden="true" />
-      </a>
+      <ShowcaseCue target="eniac-engineering" className="eniac-hero__cue" label={copy("Découvrir la conception", "Explore the engineering")} />
     </section>
 
     <Engineering language={language} />
@@ -259,13 +245,6 @@ export default function Eniac() {
       <a className="eniac-repo" href={eniacRepository} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={17} strokeWidth={1.5} aria-hidden="true" /></a>
     </section>
 
-    <nav className="eniac-other" aria-label={copy("Autres projets", "Other projects")[language]}>
-      <h2>{copy("Explorer les autres projets.", "Explore other projects.")[language]}</h2>
-      <div className="eniac-other__rail">{websiteProjects.map(({ slug, cover, name, focal }) =>
-        <a key={slug} href={`/${slug}/`}>
-          <img alt="" width={2560} height={1440} loading="lazy" src={`${homeMedia}/${cover}/expanded.webp`} style={{ objectPosition: focal[1] }} />
-          <span>{name[language]}</span>
-        </a>)}</div>
-    </nav>
+    <ShowcaseProjects current="eniac" />
   </div>;
 }
