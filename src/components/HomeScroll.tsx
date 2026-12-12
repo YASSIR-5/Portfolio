@@ -4,6 +4,7 @@ import { useLayoutEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { attachCurtain } from "./HomeCurve";
+import { eniacHomePosition } from "./eniac-return";
 
 const clamp = (value: number, max: number) => Math.min(Math.max(0, value), max);
 
@@ -45,6 +46,17 @@ export default function HomeScroll() {
     if (!curtain) return;
 
     gsap.registerPlugin(ScrollTrigger);
+    let restoration = 0;
+    function restoreEniacPosition() {
+      const saved = eniacHomePosition();
+      if (!saved) return;
+      cancelAnimationFrame(restoration);
+      restoration = requestAnimationFrame(() => {
+        window.scrollTo({ top: saved.scroll, behavior: "instant" });
+        ScrollTrigger.update();
+      });
+    }
+    window.addEventListener("pageshow", restoreEniacPosition);
     const motion = gsap.matchMedia();
     motion.add("(prefers-reduced-motion: no-preference)", () => {
       stage.setAttribute("data-motion", "");
@@ -134,7 +146,7 @@ export default function HomeScroll() {
       const followHash = () => seek(location.hash, "instant");
       stage.addEventListener("click", onHashLink);
       window.addEventListener("hashchange", followHash);
-      if (location.hash) followHash();
+      if (!eniacHomePosition() && location.hash) followHash();
       return () => {
         stage.removeEventListener("click", onHashLink);
         window.removeEventListener("hashchange", followHash);
@@ -147,7 +159,12 @@ export default function HomeScroll() {
       };
     });
 
-    return () => motion.revert();
+    restoreEniacPosition();
+    return () => {
+      window.removeEventListener("pageshow", restoreEniacPosition);
+      cancelAnimationFrame(restoration);
+      motion.revert();
+    };
   }, []);
 
   return null;

@@ -92,6 +92,7 @@ export function Footer() {
 export default function SiteShell({ children }: { children: ReactNode }) {
   const [language, updateLanguage] = useState<Language>("fr");
   const pathname = usePathname();
+  const showProjectChrome = pathname !== "/" && pathname.split("/")[1] !== "eniac";
   const setLanguage = (value: Language) => {
     const applyLanguage = () => {
       updateLanguage(value);
@@ -118,8 +119,8 @@ export default function SiteShell({ children }: { children: ReactNode }) {
 
   return <LanguageContext.Provider value={{ language, setLanguage }}>
     <a className="skip-link" href="#main">{copy("Aller au contenu", "Skip to content")[language]}</a>
-    {pathname !== "/" && <Header />}
+    {showProjectChrome && <Header />}
     {children}
-    {pathname !== "/" && <Footer />}
+    {showProjectChrome && <Footer />}
   </LanguageContext.Provider>;
 }

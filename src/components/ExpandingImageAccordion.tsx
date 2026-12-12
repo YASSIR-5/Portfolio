@@ -7,6 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { homeDesktop, homeMedia, homeProjects } from "@/content/home";
 import { copy, ui, type ProjectSlug } from "@/content/site";
 import { ProjectTransition } from "./ProjectTransition";
+import { eniacHomePosition } from "./eniac-return";
 import { useLanguage } from "./SiteShell";
 
 export function PlaceholderBrowser({ mobile = false, variant = 0 }: { mobile?: boolean; variant?: number }) {
@@ -66,6 +67,12 @@ export default function ExpandingImageAccordion() {
     if (!region) return;
     const preference = window.matchMedia(reducedQuery);
     const desktop = window.matchMedia(homeDesktop);
+    const restored = eniacHomePosition()?.project;
+    if (restored) {
+      current.current = restored;
+      queued.current = restored;
+      setActive(restored);
+    }
     let disposed = false;
     void Promise.allSettled([...region.querySelectorAll("img")].map(image => image.decode())).then(() => {
       if (disposed) return;
