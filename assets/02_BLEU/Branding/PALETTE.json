@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/kha-adam/nasa-health/blob/fefcfdaa8fea41bdb1a41cca6447428302643e5f/frontend/src/app/globals.css",
+  "colors": {
+    "canvas": "#f3f9fd",
+    "card": "#ffffff",
+    "glacier": "#e8f7ff",
+    "cobalt": "#245bcb",
+    "header": "#216daa",
+    "ink": "#151515",
+    "nominal": "#0a7563",
+    "advisory": "#8f5600",
+    "urgent": "#c0291a"
+  },
+  "fonts": [
+    "Inter",
+    "Manrope"
+  ],
+  "font_license": "SIL Open Font License (per repository layout comments)",
+  "note": "Archival agent documents describe a navy theme; this palette follows current application CSS. Space-themed portfolio framing is new art direction."
+}

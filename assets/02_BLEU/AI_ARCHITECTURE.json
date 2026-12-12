@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-12-10",
+  "ground_truth": "Current repository remote integration, plus explicitly separate user-reported local experiment",
+  "nodes": [
+    {
+      "id": "browser",
+      "label": "Astronaut browser",
+      "detail": "User voice / keyboard",
+      "status": "implemented",
+      "location": "browser"
+    },
+    {
+      "id": "wake",
+      "label": "Wake-word and capture",
+      "detail": "Hey Bleu / Hey Blue; browser limits",
+      "status": "implemented",
+      "location": "browser"
+    },
+    {
+      "id": "stt",
+      "label": "Speech to text",
+      "detail": "Groq whisper-large-v3-turbo, optional",
+      "status": "implemented",
+      "location": "remote"
+    },
+    {
+      "id": "api",
+      "label": "FastAPI session API",
+      "detail": "Role checks; chat orchestration",
+      "status": "implemented",
+      "location": "app-server"
+    },
+    {
+      "id": "seed",
+      "label": "Synthetic telemetry JSON",
+      "detail": "Current values; statuses; events",
+      "status": "implemented",
+      "location": "app-server"
+    },
+    {
+      "id": "context",
+      "label": "Prompt context assembly",
+      "detail": "Name, mission day, mode, metrics, history",
+      "status": "implemented",
+      "location": "app-server"
+    },
+    {
+      "id": "groq",
+      "label": "Groq chat inference",
+      "detail": "openai/gpt-oss-20b",
+      "status": "implemented",
+      "location": "remote"
+    },
+    {
+      "id": "fallback",
+      "label": "Scripted fallback",
+      "detail": "Rules/templates when model unavailable",
+      "status": "implemented",
+      "location": "app-server"
+    },
+    {
+      "id": "reply",
+      "label": "Reply + subtitles",
+      "detail": "One speaker at a time",
+      "status": "implemented",
+      "location": "browser"
+    },
+    {
+      "id": "fish",
+      "label": "Fish streaming TTS",
+      "detail": "s2.1-pro-free; optional browser fallback",
+      "status": "implemented",
+      "location": "remote"
+    },
+    {
+      "id": "report",
+      "label": "End-session report",
+      "detail": "Rule-based assembly; no diagnosis",
+      "status": "implemented",
+      "location": "app-server"
+    },
+    {
+      "id": "memory",
+      "label": "Session/report/crew state",
+      "detail": "In memory; restart resets demo changes",
+      "status": "implemented",
+      "location": "app-server"
+    },
+    {
+      "id": "alerts",
+      "label": "Status + reminders",
+      "detail": "Fixed bands / minute-based rotation",
+      "status": "implemented",
+      "location": "mixed"
+    },
+    {
+      "id": "ollama",
+      "label": "Ollama + Qwen 3.5",
+      "detail": "9b-q8_0; ~16 GB user-reported",
+      "status": "user-reported separate experiment",
+      "location": "proposed-local"
+    },
+    {
+      "id": "localvoice",
+      "label": "Local STT / TTS replacements",
+      "detail": "Not implemented in inspected repository",
+      "status": "proposed",
+      "location": "proposed-local"
+    }
+  ],
+  "edges": [
+    {
+      "source": "browser",
+      "target": "wake",
+      "label": "voice",
+      "status": "implemented"
+    },
+    {
+      "source": "wake",
+      "target": "stt",
+      "label": "recorded speech; remote path",
+      "status": "implemented"
+    },
+    {
+      "source": "browser",
+      "target": "api",
+      "label": "keyboard text; session cookie",
+      "status": "implemented"
+    },
+    {
+      "source": "stt",
+      "target": "api",
+      "label": "transcript",
+      "status": "implemented"
+    },
+    {
+      "source": "seed",
+      "target": "context",
+      "label": "selected current values/events",
+      "status": "implemented"
+    },
+    {
+      "source": "memory",
+      "target": "context",
+      "label": "bounded chat history",
+      "status": "implemented"
+    },
+    {
+      "source": "api",
+      "target": "context",
+      "label": "mode + user profile",
+      "status": "implemented"
+    },
+    {
+      "source": "context",
+      "target": "groq",
+      "label": "HTTPS system + user messages",
+      "status": "implemented"
+    },
+    {
+      "source": "groq",
+      "target": "api",
+      "label": "generated reply",
+      "status": "implemented"
+    },
+    {
+      "source": "api",
+      "target": "fallback",
+      "label": "missing key/error/timeout",
+      "status": "implemented"
+    },
+    {
+      "source": "fallback",
+      "target": "api",
+      "label": "scripted reply",
+      "status": "implemented"
+    },
+    {
+      "source": "api",
+      "target": "reply",
+      "label": "text JSON",
+      "status": "implemented"
+    },
+    {
+      "source": "api",
+      "target": "fish",
+      "label": "reply text; single-use audio ticket",
+      "status": "implemented"
+    },
+    {
+      "source": "fish",
+      "target": "reply",
+      "label": "streamed MP3",
+      "status": "implemented"
+    },
+    {
+      "source": "api",
+      "target": "report",
+      "label": "explicit finish_session",
+      "status": "implemented"
+    },
+    {
+      "source": "report",
+      "target": "memory",
+      "label": "report + streak update",
+      "status": "implemented"
+    },
+    {
+      "source": "seed",
+      "target": "alerts",
+      "label": "fixed status bands",
+      "status": "implemented"
+    },
+    {
+      "source": "alerts",
+      "target": "browser",
+      "label": "flags and rotating reminders",
+      "status": "implemented"
+    },
+    {
+      "source": "context",
+      "target": "ollama",
+      "label": "PROPOSED adapter; not current code",
+      "status": "proposed"
+    },
+    {
+      "source": "ollama",
+      "target": "reply",
+      "label": "PROPOSED local result",
+      "status": "proposed"
+    },
+    {
+      "source": "localvoice",
+      "target": "ollama",
+      "label": "PROPOSED fully local voice route",
+      "status": "proposed"
+    }
+  ],
+  "models": {
+    "current_chat": {
+      "provider": "Groq",
+      "id": "openai/gpt-oss-20b",
+      "temperature": 0.5,
+      "max_completion_tokens": 600,
+      "reasoning_effort": "low",
+      "include_reasoning": false,
+      "deadline_seconds": 5
+    },
+    "reported_local": {
+      "runtime": "Ollama",
+      "tag": "qwen3.5:9b-q8_0",
+      "quantization": "Q8_0",
+      "ram_gb_user_reported": 16,
+      "parameters_verified": false,
+      "temperature": null,
+      "context_length": null,
+      "gpu": null,
+      "repository_connector": false
+    }
+  },
+  "technique": {
+    "prompting": true,
+    "structured_context": true,
+    "fine_tuning_evidence": false,
+    "rag_evidence": false,
+    "training_evidence": false
+  },
+  "storage": {
+    "disk": "Synthetic telemetry, crew-life and account seed JSON; account store deliberately excluded from package",
+    "volatile": "Auth sessions, chat sessions, generated reports and crew-life changes",
+    "production_database": false
+  },
+  "boundaries": {
+    "remote_services": [
+      "Groq chat",
+      "Groq transcription",
+      "Fish TTS",
+      "Browser recognition may use external speech service"
+    ],
+    "not_space_validated": true,
+    "not_fully_offline": true
+  },
+  "context": {
+    "fields": [
+      "first_name",
+      "mission_day",
+      "timestamp",
+      "check_in_mode",
+      "current metric values and status",
+      "last four events",
+      "last twelve messages"
+    ],
+    "message_character_limit": 1500,
+    "note": "Legacy Fish live-session context is broader; do not describe it as the active Groq prompt"
+  },
+  "alert_logic": {
+    "thresholds": "Fixed demo bands in metrics.py",
+    "reminders": "Frontend rotation every 60 seconds when visible",
+    "reports": "Rule-based report generator on explicit session finish",
+    "earth_reply": "Simulated; no actual Earth uplink"
+  }
+}

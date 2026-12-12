@@ -8,7 +8,7 @@ The site runs as a static Next.js export. The current branch contains the approv
 - [Homepage hero brief](briefs/homepage-hero.md) and [Projects and Contact brief](briefs/projects-contact.md) document the approved homepage layouts.
 - [Asset audit](../ASSET_AUDIT.md) is the original inventory and technical evidence audit. Some paths describe archival files held locally.
 - [Homepage QA](homepage/design-qa.md) describes the last completed homepage verification. The evidence folder includes browser recordings and the cropped, side-by-side motion reference.
-- [ENIAC implementation handoff](eniac/README.md) records the model provenance, verified behavior, and the remaining browser issue.
+- [ENIAC implementation handoff](eniac/README.md) records the model provenance, scroll measurements, and browser recordings.
 
 ## Asset locations
 

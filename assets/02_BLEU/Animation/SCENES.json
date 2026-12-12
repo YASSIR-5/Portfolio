@@ -1,0 +1,106 @@
+{
+  "scenes": [
+    {
+      "id": 1,
+      "title": "Orbital introduction",
+      "assets": [
+        "Research/NASA/",
+        "Branding/mascot-idle.svg",
+        "Branding/PALETTE.json"
+      ],
+      "animation": "Slow Earth drift, restrained orbital lines; reveal BLEU title and compact mission caption. Avoid fake flight UI claims.",
+      "facts": "Five-person NASA Space Apps prototype for astronaut health and wellbeing.",
+      "interactive": "Continue / skip intro; no autoplay audio."
+    },
+    {
+      "id": 2,
+      "title": "48-hour team sprint",
+      "assets": [
+        "HACKATHON_TIMELINE.json",
+        "Presentation/slides-contact-sheet.jpg"
+      ],
+      "animation": "Countdown from 48h as storytelling framing; reveal timestamped commit milestones without assigning invented hour marks to brainstorming.",
+      "facts": "Team-described 48-hour event; observed repository code window about 27 hours.",
+      "interactive": "Scrub actual commit timeline; distinguish unknown event times."
+    },
+    {
+      "id": 3,
+      "title": "The wellbeing challenge",
+      "assets": [
+        "Research/SOURCES.json",
+        "Presentation/slide-01.png"
+      ],
+      "animation": "Three short layers: isolation, monitoring load, communication separation. Numbers appear only with source citations.",
+      "facts": "Research supports mission stressors; BLEU outcomes were not clinically tested.",
+      "interactive": "Open source cards and aggregate sleep evidence."
+    },
+    {
+      "id": 4,
+      "title": "Reveal the application",
+      "assets": [
+        "Screenshots/01-dashboard-desktop.png",
+        "Screenshots/01-dashboard-mobile.png",
+        "Videos/application-walkthrough.mp4"
+      ],
+      "animation": "Orbital frame resolves into the real UI; octopus transitions from bottom corner into centered assistant crop.",
+      "facts": "Fresh local reproduction of repository app with synthetic data.",
+      "interactive": "Switch desktop/mobile; launch labelled silent recording."
+    },
+    {
+      "id": 5,
+      "title": "Health signals in context",
+      "assets": [
+        "DEMO_DATA.json",
+        "Screenshots/03-heart-rate-desktop.png",
+        "Screenshots/04-radiation-desktop.png",
+        "Screenshots/05-sleep-desktop.png"
+      ],
+      "animation": "Draw actual series on scroll; preserve time/value scales, show SYNTHETIC DATA throughout.",
+      "facts": "Heart rate BPM, dose rate µSv/h, sleep h. Demo bands are not clinical recommendations.",
+      "interactive": "Hover original data points; switch metric and time aggregation; no diagnostic score."
+    },
+    {
+      "id": 6,
+      "title": "AI engineering choices",
+      "assets": [
+        "AI_ARCHITECTURE.json",
+        "Architecture/01-current-inference-pipeline.svg",
+        "Architecture/02-proposed-local-architecture.svg"
+      ],
+      "animation": "Animate current remote path first. Dashed local path appears only when the user selects the separate local direction.",
+      "facts": "Current Groq prompting/context; user-reported Ollama Qwen model. No fine-tuning evidence.",
+      "interactive": "Toggle implemented / proposed; inspect payload fields and service boundaries."
+    },
+    {
+      "id": 7,
+      "title": "A reason to return",
+      "assets": [
+        "Screenshots/06-crew-life-desktop.png",
+        "DEMO_DATA.json",
+        "Branding/mascot-happy.svg"
+      ],
+      "animation": "Highlight seeded streak and badge progression, then shared challenge. Do not inflate engagement outcomes.",
+      "facts": "Gamification is functional demo state, not measured adherence improvement.",
+      "interactive": "Replay a labelled illustrative check-in completion; reset to repository seed."
+    },
+    {
+      "id": 8,
+      "title": "The team and demonstration",
+      "assets": [
+        "Presentation/PULSAR-original.pdf",
+        "Presentation/original-submission-1080p.mp4",
+        "Documentation/EVIDENCE_LEDGER.json"
+      ],
+      "animation": "Quiet end frame with team credit, individual role, repo and verified demo availability.",
+      "facts": "User led LLM integration and contributed software/UIUX; collaborative five-person project.",
+      "interactive": "Watch presentation after click; read contribution and limitations; no broken public demo button."
+    }
+  ],
+  "accessibility": {
+    "reduced_motion": "Static frame per scene; no parallax, countdown motion or auto-scrolling",
+    "keyboard": "All controls focusable; source links accessible",
+    "contrast": "Readable light text on opaque orbital panels",
+    "media": "Muted until explicit audio opt-in; captions for speech"
+  },
+  "asset_status": "Resolve paths through ASSET_MANIFEST.json. NASA folder / video names remain unavailable until present in manifest."
+}
