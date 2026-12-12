@@ -97,6 +97,7 @@
 }
 .eniac-hero__cue {
   position: absolute;
+  z-index: 2;
   bottom: 30px;
   left: var(--gutter);
   width: 46px;
