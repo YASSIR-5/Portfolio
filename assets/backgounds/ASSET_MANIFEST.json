@@ -1,0 +1,408 @@
+{
+  "phase": "2A",
+  "preparedAt": "2026-12-12",
+  "root": "assets/backgounds/",
+  "preview": {
+    "path": "PREVIEW.jpg",
+    "description": "Collapsed covers, individual expanded covers, contact background, and lighting comparison with the approved homepage.",
+    "dimensions": [
+      2080,
+      3430
+    ],
+    "bytes": 1223975
+  },
+  "dimensions": {
+    "expanded": [
+      2560,
+      1440
+    ],
+    "collapsed": [
+      1080,
+      1920
+    ],
+    "contact": [
+      2560,
+      1440
+    ],
+    "units": "pixels"
+  },
+  "usage": {
+    "baseBackground": "#192F25",
+    "titleInk": "#F3DFC0",
+    "cropCoordinates": "Percent from the top left. Use the matching composition for each accordion state. Protect the subject with the listed focal point if the aspect ratio changes.",
+    "credits": "Source and master files are reference and production materials. The top-level WebP files and specified transparent SVG layers are the web-ready options."
+  },
+  "projects": {
+    "ENIAC": {
+      "subject": "Assembled green ENIAC enclosure with the original Idle LCD expression",
+      "collapsed": {
+        "path": "ENIAC/collapsed.webp",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "objectPosition": "50% 42%",
+        "safeTitleZone": {
+          "area": "lower zone",
+          "normalizedTop": 0.77,
+          "creamContrastAt10thPercentile": 6.53
+        },
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "bytes": 30588,
+        "format": "WebP"
+      },
+      "expanded": {
+        "path": "ENIAC/expanded.webp",
+        "focalPoint": {
+          "x": 51,
+          "y": 43
+        },
+        "objectPosition": "51% 43%",
+        "safeTitleZone": {
+          "area": "lower-left",
+          "normalizedTop": 0.79,
+          "creamContrastAt10thPercentile": 7.8
+        },
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "bytes": 53936,
+        "format": "WebP"
+      },
+      "masters": [
+        "ENIAC/source/expanded-master.png",
+        "ENIAC/source/collapsed-master.png",
+        "ENIAC/source/eniac-studio.blend",
+        "ENIAC/source/rounded-v3-tessellation.json"
+      ],
+      "sources": [
+        "assets/work/portfolio-handoff/01_ENIAC/3D/Source/ENIAC_V3_Enclosure.step",
+        "assets/work/portfolio-handoff/01_ENIAC/3D/Source/ENIAC_V3.f3d",
+        "assets/work/portfolio-handoff/01_ENIAC/3D/Web/ENIAC_V3_CAD_With_References.glb",
+        "assets/work/portfolio-handoff/01_ENIAC/3D/Textures/Faces/Idle.png",
+        "assets/work/portfolio-handoff/01_ENIAC/Renders/ENIAC_V3_fusion_preview.png",
+        "Owner-supplied photos of the physical green prototype"
+      ],
+      "method": "Blender 4.5 Cycles renders the three visible V3 solids re-tessellated from the Fusion STEP with a 0.045 mm linear deflection and analytic surface normals. The LCD uses the V3 legacy fit reference for the original Idle artwork. Only one display reference is visible. The photos inform the green appearance and recess.",
+      "limitation": "The green material is a photo-informed rendering choice. Polymer, calibrated color, and exact finish have not been independently measured. The display is shown at the documented fit-reference placement."
+    },
+    "BLEU": {
+      "subject": "Original BLEU octopus in the recovered happy expression",
+      "collapsed": {
+        "path": "BLEU/collapsed.webp",
+        "focalPoint": {
+          "x": 50,
+          "y": 44
+        },
+        "objectPosition": "50% 44%",
+        "safeTitleZone": {
+          "area": "lower zone",
+          "normalizedTop": 0.76,
+          "creamContrastAt10thPercentile": 14.48
+        },
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "bytes": 42580,
+        "format": "WebP"
+      },
+      "expanded": {
+        "path": "BLEU/expanded.webp",
+        "focalPoint": {
+          "x": 51,
+          "y": 41
+        },
+        "objectPosition": "51% 41%",
+        "safeTitleZone": {
+          "area": "lower-left",
+          "normalizedTop": 0.76,
+          "creamContrastAt10thPercentile": 14.48
+        },
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "bytes": 61656,
+        "format": "WebP"
+      },
+      "masters": [
+        "BLEU/source/expanded-master.png",
+        "BLEU/source/collapsed-master.png",
+        "BLEU/source/orbital-background-original.png",
+        "BLEU/source/mascot-happy.svg",
+        "BLEU/source/mascot-happy.png"
+      ],
+      "sources": [
+        "assets/02_BLEU/Branding/mascot-happy.svg",
+        "assets/02_BLEU/Branding/mascot-happy.png",
+        "assets/02_BLEU/Branding/README.md"
+      ],
+      "method": "Source mascot composited over a separately generated midnight orbital atmosphere. The original sprite proportions and colours are preserved."
+    },
+    "Stage": {
+      "subject": "Packet Tracer internship topology reconstructed from the final report",
+      "collapsed": {
+        "path": "Stage/collapsed.webp",
+        "focalPoint": {
+          "x": 50,
+          "y": 40
+        },
+        "objectPosition": "50% 40%",
+        "safeTitleZone": {
+          "area": "lower zone",
+          "normalizedTop": 0.79,
+          "creamContrastAt10thPercentile": 14.07
+        },
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "bytes": 42232,
+        "format": "WebP"
+      },
+      "expanded": {
+        "path": "Stage/expanded.webp",
+        "focalPoint": {
+          "x": 50,
+          "y": 46
+        },
+        "objectPosition": "50% 46%",
+        "safeTitleZone": {
+          "area": "lower-left",
+          "normalizedTop": 0.77,
+          "creamContrastAt10thPercentile": 14.02
+        },
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "bytes": 55756,
+        "format": "WebP"
+      },
+      "masters": [
+        "Stage/source/expanded-master.svg",
+        "Stage/source/collapsed-master.svg",
+        "Stage/topology.svg"
+      ],
+      "sources": [
+        "assets/Stage/Rapport de Stage (1).pdf, pp. 12–13"
+      ],
+      "layers": {
+        "diagram": "Stage/topology.svg",
+        "transparentLabels": "Stage/topology-labels.svg",
+        "labelAlignment": "Use the same 1600 × 900 viewBox and identical positioning as the expanded diagram. Both WebP covers omit the label layer."
+      },
+      "topology": {
+        "router": "R1-Gateway (Cisco 2911)",
+        "switch": "SW1-Core (Cisco 2960)",
+        "trunk": "802.1Q",
+        "vlans": [
+          {
+            "id": 10,
+            "name": "ADMIN",
+            "subnet": "10.0.10.0/24",
+            "simulationNodes": [
+              "Admin-PC"
+            ]
+          },
+          {
+            "id": 20,
+            "name": "MANAGEMENT",
+            "subnet": "10.0.20.0/24",
+            "simulationNodes": [
+              "Management-PC1",
+              "Management-PC2"
+            ]
+          },
+          {
+            "id": 30,
+            "name": "CCTV",
+            "subnet": "10.0.30.0/24",
+            "simulationNodes": [
+              "CCTV-PC1"
+            ]
+          },
+          {
+            "id": 40,
+            "name": "ACCUEIL",
+            "subnet": "10.0.40.0/24",
+            "simulationNodes": [
+              "Accueil-PC"
+            ]
+          },
+          {
+            "id": 50,
+            "name": "SERVER",
+            "subnet": "10.0.50.0/24",
+            "simulationNodes": [
+              "SRV1-DHCP-DNS"
+            ]
+          }
+        ]
+      },
+      "method": "Original vector illustration of the documented simulation with six branch connections from the switch. Device styling is illustrative."
+    },
+    "Web": {
+      "subject": "Two live homepage heroes presented as editorial previews",
+      "collapsed": {
+        "path": "Web/collapsed.webp",
+        "focalPoint": {
+          "x": 50,
+          "y": 49
+        },
+        "objectPosition": "50% 49%",
+        "safeTitleZone": {
+          "area": "lower zone",
+          "normalizedTop": 0.8,
+          "creamContrastAt10thPercentile": 7.15
+        },
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "bytes": 146798,
+        "format": "WebP"
+      },
+      "expanded": {
+        "path": "Web/expanded.webp",
+        "focalPoint": {
+          "x": 50,
+          "y": 47
+        },
+        "objectPosition": "50% 47%",
+        "safeTitleZone": {
+          "area": "lower-left",
+          "normalizedTop": 0.82,
+          "creamContrastAt10thPercentile": 7.55
+        },
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "bytes": 232588,
+        "format": "WebP"
+      },
+      "masters": [
+        "Web/source/expanded-master.png",
+        "Web/source/collapsed-master.png",
+        "Web/source/architecture-original.png"
+      ],
+      "sourceCaptures": [
+        {
+          "site": "Oussaid Tourisme",
+          "url": "https://oussaidtourisme.com/",
+          "capture": "Web/source/oussaid-hero.png",
+          "hero": "Discover the Magic of Marrakech"
+        },
+        {
+          "site": "Merrakechy Tours",
+          "url": "https://www.merrakechytours.com/",
+          "capture": "Web/source/merrakechy-hero.png",
+          "hero": "Hot Air Balloon Sunrise"
+        }
+      ],
+      "method": "Actual Chrome page screenshots at 1440 × 890 CSS pixels and device scale factor 2, captured after visible hero content and fonts loaded. Floating contact controls were hidden in the capture session. Merrakechy shows a genuine carousel slide. The previews were arranged with restrained perspective over a generated warm architectural plate."
+    },
+    "Erasmus": {
+      "subject": "The user’s original Erasmus group photograph with the European Commission’s French programme signature",
+      "collapsed": {
+        "path": "Erasmus/collapsed.webp",
+        "focalPoint": {
+          "x": 50,
+          "y": 44
+        },
+        "objectPosition": "50% 44%",
+        "safeTitleZone": {
+          "area": "lower zone",
+          "normalizedTop": 0.78,
+          "creamContrastAt10thPercentile": 11.36
+        },
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "bytes": 29910,
+        "format": "WebP"
+      },
+      "expanded": {
+        "path": "Erasmus/expanded.webp",
+        "focalPoint": {
+          "x": 50,
+          "y": 47
+        },
+        "objectPosition": "50% 47%",
+        "safeTitleZone": {
+          "area": "lower-left",
+          "normalizedTop": 0.81,
+          "creamContrastAt10thPercentile": 5.71
+        },
+        "dimensions": [
+          2560,
+          1440
+        ],
+        "bytes": 585014,
+        "format": "WebP"
+      },
+      "masters": [
+        "Erasmus/source/group-photo-original.jpg",
+        "Erasmus/source/expanded-master.png",
+        "Erasmus/source/collapsed-master.png",
+        "Erasmus/source/EPS_neg/Erasmus+_with_baseline-neg-ALL_lang_FR.eps",
+        "Erasmus/source/EPS_pos/Erasmus+_with_baseline-pos-ALL_lang_FR.eps"
+      ],
+      "sources": [
+        "User-supplied Erasmus group photo, 1600 × 1066",
+        "https://erasmus-plus.ec.europa.eu/communication-package-for-erasmus-2021-2027",
+        "https://ec.europa.eu/assets/eac/erasmus-plus/visual-identity-2021-2027/erasmus-signature-formatEPS.zip"
+      ],
+      "layers": {
+        "groupPhoto": "Erasmus/group-photo.webp",
+        "signature": "Erasmus/logo.svg",
+        "alternateSignature": "Erasmus/source/signature-positive.svg",
+        "recommendation": "Overlay the signature at 67% panel width with its centre around 39% from the top in the collapsed composition. In expanded view, use about 16% panel width in the upper-left. Use the darker blurred plate for the collapsed state and the original photo or clear expanded plate for the open state."
+      },
+      "limitation": "The sharp original is 1600 × 1066. The expanded master scales the supplied image while preserving every participant. The signature is shown over the covers in the preview and remains independent in the web files."
+    }
+  },
+  "contact": {
+    "path": "Contact/background.webp",
+    "focalPoint": {
+      "x": 77,
+      "y": 42
+    },
+    "objectPosition": "77% 42%",
+    "safeTitleZone": {
+      "area": "left two-thirds",
+      "normalizedTop": 0,
+      "creamContrastAt10thPercentile": 13.46
+    },
+    "master": "Contact/source/background-master.png",
+    "original": "Contact/source/background-original.png",
+    "description": "Dark green curved plaster with a soft warm grazing light. Place cream display type in the quiet left field.",
+    "dimensions": [
+      2560,
+      1440
+    ],
+    "bytes": 92346,
+    "format": "WebP"
+  },
+  "imageGeneration": {
+    "tool": "Built-in ImageGen",
+    "purpose": "Background plates for BLEU, Web and Contact",
+    "nativeDimensions": [
+      1672,
+      941
+    ],
+    "deliveryNote": "Original generated masters are preserved. The 2560 × 1440 WebP or composite masters use resampled plates.",
+    "prompts": {
+      "Contact": "Use case: photorealistic-natural. Asset: empty landscape photographic background for the contact section of an engineering portfolio, 16:9 horizontal framing at the highest supported resolution. A close architectural interior of monumental, concave forest-green and near-black curved plaster walls, with two broad surfaces sweeping into one another on the right, one grazing reflection across a sculptural edge, real subtle limewash grain, atmospheric deep shadows. Restrained soft warm light from top-right, fine photographic texture, rich charcoal-green black levels. Keep the whole left two-thirds and the middle-lower area quiet, very dark, uncluttered negative space for large cream typography. Asymmetric and elegant, dimensional like a photograph of a real interior. Empty scene. No person, no face, no objects, no stairs, no gold line or divider, no graphic overlays, no lettering or marks whatsoever.",
+      "Web": "Use case: photorealistic-natural. Asset: photographic background plate for two real web design screenshots which will be placed later, wide horizontal 16:9. An abstract architectural wall of warm gray-brown plaster and a softly lit shallow stone recess, premium understated editorial photography. Interplay of soft sun and a single natural diagonal window shadow. Muted cinnamon and warm architectural grey where light strikes, darker umber in shadow. Very soft real surface texture. Leave middle and upper-middle visually quiet so two previews will read clearly; let the lower quarter fall naturally into deeper shade to support cream typography. Quiet spatial depth, with no freestanding objects, no visible windows, no photographs, no cards, no devices, no logos, no text, no humans.",
+      "BLEU": "Use case: stylized-concept. Asset: cinematic 16:9 background plate for an existing blue mascot that will be composited later, with deep midnight ink-blue atmosphere and delicate scientific orbital geometry. Near-black upper corners and dark lower quarter, an extremely soft and broad blue atmospheric light to the upper-middle, fine sparse starlight, and one barely visible oblique elliptical orbital trace on the outer edges. Subtle dark-blue cloud-like haze, rich photographic gradients, cool palette with cobalt only in very small accents. The middle must stay restrained and simple behind a real existing flat-color illustration. No mascot or foreground subject, no planet, no spacecraft, no dashboard, no circuitry, no readable characters or labels. No vivid neon, no lens flare, no sweeping bright long-exposure trails, no flashy composition."
+    }
+  }
+}
