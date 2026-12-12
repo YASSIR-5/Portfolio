@@ -269,20 +269,6 @@
   pointer-events: none;
 }
 
-.home-project-curtain {
-  display: flow-root;
-  position: relative;
-  z-index: 1;
-  background: var(--paper);
-  padding-top: clamp(25px, 4.1vw, 75px);
-}
-
-.home-project-curtain:focus { outline: none; }
-
-@media (min-width: 761px) {
-  .home-project-curtain { min-height: 100svh; }
-}
-
 @media (min-width: 761px) and (max-aspect-ratio: 4/3) {
   .home-hero__copy { left: 7%; top: 25%; }
   .home-hero__portrait-drift { width: 76vw; left: 34%; top: 7%; }

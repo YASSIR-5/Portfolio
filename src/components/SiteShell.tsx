@@ -112,6 +112,6 @@ export default function SiteShell({ children }: { children: ReactNode }) {
     <a className="skip-link" href="#main">{copy("Aller au contenu", "Skip to content")[language]}</a>
     {pathname !== "/" && <Header />}
     {children}
-    <Footer />
+    {pathname !== "/" && <Footer />}
   </LanguageContext.Provider>;
 }

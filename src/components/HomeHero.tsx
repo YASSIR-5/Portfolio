@@ -5,8 +5,9 @@ import { ArrowDown } from "lucide-react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { copy, ui } from "@/content/site";
+import { homeContact } from "@/content/home";
 import { heroAssets } from "@/content/hero-assets";
-import { ContactControls, LanguageSwitcher, useLanguage } from "./SiteShell";
+import { LanguageSwitcher, useLanguage } from "./SiteShell";
 import "./home-hero.css";
 
 const art = "/media/personal/hero/";
@@ -39,8 +40,7 @@ export default function HomeHero() {
 
   useLayoutEffect(() => {
     const element = scene.current;
-    const projectSection = document.getElementById("projects");
-    if (!element || !projectSection) return;
+    if (!element) return;
     window.dispatchEvent(new Event(readyEvent));
     gsap.registerPlugin(ScrollTrigger);
     const media = gsap.matchMedia();
@@ -75,29 +75,6 @@ export default function HomeHero() {
         ScrollTrigger.refresh();
       });
       return () => { bob?.kill(); };
-    }, element);
-
-    media.add("(min-width: 761px) and (prefers-reduced-motion: no-preference)", () => {
-      const rise = gsap.timeline({
-        defaults: { ease: "none" },
-        scrollTrigger: {
-          trigger: element,
-          start: "top top",
-          end: () => "+=" + element.offsetHeight,
-          pin: true,
-          pinSpacing: false,
-          scrub: true,
-          invalidateOnRefresh: true,
-        },
-      });
-      rise.to(select(".home-hero__plate-drift"), { yPercent: -3.4, scale: 1.055, duration: 1 }, 0)
-        .to(select(".home-hero__portrait-drift"), { y: () => -element.offsetHeight * 0.102, duration: 1 }, 0)
-        .to(select(".home-hero__copy"), { y: () => -element.offsetHeight * 0.175, duration: 1 }, 0)
-        .to(select(".home-hero__circuit"), { y: () => -element.offsetHeight * 0.08, duration: 1 }, 0)
-        .to(select(".home-hero__foreground"), { y: () => -element.offsetHeight * 0.095, duration: 1 }, 0)
-        .to(select(".home-hero__cue-wrap"), { opacity: 0, y: -21, duration: 0.29 }, 0)
-        .fromTo(projectSection, { clipPath: "inset(11% 0 0 0 round 43% 43% 0 0 / 11% 11% 0 0)" },
-          { clipPath: "inset(0% 0 0 0 round 0% 0% 0 0 / 0% 0% 0 0)", duration: 0.73 }, 0.14);
     }, element);
 
     const onPageShow = (event: PageTransitionEvent) => {
@@ -137,7 +114,7 @@ export default function HomeHero() {
 
       <nav className="home-hero__nav" aria-label={copy("Navigation", "Navigation")[language]}>
         <span className="home-hero__nav-group"><a href="#contact">{ui.contact[language]}</a></span>
-        <span className="home-hero__nav-group"><ContactControls compact /></span>
+        <span className="home-hero__nav-group"><a href={homeContact.cv} target="_blank" rel="noopener noreferrer">CV</a></span>
         <span className="home-hero__nav-group"><LanguageSwitcher /></span>
       </nav>
 

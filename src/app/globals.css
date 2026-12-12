@@ -54,45 +54,6 @@ img { object-fit: cover; }
 .home-summary { max-width: 350px; align-self: end; padding-bottom: 5px; }
 .home-summary > p { font-size: clamp(.99rem, 1.35vw, 1.17rem); color: #344a3c; line-height: 1.55; }
 .availability { display: flex; align-items: center; gap: 9px; font-size: .79rem; text-transform: uppercase; letter-spacing: .075em; font-weight: 800; border-top: 1px solid var(--line); margin-top: 19px; padding-top: 13px; }
-.project-accordion { display: flex; height: clamp(365px, 52vh, 570px); gap: 8px; position: relative; }
-.accordion-panel { --panel-bg: #14251e; --overlay: #051d13; --panel-ink: #f5f2e8; flex: 1 1 0; min-width: 0; position: relative; isolation: isolate; overflow: hidden; color: var(--panel-ink); background: var(--panel-bg); transition: flex-grow .58s cubic-bezier(.22,.74,.15,1); }
-.accordion-panel.is-active { flex-grow: 4.28; }
-.accordion-panel:focus-visible { outline-offset: -5px; z-index: 2; }
-.accordion-image, .panel-shade { position: absolute; inset: 0; }
-.accordion-image { overflow: hidden; }
-.accordion-image img { width: 100%; height: 100%; position: absolute; transform: scale(1.1); transition: transform .72s cubic-bezier(.22,.74,.15,1), opacity .5s; }
-.accordion-panel.is-active img { transform: scale(1.02); }
-.panel-shade { pointer-events: none; background: linear-gradient(0deg, color-mix(in srgb, var(--overlay) 96%, transparent) 3%, color-mix(in srgb, var(--overlay) 60%, transparent) 32%, transparent 76%); }
-.panel-eniac .accordion-image img { object-position: 54% 34%; filter: saturate(.8) brightness(1.14); }
-.panel-bleu { --panel-bg: #103962; --overlay: #08223c; }
-.panel-bleu .accordion-image img { object-fit: cover; object-position: 52%; filter: saturate(.88) brightness(.77); }
-.panel-internship { --panel-bg: #102c3c; --overlay: #071d27; }
-.panel-internship .accordion-image img { object-position: 51% 31%; mix-blend-mode: screen; opacity: .8; filter: invert(1) hue-rotate(135deg) contrast(1.4); }
-.panel-web { --panel-bg: #a83b31; --overlay: #541a17; }
-.panel-web .browser-art { width: 140%; position: absolute; left: 48%; top: 32%; transform: translate(-50%,-25%) rotate(-12deg); opacity: .92; }
-.panel-erasmus { --panel-bg: #8c5637; --overlay: #301f12; }
-.panel-erasmus .accordion-image img { object-position: 48% 52%; filter: saturate(.92); }
-.panel-marker { position: absolute; right: 14px; top: 14px; width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid #ffffff79; background: #10191450; z-index: 1; pointer-events: none; }
-.panel-compact, .panel-expanded { position: absolute; pointer-events: none; }
-.panel-compact { left: clamp(10px, 1.6vw, 23px); bottom: 23px; display: flex; flex-direction: column; gap: 6px; writing-mode: vertical-rl; transform: rotate(180deg); opacity: 1; transition: opacity .16s; align-items: flex-start; }
-.panel-compact span { font-family: var(--display); font-size: clamp(1.32rem, 2.55vw, 2.35rem); line-height: 1; font-weight: 560; }
-.panel-compact small { font-size: .75rem; letter-spacing: .02em; line-height: 1.1; color: #fffdf4df; font-weight: 670; }
-.panel-expanded { bottom: 25px; left: clamp(20px, 2.9vw, 40px); right: 22px; display: flex; flex-direction: column; gap: 8px; opacity: 0; transform: translateY(14px); transition: opacity .15s, transform .35s ease; }
-.panel-expanded strong { font-family: var(--display); font-weight: 580; line-height: .9; font-size: clamp(2.7rem, 6.4vw, 6rem); letter-spacing: -.045em; overflow-wrap: normal; }
-.panel-web .panel-expanded strong, .panel-internship .panel-expanded strong { font-size: clamp(2.25rem, 4.8vw, 4.7rem); }
-.panel-expanded > .small-label { font-size: .69rem; letter-spacing: .095em; color: #fffdf1df; }
-.panel-expanded .image-label { letter-spacing: .045em; font-size: .66rem; }
-.panel-description { font-size: clamp(.95rem, 1.6vw, 1.36rem); font-weight: 720; color: #fffdf8; line-height: 1.2; }
-.panel-open { border-top: 1px solid #fefbf070; display: inline-block; width: fit-content; padding-top: 8px; margin-top: 5px; font-size: .82rem; font-weight: 800; }
-.accordion-panel.is-active .panel-compact { opacity: 0; }
-.accordion-panel.is-active .panel-expanded { opacity: 1; transform: none; transition-delay: .20s; }
-.accordion-panel.is-active .panel-marker { background: var(--paper); color: var(--forest); border-color: var(--paper); }
-.accordion-note { display: flex; justify-content: space-between; color: var(--muted); border-bottom: 1px solid var(--line); margin-bottom: 56px; padding-block: 13px; }
-.pointer-aura { display: none; }
-@media (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .pointer-aura { display: block; position: absolute; z-index: 4; width: 29px; height: 29px; border-radius: 50%; border: 1px solid #ffffff80; opacity: 0; transform: translate(-50%,-50%); pointer-events: none; transition: opacity .2s; }
-  .project-accordion:hover .pointer-aura { opacity: 1; }
-}
 .site-footer { background: var(--forest); color: #f0e9da; scroll-margin-top: 18px; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 27px; padding-block: 42px; }
 .footer-title { display: flex; align-items: center; gap: 20px; }
@@ -387,8 +348,6 @@ input[type=range] { width: 100%; accent-color: var(--project-accent); height: 24
   .frame { width: calc(100% - 54px); }
   .home-intro { grid-template-columns: minmax(0,1.35fr) minmax(230px,.8fr); gap: 25px; }
   .home-intro h1 { font-size: clamp(3.4rem,8.4vw,6.25rem); }
-  .accordion-panel.is-active { flex-grow: 3.45; }
-  .panel-marker { width: 28px; height: 28px; right: 9px; top: 9px; }
 }
 @media(max-width: 760px) {
   .frame { width: calc(100% - 30px); }
@@ -404,18 +363,6 @@ input[type=range] { width: 100%; accent-color: var(--project-accent); height: 24
   .home-intro h1 { font-size: clamp(3.3rem,11.4vw,5.1rem); max-width: 13ch; }
   .home-summary > p { line-height: 1.45; }
   .availability { margin-top: 12px; padding-top: 10px; }
-  .project-accordion { height: auto; display: grid; gap: 7px; }
-  .accordion-panel { height: 111px; transition: height .42s cubic-bezier(.22,.74,.15,1); }
-  .accordion-panel.is-active { height: clamp(255px,42vh,310px); }
-  .accordion-panel img { object-position: 49% 45%; }
-  .panel-compact { writing-mode: horizontal-tb; transform: none; left: 15px; bottom: 12px; gap: 2px; }
-  .panel-compact span { font-size: 1.72rem; }
-  .panel-compact small { font-size: .78rem; }
-  .panel-expanded { left: 19px; bottom: 17px; gap: 6px; }
-  .panel-expanded strong { font-size: clamp(2.9rem,11.9vw,4.3rem); }
-  .panel-web .panel-expanded strong, .panel-internship .panel-expanded strong { font-size: clamp(2.55rem,9vw,3.8rem); }
-  .panel-web .browser-art { width: 62%; left: 64%; top: 17%; }
-  .accordion-note { margin-bottom: 35px; font-size: .62rem; }
   .footer-inner { flex-direction: column; align-items: flex-start; padding-block: 27px; gap: 21px; }
   .footer-title { gap: 13px; }
   .footer-title img { width: 47px; height: 62px; }
