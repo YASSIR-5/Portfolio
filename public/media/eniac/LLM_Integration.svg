@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="724" viewBox="0 0 1300 724" role="img" aria-labelledby="title description">
+<title id="title">Local processing and remote AI</title><desc id="description">Local routing and inference boundary for the current build. The connection list supplies the full conditions.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#77ac93"/></marker></defs>
+<rect width="1300" height="724" rx="14" fill="#121e19"/>
+<g font-family="Inter,Segoe UI,sans-serif">
+<text x="44" y="46" font-size="30" font-weight="700" fill="#f3eddb">Local processing and remote AI</text>
+<text x="44" y="74" font-size="15" fill="#b9c9bc">Local routing and inference boundary for the current build</text>
+<path d="M331.5 147 H527.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M764.5 147 H960.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M649.5 184 V200.5 H216.5 V217" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M331.5 259 H527.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M764.5 259 H960.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<g id="transcript"><rect x="101.5" y="112" width="230" height="72" rx="8" fill="#283447" stroke="#617c6e"/>
+<text x="115.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Filtered transcript</text>
+<text x="115.5" y="157" font-size="11.5" fill="#bfd2c4">Produced by Groq Whisper</text>
+</g>
+<g id="local"><rect x="534.5" y="112" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="548.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Deterministic routing</text>
+<text x="548.5" y="157" font-size="11.5" fill="#bfd2c4">Regex and utility services on Pi</text>
+</g>
+<g id="controller"><rect x="967.5" y="112" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="981.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Controller context</text>
+<text x="981.5" y="157" font-size="11.5" fill="#bfd2c4">Recent history and music context</text>
+</g>
+<g id="chat"><rect x="101.5" y="224" width="230" height="72" rx="8" fill="#283447" stroke="#617c6e"/>
+<text x="115.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Groq GPT-OSS</text>
+<text x="115.5" y="269" font-size="11.5" fill="#bfd2c4">20B normal; 120B complex path</text>
+</g>
+<g id="search"><rect x="534.5" y="224" width="230" height="72" rx="8" fill="#283447" stroke="#617c6e"/>
+<text x="548.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Groq browser search</text>
+<text x="548.5" y="269" font-size="11.5" fill="#bfd2c4">Explicit/selected remote lookup</text>
+</g>
+<g id="music"><rect x="967.5" y="224" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="981.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Music tool → session</text>
+<text x="981.5" y="269" font-size="11.5" fill="#bfd2c4">Validate action and arguments</text>
+</g>
+<path d="M44 337 H1256" stroke="#526a5c"/><text x="44" y="363" font-size="17" font-weight="700" fill="#f3eddb">Connections and conditions</text>
+<rect x="44" y="375" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="392" font-size="12.5" font-weight="650" fill="#edf0df">Filtered transcript → Deterministic routing</text>
+<text x="405" y="392" font-size="12.5" fill="#c8d6ca">Transcript received · Media controls, then explicit search, shutdown, restart prompt, local utility, then chat</text>
+<text x="56" y="426" font-size="12.5" font-weight="650" fill="#edf0df">Deterministic routing → Controller context</text>
+<text x="405" y="426" font-size="12.5" fill="#c8d6ca">Local result · Run on Pi and show state or speak as needed</text>
+<rect x="44" y="443" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="460" font-size="12.5" font-weight="650" fill="#edf0df">Deterministic routing → Groq GPT-OSS</text>
+<text x="405" y="460" font-size="12.5" fill="#c8d6ca">Conversation fallback · No general-purpose local LLM runtime in the inspected code</text>
+<text x="56" y="494" font-size="12.5" font-weight="650" fill="#edf0df">Controller context → Groq GPT-OSS</text>
+<text x="405" y="494" font-size="12.5" fill="#c8d6ca">History and context · At most 16 stored user/assistant messages; includes music context when active</text>
+<rect x="44" y="511" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="528" font-size="12.5" font-weight="650" fill="#edf0df">Deterministic routing → Groq browser search</text>
+<text x="405" y="528" font-size="12.5" fill="#c8d6ca">Explicit search · Direct search intent before ordinary local routing</text>
+<text x="56" y="562" font-size="12.5" font-weight="650" fill="#edf0df">Groq GPT-OSS → Groq browser search</text>
+<text x="405" y="562" font-size="12.5" fill="#c8d6ca">Search tool · Dedicated Groq browser search request can set Searching face</text>
+<rect x="44" y="579" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="596" font-size="12.5" font-weight="650" fill="#edf0df">Groq GPT-OSS → Music tool → session</text>
+<text x="405" y="596" font-size="12.5" fill="#c8d6ca">Music tool call · Validated operations hand back to controller</text>
+<text x="56" y="630" font-size="12.5" font-weight="650" fill="#edf0df">Music tool → session → Groq GPT-OSS</text>
+<text x="405" y="630" font-size="12.5" fill="#c8d6ca">DJ recommendation loop · Remote model returns candidate queries for local queue</text>
+<rect x="44" y="647" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="664" font-size="12.5" font-weight="650" fill="#edf0df">Groq GPT-OSS → Controller context</text>
+<text x="405" y="664" font-size="12.5" fill="#c8d6ca">Reply · Discard stale generations and pass reply to TTS</text>
+</g></svg>

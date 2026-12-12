@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="724" viewBox="0 0 1300 724" role="img" aria-labelledby="title description">
+<title id="title">Wake, listen, respond</title><desc id="description">Input capture, STT, routing and speech output. The connection list supplies the full conditions.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#77ac93"/></marker></defs>
+<rect width="1300" height="724" rx="14" fill="#121e19"/>
+<g font-family="Inter,Segoe UI,sans-serif">
+<text x="44" y="46" font-size="30" font-weight="700" fill="#f3eddb">Wake, listen, respond</text>
+<text x="44" y="74" font-size="15" fill="#b9c9bc">Input capture, STT, routing and speech output</text>
+<path d="M277.5 147 H365.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M602.5 147 H690.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M927.5 147 H1015.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M602.5 259 H690.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M927.5 259 H1015.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<g id="wake"><rect x="47.5" y="112" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="61.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Wake detector</text>
+<text x="61.5" y="157" font-size="11.5" fill="#bfd2c4">On-device ONNX keyword scoring</text>
+</g>
+<g id="capture"><rect x="372.5" y="112" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="386.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Voice capture</text>
+<text x="386.5" y="157" font-size="11.5" fill="#bfd2c4">VAD completes or times out</text>
+</g>
+<g id="resample"><rect x="697.5" y="112" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="711.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Audio preparation</text>
+<text x="711.5" y="157" font-size="11.5" fill="#bfd2c4">48 kHz to 16 kHz mono WAV</text>
+</g>
+<g id="transcribe"><rect x="1022.5" y="112" width="230" height="72" rx="8" fill="#283447" stroke="#617c6e"/>
+<text x="1036.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Groq Whisper</text>
+<text x="1036.5" y="157" font-size="11.5" fill="#bfd2c4">Verbose segments and text</text>
+</g>
+<g id="fallback"><rect x="47.5" y="224" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="61.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Ready state</text>
+<text x="61.5" y="269" font-size="11.5" fill="#bfd2c4">Ignore empty capture or show judge</text>
+</g>
+<g id="route"><rect x="372.5" y="224" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="386.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Command router</text>
+<text x="386.5" y="269" font-size="11.5" fill="#bfd2c4">Local command, search or chat</text>
+</g>
+<g id="synthesis"><rect x="697.5" y="224" width="230" height="72" rx="8" fill="#283447" stroke="#617c6e"/>
+<text x="711.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Edge TTS</text>
+<text x="711.5" y="269" font-size="11.5" fill="#bfd2c4">Ava Multilingual MP3 stream</text>
+</g>
+<g id="speak"><rect x="1022.5" y="224" width="230" height="72" rx="8" fill="#3b3527" stroke="#617c6e"/>
+<text x="1036.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">mpg123 → speaker</text>
+<text x="1036.5" y="269" font-size="11.5" fill="#bfd2c4">Speech callback updates face</text>
+</g>
+<path d="M44 337 H1256" stroke="#526a5c"/><text x="44" y="363" font-size="17" font-weight="700" fill="#f3eddb">Connections and conditions</text>
+<rect x="44" y="375" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="392" font-size="12.5" font-weight="650" fill="#edf0df">Wake detector → Voice capture</text>
+<text x="405" y="392" font-size="12.5" fill="#c8d6ca">Keyword accepted · Driver gives mic to command recorder</text>
+<text x="56" y="426" font-size="12.5" font-weight="650" fill="#edf0df">Voice capture → Audio preparation</text>
+<text x="405" y="426" font-size="12.5" fill="#c8d6ca">Speech ends · Wake detector rearms after capture</text>
+<rect x="44" y="443" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="460" font-size="12.5" font-weight="650" fill="#edf0df">Voice capture → Ready state</text>
+<text x="405" y="460" font-size="12.5" fill="#c8d6ca">No request · Judge then ready; music overlay clears without Judge</text>
+<text x="56" y="494" font-size="12.5" font-weight="650" fill="#edf0df">Audio preparation → Groq Whisper</text>
+<text x="405" y="494" font-size="12.5" fill="#c8d6ca">Send WAV · Groq request uses current recognition language</text>
+<rect x="44" y="511" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="528" font-size="12.5" font-weight="650" fill="#edf0df">Groq Whisper → Ready state</text>
+<text x="405" y="528" font-size="12.5" fill="#c8d6ca">Empty/error · Rejected speech returns to ready</text>
+<text x="56" y="562" font-size="12.5" font-weight="650" fill="#edf0df">Groq Whisper → Command router</text>
+<text x="405" y="562" font-size="12.5" fill="#c8d6ca">Reliable transcript · Default EN can be changed to FR or AR by spoken language request</text>
+<rect x="44" y="579" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="596" font-size="12.5" font-weight="650" fill="#edf0df">Command router → Edge TTS</text>
+<text x="405" y="596" font-size="12.5" fill="#c8d6ca">Reply needs speech · Clock can show silently. Music controls may omit spoken feedback.</text>
+<text x="56" y="630" font-size="12.5" font-weight="650" fill="#edf0df">Edge TTS → mpg123 → speaker</text>
+<text x="405" y="630" font-size="12.5" fill="#c8d6ca">First audio chunk · Pipe MP3 into cancellable local player</text>
+<rect x="44" y="647" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="664" font-size="12.5" font-weight="650" fill="#edf0df">mpg123 → speaker → Ready state</text>
+<text x="405" y="664" font-size="12.5" fill="#c8d6ca">Completion or interruption · Speech failure on reply path sets Error before ready; wake can preempt</text>
+</g></svg>

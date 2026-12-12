@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.npm-cache/
+*.tsbuildinfo
+next-env.d.ts
+/assets/
+/ASSET_AUDIT.md
