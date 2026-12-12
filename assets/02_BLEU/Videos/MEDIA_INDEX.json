@@ -1,0 +1,65 @@
+[
+  {
+    "file": "Videos/hero-loop-silent.mp4",
+    "source": "original-commercial-30s-4k.mp4",
+    "source_start_seconds": 0,
+    "duration_seconds": 6,
+    "audio": "removed",
+    "status": "silent derivative; not a new factual demonstration",
+    "captured": "supplied original"
+  },
+  {
+    "file": "Videos/feature-extract-silent.mp4",
+    "source": "original-commercial-30s-4k.mp4",
+    "source_start_seconds": 10,
+    "duration_seconds": 8,
+    "audio": "removed",
+    "status": "silent derivative; not a new factual demonstration",
+    "captured": "supplied original"
+  },
+  {
+    "file": "Videos/assistant-extract-silent.mp4",
+    "source": "original-commercial-30s-4k.mp4",
+    "source_start_seconds": 15,
+    "duration_seconds": 5,
+    "audio": "removed",
+    "status": "silent derivative; not a new factual demonstration",
+    "captured": "supplied original"
+  },
+  {
+    "file": "Videos/application-walkthrough.mp4",
+    "source": "application-walkthrough-raw.webm",
+    "source_start_seconds": 10,
+    "duration_seconds": 35,
+    "audio": "removed",
+    "status": "silent derivative; not a new factual demonstration",
+    "captured": "2026-12-10"
+  },
+  {
+    "file": "Videos/check-in-walkthrough.mp4",
+    "source": "check-in-walkthrough-raw.webm",
+    "source_start_seconds": 9.813333333333334,
+    "duration_seconds": 19.44,
+    "audio": "removed",
+    "status": "silent derivative; not a new factual demonstration",
+    "captured": "2026-12-10"
+  },
+  {
+    "file": "Presentation/original-commercial-30s-4k.mp4",
+    "status": "original archive; soundtrack/footage rights unverified",
+    "probe": {
+      "duration": "00:00:30.00",
+      "video": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 3840x2160, 79288 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+      "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 337 kb/s (default)"
+    }
+  },
+  {
+    "file": "Presentation/original-submission-1080p.mp4",
+    "status": "original archive; soundtrack/footage rights unverified",
+    "probe": {
+      "duration": "00:00:30.00",
+      "video": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1920x1080, 2008 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+      "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 324 kb/s (default)"
+    }
+  }
+]
