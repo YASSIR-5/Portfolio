@@ -1,6 +1,6 @@
 # Portfolio handoff
 
-The site runs as a static Next.js export. The current branch contains the approved homepage, its project accordion and scroll curtains, and the latest dedicated ENIAC page. The other project routes are available in the existing export. Run `npm ci`, `npm run build`, and `npm run preview` to open a production-style preview. The preview serves `out/` on port 4173 by default. Local testing used port 3037.
+The site runs as a static Next.js export. It includes the approved homepage and five dedicated project showcases. Run `npm ci`, `npm run build`, and `npm run preview` to open a production-style preview. The preview serves `out/` on port 4173 by default. Local testing used port 3037.
 
 ## Start here
 
@@ -9,6 +9,10 @@ The site runs as a static Next.js export. The current branch contains the approv
 - [Asset audit](../ASSET_AUDIT.md) is the original inventory and technical evidence audit. Some paths describe archival files held locally.
 - [Homepage QA](homepage/design-qa.md) describes the last completed homepage verification. The evidence folder includes browser recordings and the cropped, side-by-side motion reference.
 - [ENIAC implementation handoff](eniac/README.md) records the model provenance, scroll measurements, and browser recordings.
+- [BLEU](../src/projects/Bleu.tsx) presents the original 1080p team submission and a pinned walkthrough built from authentic application captures. The recorded demo works without a public deployment URL.
+- [Stage](../src/projects/Internship.tsx) uses photographs and test captures from the final report. The diagram and results describe the Cisco Packet Tracer simulation.
+- [Web development](../src/projects/Freelance.tsx) uses the two supplied desktop captures and provides mouse drag, touch swipe, trackpad, and keyboard navigation. The source URLs live in [the carousel content](../src/content/freelance.ts).
+- [Erasmus+ gallery content](../src/content/erasmus.ts) contains the authentic group photo and explicitly labelled illustrative placeholders. The optional film scene appears when `shortFilm.src` points to the original film.
 
 ## Asset locations
 
