@@ -2,7 +2,7 @@ import { projects, type ProjectSlug } from "@/content/site";
 
 type HomePosition = { scroll: number; project: ProjectSlug };
 
-const showcaseProjects = new Set<string>(["eniac", "bleu", "internship"]);
+const showcaseProjects = new Set<string>(["eniac", "bleu", "internship", "web-development"]);
 
 export function hasProjectShowcase(slug: string) {
   return showcaseProjects.has(slug);
