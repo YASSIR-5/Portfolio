@@ -19,7 +19,6 @@ The site runs as a static Next.js export. The current branch contains the approv
 | [assets/work/portfolio-handoff/01_ENIAC](../assets/work/portfolio-handoff/01_ENIAC) | Native Fusion, STEP and STL sources, original web exports, appearance and pose records, faces, and documentation |
 | [handoff/eniac](eniac) | The three original photo inputs, current mesh export working files, and browser evidence |
 | [assets/02_BLEU](../assets/02_BLEU) | Technical brief, capture set, synthetic datasets, diagrams, branding, silent demo media, and source credits |
-| [assets/Stage](../assets/Stage) | Final internship report for the documented Packet Tracer simulation |
 | [assets/Personel](../assets/Personel) | Personal source photo and approved homepage visual reference |
 
-The runtime copy of the CV is [already in public media](../public/media/home/yassir-ait-ali-cv.pdf). The handoff leaves archival duplicates, local tool environments, the BLEU soundtrack masters and standalone team portrait crops in local storage. The original desktop capture contains chat interface content. Cropped motion-reference frames and browser recordings are in [homepage evidence](homepage/evidence).
+The runtime copy of the CV is [already in public media](../public/media/home/yassir-ait-ali-cv.pdf). The complete Stage internship report is a local reference for the Packet Tracer simulation. The handoff leaves archival duplicates, local tool environments, the BLEU soundtrack masters and standalone team portrait crops in local storage. The original desktop capture contains chat interface content. Cropped motion-reference frames and browser recordings are in [homepage evidence](homepage/evidence).
