@@ -79,6 +79,10 @@ export default function ErasmusGallery() {
     if (!gallery || !viewer) return;
     gsap.registerPlugin(ScrollTrigger);
     const photos = [...gallery.querySelectorAll<HTMLButtonElement>(".erasmus-photo")];
+    const pictures = photos.map(photo => photo.querySelector("img")!);
+    function loadPicture(picture: HTMLImageElement) {
+      if (!picture.hasAttribute("src") && picture.dataset.source) picture.src = picture.dataset.source;
+    }
     const media = gsap.matchMedia();
     const blockWheel = (event: WheelEvent) => event.preventDefault();
     viewer.addEventListener("wheel", blockWheel, { passive: false });
@@ -88,6 +92,16 @@ export default function ErasmusGallery() {
       const turn = { value: 0 };
       let radius = 0;
       let pitch = 0;
+      let near = false;
+      let paintedFirst = 0;
+      let paintedLast = -1;
+      const approach = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        near = true;
+        approach.disconnect();
+        draw();
+      }, { rootMargin: "540px 0px" });
+      approach.observe(gallery);
       function measure() {
         const { clientWidth: width, clientHeight: height } = gallery!;
         radius = Math.min(width * .32, 490);
@@ -96,14 +110,31 @@ export default function ErasmusGallery() {
 
       function draw() {
         gallery!.style.setProperty("--spiral-progress", String(turn.value / (photos.length - 1)));
-        for (const [index, photo] of photos.entries()) {
+        const first = Math.max(0, Math.ceil(turn.value - 3.1));
+        const last = Math.min(photos.length - 1, Math.floor(turn.value + 3.1));
+        for (let index = paintedFirst; index <= paintedLast; index++) {
+          if (index >= first && index <= last) continue;
+          photos[index].style.visibility = "hidden";
+          photos[index].tabIndex = -1;
+        }
+        for (let index = first; index <= last; index++) {
+          const photo = photos[index];
           const offset = index - turn.value;
           const angle = offset * .89;
           const distance = Math.abs(offset);
           photo.style.transform = `translate(-50%, -50%) translate3d(${Math.sin(angle) * radius}px,${offset * pitch}px,${(Math.cos(angle) - 1) * radius}px) rotateY(${Math.sin(angle) * 47}deg) rotateZ(${Math.sin(angle) * 6}deg)`;
           photo.style.opacity = String(Math.max(0, 1 - Math.max(0, distance - .55) * .282));
-          photo.style.visibility = distance < 3.1 ? "visible" : "hidden";
+          photo.style.visibility = "visible";
           photo.tabIndex = distance < 1.55 ? 0 : -1;
+        }
+        paintedFirst = first;
+        paintedLast = last;
+        if (near) {
+          const ahead = Math.min(photos.length - 1, last + 2);
+          for (let index = Math.max(0, first - 2); index <= ahead; index++) {
+            if (pictures[index].loading !== "eager") pictures[index].loading = "eager";
+            loadPicture(pictures[index]);
+          }
         }
       }
 
@@ -112,13 +143,18 @@ export default function ErasmusGallery() {
       gsap.timeline({
         defaults: { ease: "none", duration: 1 },
         scrollTrigger: {
-          trigger: gallery, start: "top top", end: () => `+=${gallery.offsetHeight * 4.65}`,
+          trigger: gallery, start: "top top",
+          end: () => {
+            const step = Math.min(235, Math.max(155, gallery.offsetHeight * .245));
+            return `+=${Math.max(gallery.offsetHeight * 4.65, (photos.length - 1) * step)}`;
+          },
           pin: true, scrub: true, invalidateOnRefresh: true,
           onRefresh() { measure(); draw(); },
         },
         onUpdate: draw,
       }).to(turn, { value: photos.length - 1 });
       return () => {
+        approach.disconnect();
         delete gallery.dataset.motion;
         gallery.style.removeProperty("--spiral-progress");
         for (const photo of photos) {
@@ -128,6 +164,10 @@ export default function ErasmusGallery() {
           photo.tabIndex = 0;
         }
       };
+    });
+    media.add(reducedMotion, () => {
+      pictures.forEach(loadPicture);
+      photos.forEach(photo => { photo.tabIndex = 0; });
     });
 
     return () => {
@@ -162,6 +202,7 @@ export default function ErasmusGallery() {
     const width = source.offsetWidth;
     const height = source.offsetHeight;
     const opacity = Number(getComputedStyle(source).opacity);
+    const asset = galleryPhotos[index];
     const scroll = window.scrollY;
     flushSync(() => setSelected(index));
     viewer.showModal();
@@ -171,12 +212,19 @@ export default function ErasmusGallery() {
     source.dataset.inViewer = "";
     const reduced = matchMedia(reducedMotion).matches;
     const motion: Flight = {
-      source, start, end: fittedCorners(viewer, picture.naturalWidth / picture.naturalHeight),
+      source, start, end: fittedCorners(viewer, asset.width / asset.height),
       width, height, opacity, progress: reduced ? 1 : 0, scroll, closing: false,
     };
     flight.current = motion;
     drawFlight();
     if (!reduced) gsap.to(motion, { progress: 1, duration: .68, ease: "power3.inOut", onUpdate: drawFlight });
+    if (asset.preview) {
+      const full = new Image();
+      full.src = asset.image;
+      full.decode().then(() => {
+        if (flight.current === motion && !motion.closing && image.current) image.current.src = full.src;
+      }).catch(() => undefined);
+    }
   }
 
   function close() {
@@ -210,11 +258,11 @@ export default function ErasmusGallery() {
     <div className="erasmus-gallery__stage" ref={stage}>
       <div className="erasmus-gallery__space">
         {galleryPhotos.map((item, index) =>
-          <button type="button" className="erasmus-photo" key={item.id} data-photo={item.id}
-            style={{ "--photo-ratio": item.placeholder ? 1 : 1600 / 1066 } as CSSProperties}
+          <button type="button" className="erasmus-photo" key={item.id} data-photo={item.id} tabIndex={index <= 1 ? 0 : -1}
+            style={{ "--photo-ratio": item.width / item.height } as CSSProperties}
             aria-label={item.placeholder ? `${item.alt[language]} · ${illustration[language]}` : item.alt[language]}
             onClick={event => expand(event.currentTarget, index)}>
-            <img src={item.image} alt="" width={item.placeholder ? 508 : 1600} height={item.placeholder ? 508 : 1066}
+            <img src={index <= 2 ? item.preview ?? item.image : undefined} data-source={item.preview ?? item.image} alt="" width={item.width} height={item.height}
               loading="lazy" decoding="async" />
             {corners.map(corner => <span className="erasmus-photo__corner" data-corner={corner} key={corner} aria-hidden="true" />)}
           </button>)}
@@ -228,7 +276,7 @@ export default function ErasmusGallery() {
         if (["PageUp", "PageDown", "Home", "End", "ArrowUp", "ArrowDown"].includes(event.key)) event.preventDefault();
       }}>
       <div className="erasmus-viewer__shade" aria-hidden="true" />
-      {photo && <img className="erasmus-viewer__image" ref={image} src={photo.image} alt={photo.alt[language]} />}
+      {photo && <img className="erasmus-viewer__image" ref={image} src={photo.preview ?? photo.image} alt={photo.alt[language]} />}
       <button className="erasmus-viewer__close" type="button" aria-label={copy("Fermer la photographie", "Close photograph")[language]}
         onClick={close}><X size={24} strokeWidth={1.6} aria-hidden="true" /></button>
       {photo && <p className="erasmus-viewer__caption">{photo.placeholder ? illustration[language] : photo.caption?.[language]}</p>}

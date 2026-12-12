@@ -149,10 +149,11 @@
   position: absolute;
   left: 50%;
   top: 50%;
-  width: clamp(230px,33vw,485px);
+  width: min(clamp(230px,33vw,485px), calc(63svh * var(--photo-ratio,1)));
   transform-style: preserve-3d;
   transform-origin: center;
   backface-visibility: hidden;
+  visibility: hidden;
 }
 .erasmus-gallery__stage[data-motion] .erasmus-gallery__progress {
   display: block;

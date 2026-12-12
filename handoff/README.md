@@ -12,7 +12,7 @@ The site runs as a static Next.js export. It includes the approved homepage and 
 - [BLEU](../src/projects/Bleu.tsx) presents the original 1080p team submission and a pinned walkthrough built from authentic application captures. The recorded demo works without a public deployment URL.
 - [Stage](../src/projects/Internship.tsx) uses photographs and test captures from the final report. The diagram and results describe the Cisco Packet Tracer simulation.
 - [Web development](../src/projects/Freelance.tsx) uses the two supplied desktop captures and provides mouse drag, touch swipe, trackpad, and keyboard navigation. The source URLs live in [the carousel content](../src/content/freelance.ts).
-- [Erasmus+ gallery content](../src/content/erasmus.ts) contains the authentic group photo and explicitly labelled illustrative placeholders. The optional film scene appears when `shortFilm.src` points to the original film.
+- [Erasmus+ gallery content](../src/content/erasmus-camera.json) describes 62 authentic photographs selected from the shared Camera Pictures folder. Each image has a lightweight spiral preview and a larger enlargement. The optional film scene appears when `shortFilm.src` points to the original film.
 
 ## Asset locations
 

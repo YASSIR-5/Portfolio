@@ -45,7 +45,9 @@ export default function Erasmus() {
     <section className="erasmus-gallery" aria-labelledby="erasmus-gallery-title" data-reveal-scene>
       <div className="erasmus-gallery__intro">
         <h2 className="erasmus-mask" id="erasmus-gallery-title"><span data-masked>{copy("La galerie en spirale.", "The spiral gallery.")[language]}</span></h2>
-        {hasIllustrations && <p>{copy("La galerie associe la photo de groupe à des illustrations en attendant les autres photos originales.", "The gallery pairs the group photograph with illustrations while the other original photographs are pending.")[language]}</p>}
+        <p>{(hasIllustrations
+          ? copy("La galerie associe la photo de groupe à des illustrations en attendant les autres photos originales.", "The gallery pairs the group photograph with illustrations while the other original photographs are pending.")
+          : copy("Défilez pour parcourir les photos. Sélectionnez-en une pour l’agrandir.", "Scroll to explore the photographs. Select one to enlarge it."))[language]}</p>
       </div>
       <ErasmusGallery />
     </section>
