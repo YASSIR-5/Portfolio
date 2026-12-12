@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "title": "ENIAC software architecture",
+  "scope": "Raspberry Pi runtime, local services and network boundaries",
+  "verification": "Static inspection of local v2.7 working tree; no hardware or network execution.",
+  "nodes": [
+    {
+      "id": "input",
+      "label": "USB microphone",
+      "description": "48 kHz mono input via sounddevice",
+      "domain": "Hardware"
+    },
+    {
+      "id": "app",
+      "label": "ENIAC controller",
+      "description": "main.py and generation ownership",
+      "domain": "On device"
+    },
+    {
+      "id": "display",
+      "label": "FaceDisplay → TFT",
+      "description": "Pillow, Blinka and ILI9341",
+      "domain": "Hardware"
+    },
+    {
+      "id": "output",
+      "label": "Audio output",
+      "description": "Linux audio to installed output",
+      "domain": "Hardware"
+    },
+    {
+      "id": "wake",
+      "label": "OpenWakeWord",
+      "description": "16 kHz ONNX inference on device",
+      "domain": "On device"
+    },
+    {
+      "id": "vad",
+      "label": "MicrophoneVAD",
+      "description": "Capture and silence detection",
+      "domain": "On device"
+    },
+    {
+      "id": "routing",
+      "label": "Transcript router",
+      "description": "Local control and Groq handoff",
+      "domain": "On device"
+    },
+    {
+      "id": "voice",
+      "label": "Speech and effect player",
+      "description": "edge-tts and mpg123",
+      "domain": "On device"
+    },
+    {
+      "id": "whisper",
+      "label": "Groq Whisper",
+      "description": "Remote transcription",
+      "domain": "Remote"
+    },
+    {
+      "id": "llm",
+      "label": "Groq GPT-OSS",
+      "description": "Normal and complex model paths",
+      "domain": "Remote"
+    },
+    {
+      "id": "tools",
+      "label": "Validated tool results",
+      "description": "Search and music actions",
+      "domain": "On device"
+    },
+    {
+      "id": "session",
+      "label": "MusicSession",
+      "description": "Queue, DJ and next-track work",
+      "domain": "On device"
+    },
+    {
+      "id": "search",
+      "label": "Groq browser search",
+      "description": "Separate remote search call",
+      "domain": "Remote"
+    },
+    {
+      "id": "library",
+      "label": "MusicLibrary",
+      "description": "SQLite metadata and bounded cache",
+      "domain": "On device"
+    },
+    {
+      "id": "player",
+      "label": "yt-dlp and mpv",
+      "description": "YouTube audio and private JSON IPC",
+      "domain": "On device"
+    },
+    {
+      "id": "utility",
+      "label": "UtilityService",
+      "description": "Countdown and Pomodoro events",
+      "domain": "On device"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input",
+      "target": "wake",
+      "event": "PCM stream",
+      "condition": "Wake owns mic in standby and after capture",
+      "sourceReference": "eniac/audio/wake_word.py"
+    },
+    {
+      "source": "input",
+      "target": "vad",
+      "event": "PCM stream",
+      "condition": "Exclusive mic ownership during capture",
+      "sourceReference": "eniac/audio/microphone.py"
+    },
+    {
+      "source": "wake",
+      "target": "app",
+      "event": "Wake score threshold",
+      "condition": "New generation cancels or supersedes stale work",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "app",
+      "target": "vad",
+      "event": "Start microphone",
+      "condition": "Wake stream released before listening",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "vad",
+      "target": "whisper",
+      "event": "Capture submitted",
+      "condition": "Resample 48 kHz to 16 kHz, encode WAV",
+      "sourceReference": "eniac/brain/groq_client.py"
+    },
+    {
+      "source": "whisper",
+      "target": "routing",
+      "event": "Filtered transcript",
+      "condition": "Ignore empty and unreliable segments",
+      "sourceReference": "eniac/brain/groq_client.py"
+    },
+    {
+      "source": "routing",
+      "target": "utility",
+      "event": "Local command",
+      "condition": "Time, timer and Pomodoro use local code",
+      "sourceReference": "eniac/commands/local.py"
+    },
+    {
+      "source": "utility",
+      "target": "app",
+      "event": "Lifecycle event",
+      "condition": "UI update or announcement if allowed by busy state",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "routing",
+      "target": "llm",
+      "event": "Chat fallback",
+      "condition": "Required for general replies and AI-directed music",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "llm",
+      "target": "tools",
+      "event": "Tool call",
+      "condition": "Validate operation and arguments",
+      "sourceReference": "eniac/brain/groq_client.py"
+    },
+    {
+      "source": "tools",
+      "target": "search",
+      "event": "Search request",
+      "condition": "Explicit search or tool path",
+      "sourceReference": "eniac/brain/groq_client.py"
+    },
+    {
+      "source": "tools",
+      "target": "session",
+      "event": "Music action",
+      "condition": "Validated intent returns to controller",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "routing",
+      "target": "session",
+      "event": "Deterministic media action",
+      "condition": "Known controls can bypass remote LLM",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "session",
+      "target": "library",
+      "event": "Read and update track data",
+      "condition": "History, replay and bounded media cache",
+      "sourceReference": "eniac/audio/music_session.py"
+    },
+    {
+      "source": "session",
+      "target": "player",
+      "event": "Prepare and control track",
+      "condition": "Queue and DJ sessions own playback",
+      "sourceReference": "eniac/audio/music_session.py"
+    },
+    {
+      "source": "player",
+      "target": "output",
+      "event": "ALSA playback",
+      "condition": "mpv audio-only output",
+      "sourceReference": "eniac/audio/music.py"
+    },
+    {
+      "source": "app",
+      "target": "voice",
+      "event": "Request speech or local effect",
+      "condition": "Speaking face is driven by playback callback",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "llm",
+      "target": "app",
+      "event": "Return answer",
+      "condition": "Current generation can append history and speak",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "voice",
+      "target": "output",
+      "event": "MP3 to speaker",
+      "condition": "Network speech bytes or local effect file",
+      "sourceReference": "eniac/audio/tts.py"
+    },
+    {
+      "source": "app",
+      "target": "display",
+      "event": "DisplayCommand",
+      "condition": "State, optional text, optional value",
+      "sourceReference": "eniac/display/face_display.py"
+    },
+    {
+      "source": "session",
+      "target": "app",
+      "event": "Queue or playback event",
+      "condition": "Update music face if controller is idle",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "session",
+      "target": "llm",
+      "event": "DJ recommendation callback",
+      "condition": "Resolve a batch of candidate queries",
+      "sourceReference": "eniac/audio/music_session.py"
+    }
+  ],
+  "layoutRows": [
+    [
+      "input",
+      "app",
+      "display",
+      "output"
+    ],
+    [
+      "wake",
+      "vad",
+      "routing",
+      "voice"
+    ],
+    [
+      "whisper",
+      "llm",
+      "tools",
+      "session"
+    ],
+    [
+      "search",
+      "library",
+      "player",
+      "utility"
+    ]
+  ]
+}

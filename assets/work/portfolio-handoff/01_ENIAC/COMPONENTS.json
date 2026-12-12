@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "scope": "Verified mesh inventory plus documented or candidate physical items",
+  "units": {
+    "dimension": "mm",
+    "scene": "m"
+  },
+  "components": [
+    {
+      "id": "main_body",
+      "name": "Main body",
+      "parentId": "ENIAC_ENCLOSURE",
+      "meshNode": "main_body",
+      "source": "3D/Source/Enclosure_V4/Main_Body.stl",
+      "status": "mesh_geometry_verified_installation_unverified",
+      "description": "Primary enclosure shell from the latest mesh folder. Compare the screen opening, mounts and print finish to the prototype.",
+      "dimensionsMm": [
+        139.9417378,
+        60,
+        120
+      ],
+      "meshBoundsCadMm": {
+        "min": [
+          -0.9708668,
+          0,
+          -30
+        ],
+        "max": [
+          138.970871,
+          60,
+          90
+        ]
+      },
+      "pivotWorldM": [
+        0,
+        0.037,
+        0
+      ],
+      "material": "neutral_preview",
+      "triangleCount": 9278
+    },
+    {
+      "id": "rear_panel",
+      "name": "Rear panel",
+      "parentId": "ENIAC_ENCLOSURE",
+      "meshNode": "rear_panel",
+      "source": "3D/Source/Enclosure_V4/Back_Panel.stl",
+      "status": "mesh_geometry_verified_installation_unverified",
+      "description": "Removable rear enclosure panel. Rear movement exposes the cavity and connector side.",
+      "dimensionsMm": [
+        139.7999939,
+        59.8000015,
+        9
+      ],
+      "meshBoundsCadMm": {
+        "min": [
+          -0.9,
+          0.1,
+          -32.7999992
+        ],
+        "max": [
+          138.8999939,
+          59.9000015,
+          -23.7999992
+        ]
+      },
+      "pivotWorldM": [
+        0,
+        0.037,
+        -0.0583
+      ],
+      "material": "neutral_preview",
+      "triangleCount": 6236,
+      "nov08CadReference": {
+        "spec": "3D/Web/ENIAC_Nov08_Exploded_View.json",
+        "node": "rear_panel",
+        "dimensionsMm": [
+          131.96152240037918,
+          60.0,
+          9.000000059604645
+        ],
+        "assembledPositionM": [
+          1.4690763236790971e-05,
+          0.037000000000000005,
+          -0.044500000255414805
+        ],
+        "cadOccurrence": "Back Panel:1",
+        "state": "placement_verified_in_historical_CAD_only"
+      }
+    },
+    {
+      "id": "bottom_tray",
+      "name": "Bottom tray",
+      "parentId": "ENIAC_ENCLOSURE",
+      "meshNode": "bottom_tray",
+      "source": "3D/Source/Enclosure_V4/Bottom_Tray.stl",
+      "status": "mesh_geometry_verified_installation_unverified",
+      "description": "Lower printed tray and internal support geometry from the latest mesh folder.",
+      "dimensionsMm": [
+        130.1098866,
+        22.5,
+        115.1999969
+      ],
+      "meshBoundsCadMm": {
+        "min": [
+          3.9450603,
+          -7,
+          -30
+        ],
+        "max": [
+          134.0549469,
+          15.5,
+          85.1999969
+        ]
+      },
+      "pivotWorldM": [
+        0,
+        0.01125,
+        -0.0024
+      ],
+      "material": "neutral_preview",
+      "triangleCount": 25188,
+      "nov08CadReference": {
+        "spec": "3D/Web/ENIAC_Nov08_Exploded_View.json",
+        "node": "bottom_tray",
+        "dimensionsMm": [
+          130.10987490415573,
+          22.499999403953552,
+          90.0
+        ],
+        "assembledPositionM": [
+          -0.00011458198372660711,
+          0.011249999999999998,
+          -7.281830270154721e-05
+        ],
+        "cadOccurrence": "Bottom_Tray:1",
+        "state": "placement_verified_in_historical_CAD_only"
+      }
+    },
+    {
+      "id": "lcd_module",
+      "name": "2.8-inch ILI9341 TFT display",
+      "source": "3D/Source/Reference_Parts/ILI9341_2_8in.step",
+      "description": "240 × 320 SPI display. Bench photo confirms a screen in use. Match the PCB and bracket to the physical unit.",
+      "proposedParentId": "main_body",
+      "status": "standalone_reference_placement_unverified",
+      "dimensionsMm": null,
+      "meshNode": null,
+      "pivotWorldM": null,
+      "nov08CadReference": {
+        "spec": "3D/Web/ENIAC_Nov08_Exploded_View.json",
+        "node": "lcd_module",
+        "dimensionsMm": [
+          81.09999656677249,
+          51.1000013351441,
+          12.19000043869018
+        ],
+        "assembledPositionM": [
+          -0.0020000000000000287,
+          0.03699999999999997,
+          0.03640000001192096
+        ],
+        "cadOccurrence": "2-8in 240x320 TFT LCD ILI9341:1+PCB:1",
+        "state": "placement_verified_in_historical_CAD_only"
+      },
+      "v3FitReferences": [
+        {
+          "occurrence": "V3 | ILI9341 touch LCD fit model:1",
+          "source": "3D/Web/ENIAC_V3_Assembly_Data.json",
+          "visible": false,
+          "boundsCm": [
+            [
+              2.5990000000000006,
+              0.5489999999999998,
+              8.649000000000001
+            ],
+            [
+              11.200999999999999,
+              5.551,
+              8.986999999999998
+            ]
+          ],
+          "role": "CAD reference; confirm as-built identity and installation"
+        },
+        {
+          "occurrence": "MSP2807 manufacturer fit reference - 76.08x44 holes:1",
+          "source": "3D/Web/ENIAC_V3_Assembly_Data.json",
+          "visible": false,
+          "boundsCm": [
+            [
+              3.089000000000001,
+              0.498,
+              8.299
+            ],
+            [
+              11.691,
+              5.502000000000001,
+              8.861999999999998
+            ]
+          ],
+          "role": "CAD reference; confirm as-built identity and installation"
+        },
+        {
+          "occurrence": "2-8in 240x320 TFT LCD ILI9341:1",
+          "source": "3D/Web/ENIAC_V3_Assembly_Data.json",
+          "visible": false,
+          "boundsCm": [
+            [
+              2.643999999999995,
+              0.4439999999999933,
+              7.528000002384189
+            ],
+            [
+              10.756,
+              5.555999999999999,
+              8.752000000000004
+            ]
+          ],
+          "role": "CAD reference; confirm as-built identity and installation"
+        }
+      ]
+    },
+    {
+      "id": "raspberry_pi",
+      "name": "Raspberry Pi 3 Model A+",
+      "source": "3D/Source/Reference_Parts/Raspberry_Pi_3_A_Plus.step",
+      "description": "Main computer listed in the project documentation. Standalone model supplied.",
+      "proposedParentId": "bottom_tray",
+      "status": "standalone_reference_placement_unverified",
+      "dimensionsMm": null,
+      "meshNode": null,
+      "pivotWorldM": null,
+      "nov08CadReference": {
+        "spec": "3D/Web/ENIAC_Nov08_Exploded_View.json",
+        "node": "raspberry_pi",
+        "dimensionsMm": [
+          69.7650000452997,
+          11.649999767541866,
+          58.499999046326195
+        ],
+        "assembledPositionM": [
+          0.009567866888848933,
+          0.020984422429551338,
+          0.0051355775704480956
+        ],
+        "cadOccurrence": "Raspberry PI 3 Model A+ - Simple:2",
+        "state": "placement_verified_in_historical_CAD_only"
+      },
+      "v3FitReferences": [
+        {
+          "occurrence": "Raspberry PI 3 Model A+ - Simple:2",
+          "source": "3D/Web/ENIAC_V3_Assembly_Data.json",
+          "visible": false,
+          "boundsCm": [
+            [
+              2.799000000000004,
+              0.8139422429551348,
+              0.8215366888848559
+            ],
+            [
+              8.652000000000081,
+              1.9829422429551329,
+              7.802036688884928
+            ]
+          ],
+          "role": "CAD reference; confirm as-built identity and installation"
+        }
+      ]
+    },
+    {
+      "id": "usb_microphone",
+      "name": "USB microphone",
+      "source": null,
+      "description": "Runtime expects a USB audio input named USB PnP Sound Device. Physical capsule, mounting and cable require inspection.",
+      "proposedParentId": "bottom_tray",
+      "status": "geometry_unverified",
+      "dimensionsMm": null,
+      "meshNode": null,
+      "pivotWorldM": null,
+      "nov08CadReference": {
+        "state": "not_found_in_inspected_Fusion_occurrence_tree"
+      },
+      "v3FitReferences": [
+        {
+          "occurrence": "V3 USB housing references - 17x11x30 mm:1",
+          "source": "3D/Web/ENIAC_V3_Assembly_Data.json",
+          "visible": false,
+          "boundsCm": [
+            [
+              6.299,
+              0.29799999999999993,
+              -2.9019999999999997
+            ],
+            [
+              10.501999999999999,
+              1.4019999999999997,
+              0.10199999999999987
+            ]
+          ],
+          "role": "CAD reference; confirm as-built identity and installation"
+        }
+      ]
+    },
+    {
+      "id": "speaker",
+      "name": "Speaker",
+      "source": "3D/Source/Reference_Parts/Mini_Speaker_4ohm_3W.step",
+      "description": "Standalone 4-ohm, 3-watt speaker model. Installed SKU and audio wiring are unverified.",
+      "proposedParentId": "bottom_tray",
+      "status": "standalone_reference_placement_unverified",
+      "dimensionsMm": null,
+      "meshNode": null,
+      "pivotWorldM": null,
+      "nov08CadReference": {
+        "spec": "3D/Web/ENIAC_Nov08_Exploded_View.json",
+        "node": "speaker",
+        "dimensionsMm": [
+          78.99999856948855,
+          31.000000238418647,
+          16.49999976158154
+        ],
+        "assembledPositionM": [
+          -0.0025695303741220953,
+          0.04469073748897733,
+          -0.03612465941602998
+        ],
+        "cadOccurrence": "Mini speaker 4ohm 3watt:1+red wire:1",
+        "state": "placement_verified_in_historical_CAD_only"
+      },
+      "v3FitReferences": [
+        {
+          "occurrence": "Mini speaker 4ohm 3watt:1",
+          "source": "3D/Web/ENIAC_V3_Assembly_Data.json",
+          "visible": false,
+          "boundsCm": [
+            [
+              2.6909578502554075,
+              2.2178955242329668,
+              -2.938466470028767
+            ],
+            [
+              10.595136074920175,
+              5.320251973562498,
+              -1.286465413177228
+            ]
+          ],
+          "role": "CAD reference; confirm as-built identity and installation"
+        }
+      ]
+    },
+    {
+      "id": "audio_output_interface",
+      "name": "Audio output interface",
+      "source": null,
+      "description": "Original plan lists a MAX98357A. Confirm actual output wiring and whether an amplifier board is installed.",
+      "proposedParentId": "bottom_tray",
+      "status": "geometry_unverified",
+      "dimensionsMm": null,
+      "meshNode": null,
+      "pivotWorldM": null,
+      "nov08CadReference": {
+        "state": "not_found_in_inspected_Fusion_occurrence_tree"
+      }
+    },
+    {
+      "id": "mounting_hardware",
+      "name": "Mounts and fasteners",
+      "source": null,
+      "description": "Inspect whether mounts are integral, separately printed or fastened. Avoid double-counting integral supports.",
+      "proposedParentId": "bottom_tray",
+      "status": "geometry_unverified",
+      "dimensionsMm": null,
+      "meshNode": null,
+      "pivotWorldM": null,
+      "v3FitReferences": [
+        {
+          "occurrence": "V3 Screen keepers - rigid slide-in pair:1",
+          "source": "3D/Web/ENIAC_V3_Assembly_Data.json",
+          "visible": false,
+          "boundsCm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "role": "CAD reference; confirm as-built identity and installation"
+        },
+        {
+          "occurrence": "V3 USB housing retaining bars - print separately:1",
+          "source": "3D/Web/ENIAC_V3_Assembly_Data.json",
+          "visible": false,
+          "boundsCm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "role": "CAD reference; confirm as-built identity and installation"
+        }
+      ]
+    },
+    {
+      "id": "wiring",
+      "name": "Internal wiring and connectors",
+      "source": null,
+      "description": "Match the routing, panel pass-throughs and connectors to the build.",
+      "proposedParentId": "ENIAC_ENCLOSURE",
+      "status": "geometry_unverified",
+      "dimensionsMm": null,
+      "meshNode": null,
+      "pivotWorldM": null
+    },
+    {
+      "id": "microsd",
+      "name": "microSD",
+      "source": null,
+      "description": "16 GB listed in the initial hardware inventory. Confirm installed card and visibility.",
+      "proposedParentId": "raspberry_pi",
+      "status": "geometry_unverified",
+      "dimensionsMm": null,
+      "meshNode": null,
+      "pivotWorldM": null
+    },
+    {
+      "id": "power_input",
+      "name": "Power cable and connector",
+      "source": null,
+      "description": "Micro-USB supply listed in initial hardware inventory. Cable routing and enclosure retention require physical confirmation.",
+      "proposedParentId": "ENIAC_ENCLOSURE",
+      "status": "geometry_unverified",
+      "dimensionsMm": null,
+      "meshNode": null,
+      "pivotWorldM": null,
+      "v3FitReferences": [
+        {
+          "occurrence": "V3 Pi USB input plug - provisional clearance:1",
+          "source": "3D/Web/ENIAC_V3_Assembly_Data.json",
+          "visible": false,
+          "boundsCm": [
+            [
+              4.399,
+              0.8989999999999999,
+              -2.177463311115108
+            ],
+            [
+              6.101,
+              2.001,
+              0.824536688884892
+            ]
+          ],
+          "role": "CAD reference; confirm as-built identity and installation"
+        }
+      ]
+    }
+  ]
+}

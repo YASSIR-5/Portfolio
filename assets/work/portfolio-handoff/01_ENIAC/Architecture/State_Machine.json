@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 1,
+  "title": "ENIAC state machine",
+  "scope": "Display states plus controller phases and conditions",
+  "verification": "Static inspection of local v2.7 working tree; no hardware or network execution.",
+  "nodes": [
+    {
+      "id": "loading",
+      "label": "Loading",
+      "description": "Generated image strip with boot sound",
+      "domain": "Face",
+      "textureAssets": [],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "idle",
+      "label": "Idle",
+      "description": "Ready face; blink is an overlay",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/Idle.png",
+        "3D/Textures/Faces/Blink.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "listening",
+      "label": "Listening",
+      "description": "VAD recorder ready",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/Listening.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "ok_wink",
+      "label": "OK wink",
+      "description": "Registered sprite; appears in startup strip",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/ok-wink.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "startup_strip_only"
+    },
+    {
+      "id": "thinking",
+      "label": "Thinking",
+      "description": "STT and conversation UI",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/thinkingA.png",
+        "3D/Textures/Faces/thinkingB.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "searching",
+      "label": "Searching",
+      "description": "Remote lookup activity",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/Searching.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "music",
+      "label": "Music",
+      "description": "Playback loop with title and overlays",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/Music.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "speaking",
+      "label": "Speaking",
+      "description": "Reply audio begins",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/SpeakingA.png",
+        "3D/Textures/Faces/SpeakingB.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "error",
+      "label": "Error",
+      "description": "Failed reply playback",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/Error.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "judge",
+      "label": "Judge",
+      "description": "Command capture timed out",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/Judge.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "sleeping",
+      "label": "Sleeping",
+      "description": "Random idle sleep and self-wake",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/Sleeping.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "turning_off",
+      "label": "Turning off",
+      "description": "Voice shutdown and goodbye sound",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/Turn_Off.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "time",
+      "label": "Time",
+      "description": "Clock or timer HH:MM",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/Time.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "timer",
+      "label": "Timer",
+      "description": "HH:MM:SS renderer is registered",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Legacy_Utility_Faces/Timer.png"
+      ],
+      "runtimeArtworkPresent": false,
+      "runtimeSelection": "renderer_registered_no_controller_selection"
+    },
+    {
+      "id": "timer_ringing",
+      "label": "Timer ringing",
+      "description": "Alternating ring sprites",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Legacy_Utility_Faces/Timer_RingA.png",
+        "3D/Textures/Legacy_Utility_Faces/Timer_RingB.png"
+      ],
+      "runtimeArtworkPresent": false,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "pomo_main",
+      "label": "Pomodoro main",
+      "description": "Focus HH:MM using Time sprite",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Faces/Time.png"
+      ],
+      "runtimeArtworkPresent": true,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "pomo_focus",
+      "label": "Pomodoro watch",
+      "description": "Periodic focus and wink overlay",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Legacy_Utility_Faces/Pomo_Focus.png",
+        "3D/Textures/Legacy_Utility_Faces/Pomo_Wink.png"
+      ],
+      "runtimeArtworkPresent": false,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "pomo_break",
+      "label": "Pomodoro break",
+      "description": "Break face while break counter runs",
+      "domain": "Face",
+      "textureAssets": [
+        "3D/Textures/Legacy_Utility_Faces/Pomo_Break.png"
+      ],
+      "runtimeArtworkPresent": false,
+      "runtimeSelection": "runtime"
+    },
+    {
+      "id": "ready",
+      "label": "Ready resolver",
+      "description": "Returns to utility, music or idle",
+      "domain": "Group"
+    },
+    {
+      "id": "wake_sources",
+      "label": "Wake reception",
+      "description": "Wake listener owns available mic",
+      "domain": "Group"
+    },
+    {
+      "id": "route",
+      "label": "Route transcript",
+      "description": "Local, music, search, chat or stop",
+      "domain": "Logic"
+    },
+    {
+      "id": "stop",
+      "label": "Stopped",
+      "description": "Voice shutdown or service stop",
+      "domain": "Logic"
+    }
+  ],
+  "edges": [
+    {
+      "source": "loading",
+      "target": "idle",
+      "event": "Intro completes",
+      "condition": "Boot strip finishes; controller starts wake detection concurrently",
+      "sourceReference": "eniac/display/face_display.py"
+    },
+    {
+      "source": "idle",
+      "target": "idle",
+      "event": "Blink timer",
+      "condition": "Plain Idle draws a blink frame and stays in Idle",
+      "sourceReference": "eniac/display/face_display.py"
+    },
+    {
+      "source": "idle",
+      "target": "sleeping",
+      "event": "Sleep timer",
+      "condition": "Plain Idle with no text or value reaches sampled 30–60 s deadline",
+      "sourceReference": "eniac/display/face_display.py"
+    },
+    {
+      "source": "sleeping",
+      "target": "idle",
+      "event": "Self-wake deadline",
+      "condition": "Renderer automatically restores Idle",
+      "sourceReference": "eniac/display/face_display.py"
+    },
+    {
+      "source": "loading",
+      "target": "wake_sources",
+      "event": "Wake detector active",
+      "condition": "Starts with display thread; intro can later set Idle",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "idle",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "After startup or ready rearm",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "sleeping",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "Display sleep does not stop listener",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "thinking",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "Rearmed after capture",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "searching",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "Barge-in can supersede generation",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "speaking",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "Speech gating applies in wake listener while reply plays",
+      "sourceReference": "eniac/audio/wake_word.py"
+    },
+    {
+      "source": "time",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "Silent clock rearms immediately; utility can pause on barge-in",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_main",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "Barge-in pauses focus",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_focus",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "Barge-in pauses focus",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_break",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "Barge-in pauses break",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "timer_ringing",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "New generation can interrupt the notification",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "music",
+      "target": "wake_sources",
+      "event": "Wake listener active",
+      "condition": "Playing, paused or loading music view can keep playback",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "wake_sources",
+      "target": "listening",
+      "event": "Accepted wake",
+      "condition": "Mic ready, ordinary capture; new generation replaces previous work",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "wake_sources",
+      "target": "music",
+      "event": "Accepted wake in music view",
+      "condition": "Keep state; show listening overlay and use music capture cap",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "listening",
+      "target": "judge",
+      "event": "No request",
+      "condition": "VAD timeout on ordinary capture",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "judge",
+      "target": "ready",
+      "event": "Judge hold ends",
+      "condition": "Two-second hold if generation remains current",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "listening",
+      "target": "thinking",
+      "event": "Utterance captured",
+      "condition": "Stop VAD, set Thinking and restart wake listener",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "music",
+      "target": "ready",
+      "event": "Music capture empty",
+      "condition": "Clear listening overlay; music stays available",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "music",
+      "target": "route",
+      "event": "Music capture transcribed",
+      "condition": "Keep view during STT; ignore pure filler",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "thinking",
+      "target": "ready",
+      "event": "No reliable transcript",
+      "condition": "Empty transcript including STT exception path",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "thinking",
+      "target": "route",
+      "event": "Transcript received",
+      "condition": "Generation guard passes",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "route",
+      "target": "searching",
+      "event": "Search activity",
+      "condition": "Lookups drive activity callback and can pause music",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "searching",
+      "target": "speaking",
+      "event": "Search reply audio starts",
+      "condition": "Current generation and playable audio",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "searching",
+      "target": "error",
+      "event": "Search reply TTS fails",
+      "condition": "Same failed reply handling as regular chat",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "route",
+      "target": "thinking",
+      "event": "Ordinary answer from music context",
+      "condition": "Leave music view and pause if playing/loading",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "route",
+      "target": "speaking",
+      "event": "Reply audio starts",
+      "condition": "Chat or spoken local result without dedicated UI",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "route",
+      "target": "error",
+      "event": "Reply TTS fails",
+      "condition": "_speak_reply sets Error for current generation",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "route",
+      "target": "time",
+      "event": "Local clock result",
+      "condition": "Silent result with five-second hold and early wake rearm",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "route",
+      "target": "ready",
+      "event": "Utility or silent operation",
+      "condition": "Local command may set a dedicated display and speak before ready",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "route",
+      "target": "music",
+      "event": "Supported music action",
+      "condition": "Display music face; play, queue, DJ or control",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "route",
+      "target": "turning_off",
+      "event": "Shutdown match",
+      "condition": "Cancel utilities, playback, VAD and wake; play goodbye sequence",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "turning_off",
+      "target": "stop",
+      "event": "Shutdown sequence completes",
+      "condition": "Stop display and request OS shutdown",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "speaking",
+      "target": "ready",
+      "event": "Speech completes",
+      "condition": "Restore active utility, music or idle",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "error",
+      "target": "ready",
+      "event": "Controller hold ends",
+      "condition": "Failed reply playback waits one second if current",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "error",
+      "target": "idle",
+      "event": "Renderer error timeout",
+      "condition": "Independent renderer reset if Error has not already been replaced",
+      "sourceReference": "eniac/display/face_display.py"
+    },
+    {
+      "source": "ready",
+      "target": "idle",
+      "event": "No active utility or music",
+      "condition": "Ready resolver fallback",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "ready",
+      "target": "music",
+      "event": "Active playback session",
+      "condition": "Playing, paused or loading and no utility snapshot",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "ready",
+      "target": "time",
+      "event": "Timer selected",
+      "condition": "Snapshot uses two-dot Time face; may be paused",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "ready",
+      "target": "pomo_main",
+      "event": "Focus selected",
+      "condition": "Utility snapshot in focus phase",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "ready",
+      "target": "pomo_break",
+      "event": "Break selected",
+      "condition": "Utility snapshot in break phase",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "time",
+      "target": "timer_ringing",
+      "event": "Timer expires",
+      "condition": "Notification only when controller is not busy or shutting down",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "timer_ringing",
+      "target": "speaking",
+      "event": "Ring hold ends",
+      "condition": "After three seconds, if current and announcement audio starts",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "timer_ringing",
+      "target": "ready",
+      "event": "Ring speech does not start",
+      "condition": "Controller restores ready once speech attempt completes",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_main",
+      "target": "pomo_focus",
+      "event": "Watch interval",
+      "condition": "Utility event displays watch if controller is free",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_focus",
+      "target": "pomo_main",
+      "event": "Watch interval ends",
+      "condition": "Restore focus snapshot if controller is free",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_main",
+      "target": "pomo_break",
+      "event": "Focus reaches zero",
+      "condition": "Switch to break and announce without changing face on speech callback",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_focus",
+      "target": "pomo_break",
+      "event": "Focus reaches zero during watch",
+      "condition": "Break event can replace watch display",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_break",
+      "target": "speaking",
+      "event": "Break completes",
+      "condition": "If free, ask to restart; next transcript handles yes/no",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "music",
+      "target": "ready",
+      "event": "Track ends or operation completes",
+      "condition": "Queue/finish callbacks reevaluate display when controller is free",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "time",
+      "target": "ready",
+      "event": "Clock hold ends",
+      "condition": "Resolve current utility/music or idle; stale generation exits",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "time",
+      "target": "idle",
+      "event": "Timer cancelled",
+      "condition": "Utility cancellation callback only when not busy",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_main",
+      "target": "idle",
+      "event": "Pomodoro cancelled",
+      "condition": "Utility cancellation callback only when not busy",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_break",
+      "target": "idle",
+      "event": "Pomodoro cancelled",
+      "condition": "Utility cancellation callback only when not busy",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "pomo_focus",
+      "target": "idle",
+      "event": "Pomodoro cancelled",
+      "condition": "Utility cancellation callback only when not busy",
+      "sourceReference": "eniac/app/controller.py"
+    }
+  ],
+  "layoutRows": [
+    [
+      "loading",
+      "idle",
+      "sleeping",
+      "wake_sources"
+    ],
+    [
+      "judge",
+      "listening",
+      "thinking",
+      "route"
+    ],
+    [
+      "searching",
+      "speaking",
+      "error",
+      "ready",
+      "music"
+    ],
+    [
+      "time",
+      "timer_ringing",
+      "pomo_main",
+      "pomo_focus",
+      "pomo_break"
+    ],
+    [
+      "ok_wink",
+      "timer",
+      "turning_off",
+      "stop"
+    ]
+  ],
+  "initialState": "loading",
+  "faceStateEnumSource": "eniac/models.py",
+  "graphNotes": [
+    "Grouped nodes represent controller conditions, not additional FaceState enum values.",
+    "The renderer, interaction generations, utility phase and music playback are independent concerns. Edge list is a code-derived interpretation for presentation.",
+    "Ordinary startup, utility display, search, music and shutdown paths are represented. SIGINT/SIGTERM call controller.stop() from any active state and stop the display without the voice shutdown sequence.",
+    "Blink, music-listening and volume indicators are overlays, not standalone states.",
+    "OK_WINK is registered and used in the startup montage. TIMER is registered in the renderer; the controller currently uses TIME for ordinary countdown output.",
+    "No LED blink state or mood-to-expression dispatch is implied by any returned model mood."
+  ]
+}

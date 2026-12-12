@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "timebase": "normalized_scroll",
+  "cameraReference": "EXPLODED_VIEW.json",
+  "scenes": [
+    {
+      "id": "reveal",
+      "range": [
+        0,
+        0.12
+      ],
+      "camera": [
+        "reveal"
+      ],
+      "motion": "Remain assembled; bring up the key light and ease camera toward target.",
+      "assets": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "Renders/Enclosure_Hero.png"
+      ],
+      "topic": "Raspberry Pi voice assistant"
+    },
+    {
+      "id": "orbit",
+      "range": [
+        0.12,
+        0.25
+      ],
+      "camera": [
+        "front",
+        "orbit"
+      ],
+      "motion": "Camera arcs from front to rear three-quarter view. Root stays stationary.",
+      "assets": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "Renders/Enclosure_Front.png",
+        "Renders/Enclosure_Rear.png",
+        "Renders/Enclosure_Right.png"
+      ],
+      "topic": "Display opening, service access and tray"
+    },
+    {
+      "id": "explosion",
+      "range": [
+        0.25,
+        0.43
+      ],
+      "camera": [
+        "orbit",
+        "exploded"
+      ],
+      "motion": "Move rear panel, main body, then bottom tray. Enable electronics only after registration.",
+      "assets": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json",
+        "Renders/Enclosure_Exploded.png"
+      ],
+      "explosionWindows": {
+        "rear_panel": [
+          0.25,
+          0.31
+        ],
+        "main_body": [
+          0.3,
+          0.37
+        ],
+        "bottom_tray": [
+          0.36,
+          0.43
+        ]
+      },
+      "topic": "Mounts, ventilation and fit"
+    },
+    {
+      "id": "inspect",
+      "range": [
+        0.43,
+        0.55
+      ],
+      "camera": [
+        "exploded",
+        "inspect"
+      ],
+      "motion": "Hold component offsets. Retarget camera to selected hotspot; restore default when selection closes.",
+      "assets": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json",
+        "COMPONENTS.json",
+        "Renders/Enclosure_Crease_Blueprint.png"
+      ],
+      "topic": "Component roles and provenance",
+      "historicalAlternative": {
+        "assets": [
+          "3D/Web/ENIAC_Nov08_Registered_Assembly.glb",
+          "3D/Web/ENIAC_Nov08_Exploded_View.json",
+          "Renders/Nov08_CAD_Electronics_Closeup.png"
+        ],
+        "label": "November 8 CAD reference"
+      }
+    },
+    {
+      "id": "reassembly",
+      "range": [
+        0.55,
+        0.65
+      ],
+      "camera": [
+        "exploded",
+        "exit"
+      ],
+      "motion": "Reverse bottom tray, main body, then rear panel. End at exact source transforms.",
+      "assets": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json",
+        "3D/Textures/Faces/Idle.png"
+      ],
+      "topic": "Screen face and mechanical closure"
+    },
+    {
+      "id": "architecture",
+      "range": [
+        0.65,
+        0.75
+      ],
+      "camera": [],
+      "motion": "Match-cut to fixed diagram and highlight wake, capture, STT, router, TTS and renderer.",
+      "assets": [
+        "Architecture/Software_Architecture.json",
+        "Architecture/Software_Architecture.svg",
+        "Architecture/Voice_Pipeline.svg"
+      ],
+      "topic": "Local and network execution boundaries"
+    },
+    {
+      "id": "state_machine",
+      "range": [
+        0.75,
+        0.88
+      ],
+      "camera": [],
+      "motion": "Hold diagram view and highlight state transitions plus face art.",
+      "statePath": [
+        "loading",
+        "idle",
+        "listening",
+        "thinking",
+        "speaking",
+        "idle"
+      ],
+      "assets": [
+        "Architecture/State_Machine.json",
+        "Architecture/State_Machine.svg",
+        "3D/Textures/Faces/Listening.png",
+        "3D/Textures/Faces/SpeakingA.png"
+      ],
+      "topic": "Interaction generation and interrupt behavior"
+    },
+    {
+      "id": "physical_demo",
+      "range": [
+        0.88,
+        1
+      ],
+      "camera": [],
+      "motion": "Crossfade to a fixed media layout; keep captions and play controls visible.",
+      "assets": [
+        "Photos/Bench_Display_Countdown.jpg",
+        "Videos/Music_Face_Loop.mp4"
+      ],
+      "pending": [
+        "Videos/Startup_Physical.mp4",
+        "Videos/Voice_Interaction_Physical.mp4",
+        "Videos/Music_Playback_Physical.mp4",
+        "Videos/Assembly_Interior_Physical.mp4"
+      ],
+      "topic": "Bench proof and actual operation once filmed"
+    }
+  ]
+}

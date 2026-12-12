@@ -1,0 +1,1217 @@
+{
+  "schemaVersion": 1,
+  "generatedOn": "2026-12-10",
+  "project": "ENIAC",
+  "verificationDefinition": "Verified means checked at the level given in the individual record. Original CAD is checked for readable archives; physical install matches remain unresolved.",
+  "audienceDefinitions": {
+    "portfolio": "Usable within the recorded scope",
+    "review": "Review the stated limitation and rights before serving publicly",
+    "internal": "Engineering source for private handoff"
+  },
+  "assets": [
+    {
+      "path": "3D/Source/ENIAC_Front_Panel.f3d",
+      "purpose": "Original native Fusion design snapshot",
+      "source": "Fusion CAD file cache, November 22, 2026",
+      "format": "f3d",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [
+        "Autodesk Fusion"
+      ],
+      "limitations": "Byte-identical cached design. Open in Fusion and compare with the built unit. Links may require resolution.",
+      "bytes": 6482258,
+      "sha256": "e5152c55ff53834cd04ec066346386c04dc86088fd4f1c0d461951c4923bc2b0"
+    },
+    {
+      "path": "3D/Source/ENIAC_Nov08_Assembly.f3d",
+      "purpose": "Byte-identical November 8 native Fusion design",
+      "source": "Fusion MCP / November CAD ENIAC_Nov08_Assembly.f3d",
+      "format": "f3d",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [
+        "Autodesk Fusion"
+      ],
+      "limitations": "Original linked CAD archive. External references may require online access.",
+      "bytes": 10409868,
+      "sha256": "f44edb1a8416fd1dba0fbfa2f4b1efb167ddfeed4363231e0c081ea733031f86"
+    },
+    {
+      "path": "3D/Source/ENIAC_Nov08_Registered_Assembly.step",
+      "purpose": "STEP of recorded November 8 assembly geometry including hidden modeled electronics",
+      "source": "Fusion MCP / November CAD ENIAC_Nov08_Registered_Assembly.step",
+      "format": "step",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [
+        "3D/Source/ENIAC_Nov08_Assembly.f3d"
+      ],
+      "limitations": "Export of a temporary BRep copy with matched source placements. Includes historical CAD references and off-assembly printing posts. As-built match unverified.",
+      "bytes": 14024665,
+      "sha256": "9ba9586cad633b6a00ec4b7f467f57c46f9d5d82e448cb3e6217c9ebfcb19b75"
+    },
+    {
+      "path": "3D/Source/ENIAC_Nov08_Visible_Enclosure.step",
+      "purpose": "Native STEP with original saved visibility",
+      "source": "Fusion MCP / November CAD ENIAC_Nov08_Assembly.step",
+      "format": "step",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [
+        "3D/Source/ENIAC_Nov08_Assembly.f3d"
+      ],
+      "limitations": "The November 8 enclosure and visible print parts. Fusion omits hidden electronics from this export.",
+      "bytes": 8326514,
+      "sha256": "cd102e903dd7fd27e2c40dd840a46f2ed53dc8aa049452b63f72fb3a90450af2"
+    },
+    {
+      "path": "3D/Source/ENIAC_Project.f3z",
+      "purpose": "Original linked Fusion archive",
+      "source": "Building backup, July 2026",
+      "format": "f3z",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [
+        "Autodesk Fusion"
+      ],
+      "limitations": "Byte-identical archive. Earlier than the V3 model. Open in Fusion to verify links, occurrences and materials.",
+      "bytes": 8365077,
+      "sha256": "f8867767d88ef5e09058929ea4281c997f4fb6a3b729bc90ba4d4272e30928f6"
+    },
+    {
+      "path": "3D/Source/ENIAC_V3.f3d",
+      "purpose": "Original native Fusion design snapshot",
+      "source": "Fusion CAD file cache, November 22, 2026",
+      "format": "f3d",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [
+        "Autodesk Fusion"
+      ],
+      "limitations": "Byte-identical cached design. Open in Fusion and compare with the built unit. Links may require resolution.",
+      "bytes": 12447486,
+      "sha256": "eddaa62e32b2568e507238e10240aeb6a91617f15dfa08712fc0aef340585eb2"
+    },
+    {
+      "path": "3D/Source/ENIAC_V3_Enclosure.step",
+      "purpose": "Native visible V3 enclosure STEP",
+      "source": "Fusion MCP / Eniac_V3 document",
+      "format": "step",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [
+        "3D/Source/ENIAC_V3.f3d"
+      ],
+      "limitations": "The STEP follows the saved visibility of the three active enclosure components. Hidden CAD references are in a distinct GLB scene.",
+      "bytes": 1322151,
+      "sha256": "9ae605eb85fcf67806e261b71cf4e4096b161c732abfb5ee64ccaf8f7791f3ce"
+    },
+    {
+      "path": "3D/Source/Enclosure_V4/Back_Panel.stl",
+      "purpose": "Original enclosure mesh",
+      "source": "Building/Mesh_File4/Back Panel.stl",
+      "format": "stl",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [],
+      "limitations": "Latest mesh folder by timestamp. Same frame by measured bounds, physical fit requires review.",
+      "bytes": 311884,
+      "sha256": "e1fc0ca12a0e565eb5dca9f86ee6d8d41f368615e89060309a9071c99f2101ef"
+    },
+    {
+      "path": "3D/Source/Enclosure_V4/Bottom_Tray.stl",
+      "purpose": "Original enclosure mesh",
+      "source": "Building/Mesh_File4/Bottom Tray.stl",
+      "format": "stl",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [],
+      "limitations": "Latest mesh folder by timestamp. Same frame by measured bounds, physical fit requires review.",
+      "bytes": 1259484,
+      "sha256": "635de2e86724da027af0c99899ce56e5b78493084d4123e3ffffef8cbb5b1ca2"
+    },
+    {
+      "path": "3D/Source/Enclosure_V4/Main_Body.stl",
+      "purpose": "Original enclosure mesh",
+      "source": "Building/Mesh_File4/Main Body.stl",
+      "format": "stl",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [],
+      "limitations": "Latest mesh folder by timestamp. Same frame by measured bounds, physical fit requires review.",
+      "bytes": 463984,
+      "sha256": "9be5a90f71dd07e3db693a3cc1ba276383b1938e14fb7da45cb1412b95532b78"
+    },
+    {
+      "path": "3D/Source/Reference_Parts/ILI9341_2_8in.step",
+      "purpose": "Standalone CAD reference",
+      "source": "Building backup / 2-8in 240x320 TFT LCD ILI9341.step",
+      "format": "step",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [],
+      "limitations": "Confirm exact installed part and placement. Original provenance and redistribution rights require review.",
+      "bytes": 2730772,
+      "sha256": "bd3afd585f64c76208100e91f97a4757a577ec009841dede9109b1dff9edc066"
+    },
+    {
+      "path": "3D/Source/Reference_Parts/Mini_Speaker_4ohm_3W.step",
+      "purpose": "Standalone CAD reference",
+      "source": "Building backup / Mini speaker 4ohm 3watt.step",
+      "format": "step",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [],
+      "limitations": "Confirm exact installed part and placement. Original provenance and redistribution rights require review.",
+      "bytes": 238138,
+      "sha256": "b952a16c2b70d0516b4cbc986a1b9ffb89f33b019aacc754bd65cb73518c9c40"
+    },
+    {
+      "path": "3D/Source/Reference_Parts/Raspberry_Pi_3_A_Plus.step",
+      "purpose": "Standalone CAD reference",
+      "source": "Building backup / Raspberry PI 3 Model A+ - Simple.step",
+      "format": "step",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [],
+      "limitations": "Confirm exact installed part and placement. Original provenance and redistribution rights require review.",
+      "bytes": 2071251,
+      "sha256": "67829b4766f6d66d2a54f5ad1100427ef1d50f29144eb02eb57613194303d102"
+    },
+    {
+      "path": "3D/Textures/Faces/Blink.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/Blink.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 5180,
+      "sha256": "ee44a76d1cf70842f087c97cca9162d8b065d99c0353dc125b106a1a54216bea",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/Error.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/Error.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 4895,
+      "sha256": "8bc52c8df8d6752dbda9451540b871761ad70286edbe8ed64e268fb5eea65b7e",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/Idle.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/Idle.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 5350,
+      "sha256": "ab926a12adb2da5a16961a8226dfdcb44284d369e5c404cd4f33057c1ddf6a75",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/Judge.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/Judge.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 7333,
+      "sha256": "1900bf94130ffbe468fccb85c560125775064b6f0259d331835ba202b45649e8",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/Listening.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/Listening.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 5529,
+      "sha256": "35454807a22b0024a70eccc9b4d030dec912aeabc75a5935a2ec047e8cbbc6b6",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/Music.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/Music.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 27434,
+      "sha256": "4b0fe1fd815ab93ce8336c6a195999806d4c3b15c85827d536b6a113e19dd8d1",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/Searching.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/Searching.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 19578,
+      "sha256": "3350b6fa39fb5e5e2f43031d36b429e1ae5af663630e1006a65195e9be7f5292",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/Sleeping.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/Sleeping.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 5388,
+      "sha256": "3ce70bf0a61519629de7646a3fb14f42225d252a279daa80153d5bdf05bdca02",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/SpeakingA.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/SpeakingA.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 7801,
+      "sha256": "261f6e7253b3b292eb8d0ebebc861863460d5cb131685f28f60d876c69b10293",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/SpeakingB.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/SpeakingB.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 7034,
+      "sha256": "7ff6ccdd2d24b658b5577e527387c9af5994e79bf51442a4872bd54e93435516",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/Time.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/Time.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 3111,
+      "sha256": "d941b06346240246f32eb1e4b063160b760fc3ac340b0d18496f3a6374767113",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/Turn_Off.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/Turn_Off.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 5274,
+      "sha256": "fedb62771ccf7e511030ff275185c85dbe718f4c05d666efab8b6bbc9b9bcecb",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/ok-wink.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/ok-wink.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 5382,
+      "sha256": "17128a23df0859a4f32056a3f5262de9b91c7a033e30531fe4dfae8eb3fda9b1",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/thinkingA.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/thinkingA.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 5239,
+      "sha256": "a147c56b89c1ebeb766f114aba79d41a0af7ca4df2c412c416080e66962b7c55",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Faces/thinkingB.png",
+      "purpose": "Original state artwork or screen texture",
+      "source": "v2.7 working tree / assets/faces/states/thinkingB.png",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Runtime display downsamples to 320x240. Screen UV assignment requires the full assembly GLB.",
+      "bytes": 5205,
+      "sha256": "94dc708835ab94d7ec0159ad59ef87ed16fe4d5c7d7f9c27144d2f0f550a4d4a",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Legacy_Utility_Faces/Pomo_Break.png",
+      "purpose": "Historical utility face artwork",
+      "source": "Backup/SRC/faces/Faces_States/Pomo_Break.png",
+      "format": "png",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Artwork exists in backup. It is absent from the current assets/faces/states runtime folder.",
+      "bytes": 4843,
+      "sha256": "cab4ba6dc612fe73fdc9e0f113ca11667dae26fc11169d191d8ebbdd2608f1d6",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Legacy_Utility_Faces/Pomo_Focus.png",
+      "purpose": "Historical utility face artwork",
+      "source": "Backup/SRC/faces/Faces_States/Pomo_Focus.png",
+      "format": "png",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Artwork exists in backup. It is absent from the current assets/faces/states runtime folder.",
+      "bytes": 4204,
+      "sha256": "a2faef82bde3aa56b83d86d4e7880aa676afb5c05fd4af534bf20eb9351ba86d",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Legacy_Utility_Faces/Pomo_Wink.png",
+      "purpose": "Historical utility face artwork",
+      "source": "Backup/SRC/faces/Faces_States/Pomo_Wink.png",
+      "format": "png",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Artwork exists in backup. It is absent from the current assets/faces/states runtime folder.",
+      "bytes": 4800,
+      "sha256": "f00b37f96dca5df62338398e824f502e780002c78d3ce6da7864b4c60cc596d6",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Legacy_Utility_Faces/Timer.png",
+      "purpose": "Historical utility face artwork",
+      "source": "Backup/SRC/faces/Faces_States/Timer.png",
+      "format": "png",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Artwork exists in backup. It is absent from the current assets/faces/states runtime folder.",
+      "bytes": 3657,
+      "sha256": "31645ab84e4bf8cfffd971845bcd99cb4013e17c27cc4438ca32bcc341b58851",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Legacy_Utility_Faces/Timer_RingA.png",
+      "purpose": "Historical utility face artwork",
+      "source": "Backup/SRC/faces/Faces_States/Timer_RingA.png",
+      "format": "png",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Artwork exists in backup. It is absent from the current assets/faces/states runtime folder.",
+      "bytes": 8221,
+      "sha256": "f482b3e702dbb8cd78d28e5a7c436d939eb6b301f576344ffb696e4893d3aa27",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Textures/Legacy_Utility_Faces/Timer_RingB.png",
+      "purpose": "Historical utility face artwork",
+      "source": "Backup/SRC/faces/Faces_States/Timer_RingB.png",
+      "format": "png",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Artwork exists in backup. It is absent from the current assets/faces/states runtime folder.",
+      "bytes": 5090,
+      "sha256": "1417c69962c51622079c24c3d4c1cad8c0394cb7e3384586980fc97dde2a7b05",
+      "pixelSize": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "3D/Web/ENIAC_Enclosure_Preview.glb",
+      "purpose": "Addressable indexed enclosure GLB",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "glb",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "3D/Source/Enclosure_V4/Main_Body.stl",
+        "3D/Source/Enclosure_V4/Bottom_Tray.stl",
+        "3D/Source/Enclosure_V4/Back_Panel.stl"
+      ],
+      "limitations": "Three enclosure nodes only, with neutral swatches. No electronics or final finish.",
+      "bytes": 1972996,
+      "sha256": "8db38f52458f096c7e720a3034b3bf166bcc6ba1a9f10c3a77fefa185fd2c7f8"
+    },
+    {
+      "path": "3D/Web/ENIAC_Nov08_Assembly_Data.json",
+      "purpose": "November 8 CAD hierarchy, bounds, matrices and appearance names",
+      "source": "Fusion MCP / native BRep and occurrence queries",
+      "format": "json",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Source/ENIAC_Nov08_Assembly.f3d"
+      ],
+      "limitations": "History CAD only. Positions and visibility are from source. Nominal fit and build confirmation remain open.",
+      "bytes": 97828,
+      "sha256": "dfb870c7c73f8063f6066928f3d4920babc347aab560b475ad2fd665f6094f03"
+    },
+    {
+      "path": "3D/Web/ENIAC_Nov08_Exploded_View.json",
+      "purpose": "Historical component poses, camera and proposed explosion",
+      "source": "Fusion occurrence transforms and matching historical GLB",
+      "format": "json",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_Nov08_Registered_Assembly.glb",
+        "3D/Web/ENIAC_Nov08_Assembly_Data.json"
+      ],
+      "limitations": "The latest enclosure has a separate frame. Historical locations must not be copied to it as as-built coordinates.",
+      "bytes": 11759,
+      "sha256": "09855b35bdc53f001df0c3fc08c76d8f3827eff2ed3e4a5c3d873ca9c9e9cfe7"
+    },
+    {
+      "path": "3D/Web/ENIAC_Nov08_Registered_Assembly.glb",
+      "purpose": "Addressable November 8 GLB with Pi, LCD and speaker",
+      "source": "Fusion MCP / tessellated BRep bodies",
+      "format": "glb",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_Nov08_Assembly_Data.json"
+      ],
+      "limitations": "Contains positioned reference electronics from the November 8 CAD. Material appearance is approximate where source data supplies a name only. The loose posts have a separate scene.",
+      "bytes": 1080080,
+      "sha256": "b622b8131cc4e4654efaedc197b0ac198b4eda347ae901cd7c967faef6efc66d"
+    },
+    {
+      "path": "3D/Web/ENIAC_V3_Assembly_Data.json",
+      "purpose": "V3 occurrence inventory, raw matrices, bounds and appearances",
+      "source": "Autodesk Fusion MCP / Eniac_V3 document",
+      "format": "json",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Source/ENIAC_V3.f3d"
+      ],
+      "limitations": "Rows include originally hidden geometry and construction/reference occurrences. Measured from the design, with actual hardware unverified.",
+      "bytes": 119696,
+      "sha256": "81b8aea715ff460492683e60fd6cb2dd6ef17d7d104c04bdc13e27cd62c54549"
+    },
+    {
+      "path": "3D/Web/ENIAC_V3_CAD_With_References.glb",
+      "purpose": "V3 native tessellation with separate hidden fit-reference scene",
+      "source": "Autodesk Fusion MCP / Eniac_V3 document",
+      "format": "glb",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_V3_Assembly_Data.json"
+      ],
+      "limitations": "Default scene shows only the three visible enclosure parts. The separate reference scene includes boards, cap, camera fit and USB hardware guides that may overlap. Neutral preview swatches where CAD does not resolve a colour.",
+      "bytes": 838752,
+      "sha256": "4e7be9e0cbd5cf7198addfbee8b77f3be0437fc8be0b40bebecc52d64051de62"
+    },
+    {
+      "path": "3D/Web/README.md",
+      "purpose": "Integration notes for the enclosure preview",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "md",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json"
+      ],
+      "limitations": "Full assembly needs registered electronics.",
+      "bytes": 979,
+      "sha256": "b5695ec0e7f0b068a1839be80a4de20625c78b33e5483a4cdde6b0f2b97f6b9b"
+    },
+    {
+      "path": "ANIMATION_STORYBOARD.md",
+      "purpose": "Eight-scene production storyboard",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "md",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "Animation/SCENES.json",
+        "EXPLODED_VIEW.json"
+      ],
+      "limitations": "Camera and animation values are editorial proposals.",
+      "bytes": 2488,
+      "sha256": "637228e737b27d5fc1f1b85861bec6afb92ce9f2aab97fe121c9d6d56aa7d653"
+    },
+    {
+      "path": "ASSET_MANIFEST.json",
+      "purpose": "Machine-readable asset inventory",
+      "source": "Package verification",
+      "format": "json",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Self-entry omits byte count and hash."
+    },
+    {
+      "path": "Animation/SCENES.json",
+      "purpose": "Normalized scroll scene data",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "json",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "EXPLODED_VIEW.json"
+      ],
+      "limitations": "Pending media paths are explicitly identified.",
+      "bytes": 4705,
+      "sha256": "cdeba99791b09514656a391dbc383f542e5d7261a6fc6917057dd20fa9b5cf82"
+    },
+    {
+      "path": "Architecture/LLM_Integration.json",
+      "purpose": "LLM Integration interactive graph data",
+      "source": "Local ENIAC v2.7 source",
+      "format": "json",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 3559,
+      "sha256": "17181165cb5afcb569cb580f7ce7ea61b7555b3c4db5ba695071929a37e3a532"
+    },
+    {
+      "path": "Architecture/LLM_Integration.svg",
+      "purpose": "LLM Integration presentation diagram",
+      "source": "Local ENIAC v2.7 source",
+      "format": "svg",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "Architecture/LLM_Integration.json"
+      ],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 6034,
+      "sha256": "5644d20fb4e4896ecbc58dfeec9edd09037e78be9c57b178b5ded719649d9f28"
+    },
+    {
+      "path": "Architecture/Music_Playback.json",
+      "purpose": "Music Playback interactive graph data",
+      "source": "Local ENIAC v2.7 source",
+      "format": "json",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 4480,
+      "sha256": "b95a9e21517b80518355767b7b0b934db000dcc63fec18605878e9e967037c01"
+    },
+    {
+      "path": "Architecture/Music_Playback.svg",
+      "purpose": "Music Playback presentation diagram",
+      "source": "Local ENIAC v2.7 source",
+      "format": "svg",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "Architecture/Music_Playback.json"
+      ],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 7388,
+      "sha256": "88c6e47bc01df4f992af00734eb043bd1f4498676329679ad39b7c756651feb4"
+    },
+    {
+      "path": "Architecture/Software_Architecture.json",
+      "purpose": "Software Architecture interactive graph data",
+      "source": "Local ENIAC v2.7 source",
+      "format": "json",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 7965,
+      "sha256": "d63a833963bc7d656bb34b7c8cf46bd6f41f13725ff4df17a1ef20a16ecfef85"
+    },
+    {
+      "path": "Architecture/Software_Architecture.svg",
+      "purpose": "Software Architecture presentation diagram",
+      "source": "Local ENIAC v2.7 source",
+      "format": "svg",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "Architecture/Software_Architecture.json"
+      ],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 12586,
+      "sha256": "644966609ea8b8fbce0a2e2ecf01b38597b9274db3a1be71701c91a04f0c012b"
+    },
+    {
+      "path": "Architecture/State_Machine.json",
+      "purpose": "State Machine interactive graph data",
+      "source": "Local ENIAC v2.7 source",
+      "format": "json",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 21574,
+      "sha256": "845d90fb6b00a085a01bbd00b115b7f328ea92d1a6a5a88a4ac29535f4a01b56"
+    },
+    {
+      "path": "Architecture/State_Machine.svg",
+      "purpose": "State Machine presentation diagram",
+      "source": "Local ENIAC v2.7 source",
+      "format": "svg",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "Architecture/State_Machine.json"
+      ],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 25018,
+      "sha256": "d51e6b0f759e78853073a10b04ad6a6c141dce30f8ed56bb8eceea9d5e8ee8a8"
+    },
+    {
+      "path": "Architecture/Voice_Pipeline.json",
+      "purpose": "Voice Pipeline interactive graph data",
+      "source": "Local ENIAC v2.7 source",
+      "format": "json",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 3778,
+      "sha256": "74eb52442d3ecabd313c2962834bbd99bb2e68b5956120b6b4d154c87fca6aea"
+    },
+    {
+      "path": "Architecture/Voice_Pipeline.svg",
+      "purpose": "Voice Pipeline presentation diagram",
+      "source": "Local ENIAC v2.7 source",
+      "format": "svg",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "Architecture/Voice_Pipeline.json"
+      ],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 6377,
+      "sha256": "01b5ffc4662ca70388ebd9ec1e8cda0b9abbaca228a5cbfce2112e95060eb6b8"
+    },
+    {
+      "path": "COMPONENTS.json",
+      "purpose": "Component inventory and measured source mesh extents",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "json",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb"
+      ],
+      "limitations": "Missing or unregistered hardware is marked with null geometry and placement.",
+      "bytes": 14245,
+      "sha256": "c674a2eb4ef98841575c22d4a4543409000cde10d98ec948c99de8b2d1ecf96e"
+    },
+    {
+      "path": "Documentation/SOURCE_EVIDENCE.md",
+      "purpose": "Source map, scope and CAD/media provenance",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "md",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Documented wiring and as-built wiring differ in confidence.",
+      "bytes": 3032,
+      "sha256": "c8b1388dabed1b0cc6ced8b6ea74333ff309eacb8c1eb37f86d38603cb9b3031"
+    },
+    {
+      "path": "Documentation/V3_FIT_REFERENCES.md",
+      "purpose": "Scope of visible and hidden geometry in the V3 model",
+      "source": "Autodesk Fusion MCP / Eniac_V3 document",
+      "format": "md",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_V3_Assembly_Data.json",
+        "3D/Web/ENIAC_V3_CAD_With_References.glb"
+      ],
+      "limitations": "Physical configuration needs comparison to the built robot.",
+      "bytes": 1477,
+      "sha256": "605fe343ac238881f0f352d5ca74af37310a88f32420b88e33fa9df70a60fa1f"
+    },
+    {
+      "path": "EXPLODED_VIEW.json",
+      "purpose": "Transforms, cameras, sequence and hotspots",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "json",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "COMPONENTS.json"
+      ],
+      "limitations": "Preview motion and camera proposed. Electronics transforms and clearances remain unverified.",
+      "bytes": 11209,
+      "sha256": "8bb26ea520497d98c8c2249bd4c67098f40baf601b881cd6afd5c5830ffa1ec3"
+    },
+    {
+      "path": "MISSING_ASSETS.md",
+      "purpose": "Missing asset register and filming checklist",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "md",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Physical capture requires the robot.",
+      "bytes": 3208,
+      "sha256": "715ea99369056cb4d395474d2b6c186077528457529e18e40f39067bf80d3a96"
+    },
+    {
+      "path": "PROJECT_INFO.md",
+      "purpose": "Portfolio engineering narrative and verified stack",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "md",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "Documentation/SOURCE_EVIDENCE.md"
+      ],
+      "limitations": "Code review and source evidence. Run validation on the physical Pi before claiming current behavior.",
+      "bytes": 6007,
+      "sha256": "03f8e8faadd371a945899fba65f1ba85afcc59084ec82cdbd6a9c8a019403b0c"
+    },
+    {
+      "path": "Photos/Bench_Display_Countdown.jpg",
+      "purpose": "Physical LCD bench test",
+      "source": "ENIAC backup / August 2026 photo",
+      "format": "jpg",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "EXIF and comment segments removed. Shows a bare screen displaying 00:01. Final enclosure is out of frame.",
+      "bytes": 54225,
+      "sha256": "8a2fc87219846175f2cfdd0e64ecc9c340c6f586da746457660d495d0fa714de"
+    },
+    {
+      "path": "README.md",
+      "purpose": "Package integration and orientation",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "md",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json",
+        "ASSET_MANIFEST.json"
+      ],
+      "limitations": "Published preview scope only.",
+      "bytes": 2173,
+      "sha256": "851f8b59cf967f3cdc38ed1267a5c1a4e62e40f31096942f925be5763d76d346"
+    },
+    {
+      "path": "Renders/ENIAC_Front_Panel_fusion_preview.png",
+      "purpose": "Embedded Fusion design preview",
+      "source": "ENIAC_Front_Panel.f3d / AggregationAsset",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Original preview resolution and CAD appearance. Does not verify physical build finish.",
+      "bytes": 126350,
+      "sha256": "96ff9241edc0846379ee023a682802528d1127c14356fc358aed3ec13763a2b1",
+      "pixelSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "Renders/ENIAC_V3_fusion_preview.png",
+      "purpose": "Embedded Fusion design preview",
+      "source": "ENIAC_V3.f3d / AggregationAsset",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Original preview resolution and CAD appearance. Does not verify physical build finish.",
+      "bytes": 126350,
+      "sha256": "96ff9241edc0846379ee023a682802528d1127c14356fc358aed3ec13763a2b1",
+      "pixelSize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "Renders/Enclosure_Crease_Blueprint.png",
+      "purpose": "Exploded crease-edge illustration",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json"
+      ],
+      "limitations": "Derived from original print meshes. Enclosure only and neutral preview materials.",
+      "bytes": 94106,
+      "sha256": "c2072ccfaf95e97f6b48848b62bfacb5f203a1bd7a8817a777d1c9461c21abb4",
+      "pixelSize": [
+        1800,
+        1250
+      ]
+    },
+    {
+      "path": "Renders/Enclosure_Exploded.png",
+      "purpose": "Exploded enclosure render",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json"
+      ],
+      "limitations": "Derived from original print meshes. Enclosure only and neutral preview materials.",
+      "bytes": 133493,
+      "sha256": "0871016180a5174c3784d8d062a6246ed7171d1dae60834991f54ef8822e0d1c",
+      "pixelSize": [
+        2048,
+        1440
+      ]
+    },
+    {
+      "path": "Renders/Enclosure_Front.png",
+      "purpose": "Front enclosure view on transparency",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json"
+      ],
+      "limitations": "Derived from original print meshes. Enclosure only and neutral preview materials.",
+      "bytes": 26968,
+      "sha256": "e1d6c37bde7f422bd26e99aaff04354770f37902503eb8fffb2cad2078aaeb4f",
+      "pixelSize": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "path": "Renders/Enclosure_Hero.png",
+      "purpose": "2560 × 1600 perspective hero preview",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json"
+      ],
+      "limitations": "Derived from original print meshes. Enclosure only and neutral preview materials.",
+      "bytes": 157387,
+      "sha256": "cc5dc85f037a91ed5774e6ce638ec1f4c526eb0c9b62e74ff50bf42e481df494",
+      "pixelSize": [
+        2560,
+        1600
+      ]
+    },
+    {
+      "path": "Renders/Enclosure_Perspective_Transparent.png",
+      "purpose": "Perspective enclosure cutout on transparency",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json"
+      ],
+      "limitations": "Derived from original print meshes. Enclosure only and neutral preview materials.",
+      "bytes": 35062,
+      "sha256": "def334980e6452167c9efa112ce432bca176b776ce2d259b6e78e11d17a67407",
+      "pixelSize": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "path": "Renders/Enclosure_Rear.png",
+      "purpose": "Rear enclosure view on transparency",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json"
+      ],
+      "limitations": "Derived from original print meshes. Enclosure only and neutral preview materials.",
+      "bytes": 16395,
+      "sha256": "04fd26e31da51d853e97d147565b78b771a24037904ae46889f15ab08bf68c89",
+      "pixelSize": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "path": "Renders/Enclosure_Right.png",
+      "purpose": "Right enclosure view on transparency",
+      "source": "Generated from reviewed ENIAC project assets",
+      "format": "png",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [
+        "3D/Web/ENIAC_Enclosure_Preview.glb",
+        "EXPLODED_VIEW.json"
+      ],
+      "limitations": "Derived from original print meshes. Enclosure only and neutral preview materials.",
+      "bytes": 11588,
+      "sha256": "4eb1d1b2fba17fa8b55a0883f922850eefa3d43f3e1f9778141a33099a835328",
+      "pixelSize": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "path": "Renders/Nov08_CAD_Assembled.png",
+      "purpose": "Assembled product CAD cutout",
+      "source": "November 8 Fusion BRep geometry",
+      "format": "png",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_Nov08_Registered_Assembly.glb"
+      ],
+      "limitations": "CAD render of dated design. Approximate material swatches and unverified physical finish.",
+      "bytes": 30177,
+      "sha256": "1c82164bd6959935ec26c3e3b8ddc34d6f6f5aa9ec78f6125eb5fbb7b833cd2f",
+      "pixelSize": [
+        2560,
+        1600
+      ]
+    },
+    {
+      "path": "Renders/Nov08_CAD_Electronics_Closeup.png",
+      "purpose": "Close-up of modeled electronics",
+      "source": "November 8 Fusion BRep geometry",
+      "format": "png",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_Nov08_Registered_Assembly.glb"
+      ],
+      "limitations": "CAD render of dated design. Approximate material swatches and unverified physical finish.",
+      "bytes": 102012,
+      "sha256": "d442f32419fa3abe752386d367096a2b30273b57ad6c8869da7e8cc028b18e89",
+      "pixelSize": [
+        2000,
+        1400
+      ]
+    },
+    {
+      "path": "Renders/Nov08_CAD_Exploded.png",
+      "purpose": "Exploded historical CAD render",
+      "source": "November 8 Fusion BRep geometry",
+      "format": "png",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "3D/Web/ENIAC_Nov08_Registered_Assembly.glb"
+      ],
+      "limitations": "CAD render of dated design. Approximate material swatches and unverified physical finish.",
+      "bytes": 150226,
+      "sha256": "a1cd3ed008e262d2397a413ad9d241831508317ec831500a9c25ae734e0429da",
+      "pixelSize": [
+        2400,
+        1600
+      ]
+    },
+    {
+      "path": "Schematics/ENIAC_Enclosure_Engineering_Package.pdf",
+      "purpose": "Historical enclosure engineering reference",
+      "source": "Building/ENIAC_Enclosure_Engineering_Package.pdf",
+      "format": "pdf",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [],
+      "limitations": "Earlier than the November V3 CAD. Verify dimensions against current model.",
+      "bytes": 1385651,
+      "sha256": "e36dddee989a57db478f1f08125a33cbfc12e06f937a7af906d1e289a305ce78"
+    },
+    {
+      "path": "Schematics/Encluser_Body.pdf",
+      "purpose": "Historical enclosure engineering reference",
+      "source": "Building/Encluser_Body.pdf",
+      "format": "pdf",
+      "verified": true,
+      "audience": "internal",
+      "dependencies": [],
+      "limitations": "Earlier than the November V3 CAD. Verify dimensions against current model.",
+      "bytes": 2212969,
+      "sha256": "2736c83a3fd7be63fdee7f4a24a0959b04f6ee4b19fc3131cb3785c73043668c"
+    },
+    {
+      "path": "Schematics/Hardware_Software.json",
+      "purpose": "Hardware Software interactive graph data",
+      "source": "Local ENIAC v2.7 source",
+      "format": "json",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 2742,
+      "sha256": "a52051377e084212226cea8cf1499d60503cae78200d9ea1cc8430b6de58ca2a"
+    },
+    {
+      "path": "Schematics/Hardware_Software.svg",
+      "purpose": "Hardware Software presentation diagram",
+      "source": "Local ENIAC v2.7 source",
+      "format": "svg",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [
+        "Schematics/Hardware_Software.json"
+      ],
+      "limitations": "Checked against v2.7 local source by static inspection. Hardware and services were not exercised.",
+      "bytes": 5066,
+      "sha256": "df426351d90c8cd0d9b5878f09cbc860673badc75eb9115c2fc49b44226f2c6d"
+    },
+    {
+      "path": "Videos/Music_Face_Loop.mp4",
+      "purpose": "Music UI animation",
+      "source": "v2.7 working tree / assets/animations/eniac_music/eniac_music_loop.mp4",
+      "format": "mp4",
+      "verified": true,
+      "audience": "portfolio",
+      "dependencies": [],
+      "limitations": "Display artwork preview only. Contains no evidence of speaker playback.",
+      "bytes": 3592895,
+      "sha256": "6093a83e06d9442e7ee2065815b648672cdfdc920348b63d7b2bb57660dc8c0b"
+    },
+    {
+      "path": "Videos/UI_Audio/Bootup.mp3",
+      "purpose": "Original runtime sound cue",
+      "source": "v2.7 / assets/audio/sound_effects/Bootup.mp3",
+      "format": "mp3",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Standalone sound asset. Confirm usage rights before public delivery.",
+      "bytes": 46811,
+      "sha256": "9bf92c5f6c7218984832430be4bab768765e964ca21e9979d12d96e44a131bd6"
+    },
+    {
+      "path": "Videos/UI_Audio/Sleep.mp3",
+      "purpose": "Original runtime sound cue",
+      "source": "v2.7 / assets/audio/sound_effects/Sleep.mp3",
+      "format": "mp3",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Standalone sound asset. Confirm usage rights before public delivery.",
+      "bytes": 56842,
+      "sha256": "748e6d03a559ac909d04b9fa907fca3424c6bf00aa45bcad3f6a07238e58f6cb"
+    },
+    {
+      "path": "Videos/UI_Audio/Soft.mp3",
+      "purpose": "Original runtime sound cue",
+      "source": "v2.7 / assets/audio/sound_effects/Soft.mp3",
+      "format": "mp3",
+      "verified": true,
+      "audience": "review",
+      "dependencies": [],
+      "limitations": "Standalone sound asset. Confirm usage rights before public delivery.",
+      "bytes": 49319,
+      "sha256": "e8a2cca879208f6e40f29780d62b699c1b9b7e651df52969b50334d5ae6b9120"
+    }
+  ]
+}

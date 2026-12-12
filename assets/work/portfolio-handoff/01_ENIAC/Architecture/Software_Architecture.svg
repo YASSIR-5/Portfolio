@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1390" viewBox="0 0 1300 1390" role="img" aria-labelledby="title description">
+<title id="title">ENIAC software architecture</title><desc id="description">Raspberry Pi runtime, local services and network boundaries. The connection list supplies the full conditions.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#77ac93"/></marker></defs>
+<rect width="1300" height="1390" rx="14" fill="#121e19"/>
+<g font-family="Inter,Segoe UI,sans-serif">
+<text x="44" y="46" font-size="30" font-weight="700" fill="#f3eddb">ENIAC software architecture</text>
+<text x="44" y="74" font-size="15" fill="#b9c9bc">Raspberry Pi runtime, local services and network boundaries</text>
+<path d="M162.5 224 V207.5 H487.5 V191" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M602.5 147 H690.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M487.5 184 V200.5 H487.5 V217" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M162.5 336 V319.5 H812.5 V303" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M602.5 371 H690.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M927.5 371 H1015.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M1137.5 408 V424.5 H812.5 V441" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<g id="input"><rect x="47.5" y="112" width="230" height="72" rx="8" fill="#3b3527" stroke="#617c6e"/>
+<text x="61.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">USB microphone</text>
+<text x="61.5" y="157" font-size="11.5" fill="#bfd2c4">48 kHz mono input via sounddevice</text>
+</g>
+<g id="app"><rect x="372.5" y="112" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="386.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">ENIAC controller</text>
+<text x="386.5" y="157" font-size="11.5" fill="#bfd2c4">main.py and generation ownership</text>
+</g>
+<g id="display"><rect x="697.5" y="112" width="230" height="72" rx="8" fill="#3b3527" stroke="#617c6e"/>
+<text x="711.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">FaceDisplay → TFT</text>
+<text x="711.5" y="157" font-size="11.5" fill="#bfd2c4">Pillow, Blinka and ILI9341</text>
+</g>
+<g id="output"><rect x="1022.5" y="112" width="230" height="72" rx="8" fill="#3b3527" stroke="#617c6e"/>
+<text x="1036.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Audio output</text>
+<text x="1036.5" y="157" font-size="11.5" fill="#bfd2c4">Linux audio to installed output</text>
+</g>
+<g id="wake"><rect x="47.5" y="224" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="61.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">OpenWakeWord</text>
+<text x="61.5" y="269" font-size="11.5" fill="#bfd2c4">16 kHz ONNX inference on device</text>
+</g>
+<g id="vad"><rect x="372.5" y="224" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="386.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">MicrophoneVAD</text>
+<text x="386.5" y="269" font-size="11.5" fill="#bfd2c4">Capture and silence detection</text>
+</g>
+<g id="routing"><rect x="697.5" y="224" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="711.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Transcript router</text>
+<text x="711.5" y="269" font-size="11.5" fill="#bfd2c4">Local control and Groq handoff</text>
+</g>
+<g id="voice"><rect x="1022.5" y="224" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="1036.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Speech and effect player</text>
+<text x="1036.5" y="269" font-size="11.5" fill="#bfd2c4">edge-tts and mpg123</text>
+</g>
+<g id="whisper"><rect x="47.5" y="336" width="230" height="72" rx="8" fill="#283447" stroke="#617c6e"/>
+<text x="61.5" y="361" font-size="15" font-weight="650" fill="#f3eddb">Groq Whisper</text>
+<text x="61.5" y="381" font-size="11.5" fill="#bfd2c4">Remote transcription</text>
+</g>
+<g id="llm"><rect x="372.5" y="336" width="230" height="72" rx="8" fill="#283447" stroke="#617c6e"/>
+<text x="386.5" y="361" font-size="15" font-weight="650" fill="#f3eddb">Groq GPT-OSS</text>
+<text x="386.5" y="381" font-size="11.5" fill="#bfd2c4">Normal and complex model paths</text>
+</g>
+<g id="tools"><rect x="697.5" y="336" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="711.5" y="361" font-size="15" font-weight="650" fill="#f3eddb">Validated tool results</text>
+<text x="711.5" y="381" font-size="11.5" fill="#bfd2c4">Search and music actions</text>
+</g>
+<g id="session"><rect x="1022.5" y="336" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="1036.5" y="361" font-size="15" font-weight="650" fill="#f3eddb">MusicSession</text>
+<text x="1036.5" y="381" font-size="11.5" fill="#bfd2c4">Queue, DJ and next-track work</text>
+</g>
+<g id="search"><rect x="47.5" y="448" width="230" height="72" rx="8" fill="#283447" stroke="#617c6e"/>
+<text x="61.5" y="473" font-size="15" font-weight="650" fill="#f3eddb">Groq browser search</text>
+<text x="61.5" y="493" font-size="11.5" fill="#bfd2c4">Separate remote search call</text>
+</g>
+<g id="library"><rect x="372.5" y="448" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="386.5" y="473" font-size="15" font-weight="650" fill="#f3eddb">MusicLibrary</text>
+<text x="386.5" y="493" font-size="11.5" fill="#bfd2c4">SQLite metadata and bounded cache</text>
+</g>
+<g id="player"><rect x="697.5" y="448" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="711.5" y="473" font-size="15" font-weight="650" fill="#f3eddb">yt-dlp and mpv</text>
+<text x="711.5" y="493" font-size="11.5" fill="#bfd2c4">YouTube audio and private JSON IPC</text>
+</g>
+<g id="utility"><rect x="1022.5" y="448" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="1036.5" y="473" font-size="15" font-weight="650" fill="#f3eddb">UtilityService</text>
+<text x="1036.5" y="493" font-size="11.5" fill="#bfd2c4">Countdown and Pomodoro events</text>
+</g>
+<path d="M44 561 H1256" stroke="#526a5c"/><text x="44" y="587" font-size="17" font-weight="700" fill="#f3eddb">Connections and conditions</text>
+<rect x="44" y="599" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="616" font-size="12.5" font-weight="650" fill="#edf0df">USB microphone → OpenWakeWord</text>
+<text x="405" y="616" font-size="12.5" fill="#c8d6ca">PCM stream · Wake owns mic in standby and after capture</text>
+<text x="56" y="650" font-size="12.5" font-weight="650" fill="#edf0df">USB microphone → MicrophoneVAD</text>
+<text x="405" y="650" font-size="12.5" fill="#c8d6ca">PCM stream · Exclusive mic ownership during capture</text>
+<rect x="44" y="667" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="684" font-size="12.5" font-weight="650" fill="#edf0df">OpenWakeWord → ENIAC controller</text>
+<text x="405" y="684" font-size="12.5" fill="#c8d6ca">Wake score threshold · New generation cancels or supersedes stale work</text>
+<text x="56" y="718" font-size="12.5" font-weight="650" fill="#edf0df">ENIAC controller → MicrophoneVAD</text>
+<text x="405" y="718" font-size="12.5" fill="#c8d6ca">Start microphone · Wake stream released before listening</text>
+<rect x="44" y="735" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="752" font-size="12.5" font-weight="650" fill="#edf0df">MicrophoneVAD → Groq Whisper</text>
+<text x="405" y="752" font-size="12.5" fill="#c8d6ca">Capture submitted · Resample 48 kHz to 16 kHz, encode WAV</text>
+<text x="56" y="786" font-size="12.5" font-weight="650" fill="#edf0df">Groq Whisper → Transcript router</text>
+<text x="405" y="786" font-size="12.5" fill="#c8d6ca">Filtered transcript · Ignore empty and unreliable segments</text>
+<rect x="44" y="803" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="820" font-size="12.5" font-weight="650" fill="#edf0df">Transcript router → UtilityService</text>
+<text x="405" y="820" font-size="12.5" fill="#c8d6ca">Local command · Time, timer and Pomodoro use local code</text>
+<text x="56" y="854" font-size="12.5" font-weight="650" fill="#edf0df">UtilityService → ENIAC controller</text>
+<text x="405" y="854" font-size="12.5" fill="#c8d6ca">Lifecycle event · UI update or announcement if allowed by busy state</text>
+<rect x="44" y="871" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="888" font-size="12.5" font-weight="650" fill="#edf0df">Transcript router → Groq GPT-OSS</text>
+<text x="405" y="888" font-size="12.5" fill="#c8d6ca">Chat fallback · Required for general replies and AI-directed music</text>
+<text x="56" y="922" font-size="12.5" font-weight="650" fill="#edf0df">Groq GPT-OSS → Validated tool results</text>
+<text x="405" y="922" font-size="12.5" fill="#c8d6ca">Tool call · Validate operation and arguments</text>
+<rect x="44" y="939" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="956" font-size="12.5" font-weight="650" fill="#edf0df">Validated tool results → Groq browser search</text>
+<text x="405" y="956" font-size="12.5" fill="#c8d6ca">Search request · Explicit search or tool path</text>
+<text x="56" y="990" font-size="12.5" font-weight="650" fill="#edf0df">Validated tool results → MusicSession</text>
+<text x="405" y="990" font-size="12.5" fill="#c8d6ca">Music action · Validated intent returns to controller</text>
+<rect x="44" y="1007" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1024" font-size="12.5" font-weight="650" fill="#edf0df">Transcript router → MusicSession</text>
+<text x="405" y="1024" font-size="12.5" fill="#c8d6ca">Deterministic media action · Known controls can bypass remote LLM</text>
+<text x="56" y="1058" font-size="12.5" font-weight="650" fill="#edf0df">MusicSession → MusicLibrary</text>
+<text x="405" y="1058" font-size="12.5" fill="#c8d6ca">Read and update track data · History, replay and bounded media cache</text>
+<rect x="44" y="1075" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1092" font-size="12.5" font-weight="650" fill="#edf0df">MusicSession → yt-dlp and mpv</text>
+<text x="405" y="1092" font-size="12.5" fill="#c8d6ca">Prepare and control track · Queue and DJ sessions own playback</text>
+<text x="56" y="1126" font-size="12.5" font-weight="650" fill="#edf0df">yt-dlp and mpv → Audio output</text>
+<text x="405" y="1126" font-size="12.5" fill="#c8d6ca">ALSA playback · mpv audio-only output</text>
+<rect x="44" y="1143" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1160" font-size="12.5" font-weight="650" fill="#edf0df">ENIAC controller → Speech and effect player</text>
+<text x="405" y="1160" font-size="12.5" fill="#c8d6ca">Request speech or local effect · Speaking face is driven by playback callback</text>
+<text x="56" y="1194" font-size="12.5" font-weight="650" fill="#edf0df">Groq GPT-OSS → ENIAC controller</text>
+<text x="405" y="1194" font-size="12.5" fill="#c8d6ca">Return answer · Current generation can append history and speak</text>
+<rect x="44" y="1211" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1228" font-size="12.5" font-weight="650" fill="#edf0df">Speech and effect player → Audio output</text>
+<text x="405" y="1228" font-size="12.5" fill="#c8d6ca">MP3 to speaker · Network speech bytes or local effect file</text>
+<text x="56" y="1262" font-size="12.5" font-weight="650" fill="#edf0df">ENIAC controller → FaceDisplay → TFT</text>
+<text x="405" y="1262" font-size="12.5" fill="#c8d6ca">DisplayCommand · State, optional text, optional value</text>
+<rect x="44" y="1279" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1296" font-size="12.5" font-weight="650" fill="#edf0df">MusicSession → ENIAC controller</text>
+<text x="405" y="1296" font-size="12.5" fill="#c8d6ca">Queue or playback event · Update music face if controller is idle</text>
+<text x="56" y="1330" font-size="12.5" font-weight="650" fill="#edf0df">MusicSession → Groq GPT-OSS</text>
+<text x="405" y="1330" font-size="12.5" fill="#c8d6ca">DJ recommendation callback · Resolve a batch of candidate queries</text>
+</g></svg>

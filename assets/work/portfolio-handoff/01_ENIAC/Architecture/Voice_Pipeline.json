@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "title": "Wake, listen, respond",
+  "scope": "Input capture, STT, routing and speech output",
+  "verification": "Static inspection of local v2.7 working tree; no hardware or network execution.",
+  "nodes": [
+    {
+      "id": "wake",
+      "label": "Wake detector",
+      "description": "On-device ONNX keyword scoring",
+      "domain": "On device"
+    },
+    {
+      "id": "capture",
+      "label": "Voice capture",
+      "description": "VAD completes or times out",
+      "domain": "On device"
+    },
+    {
+      "id": "resample",
+      "label": "Audio preparation",
+      "description": "48 kHz to 16 kHz mono WAV",
+      "domain": "On device"
+    },
+    {
+      "id": "transcribe",
+      "label": "Groq Whisper",
+      "description": "Verbose segments and text",
+      "domain": "Remote"
+    },
+    {
+      "id": "fallback",
+      "label": "Ready state",
+      "description": "Ignore empty capture or show judge",
+      "domain": "On device"
+    },
+    {
+      "id": "route",
+      "label": "Command router",
+      "description": "Local command, search or chat",
+      "domain": "On device"
+    },
+    {
+      "id": "synthesis",
+      "label": "Edge TTS",
+      "description": "Ava Multilingual MP3 stream",
+      "domain": "Remote"
+    },
+    {
+      "id": "speak",
+      "label": "mpg123 → speaker",
+      "description": "Speech callback updates face",
+      "domain": "Hardware"
+    }
+  ],
+  "edges": [
+    {
+      "source": "wake",
+      "target": "capture",
+      "event": "Keyword accepted",
+      "condition": "Driver gives mic to command recorder",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "capture",
+      "target": "resample",
+      "event": "Speech ends",
+      "condition": "Wake detector rearms after capture",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "capture",
+      "target": "fallback",
+      "event": "No request",
+      "condition": "Judge then ready; music overlay clears without Judge",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "resample",
+      "target": "transcribe",
+      "event": "Send WAV",
+      "condition": "Groq request uses current recognition language",
+      "sourceReference": "eniac/brain/groq_client.py"
+    },
+    {
+      "source": "transcribe",
+      "target": "fallback",
+      "event": "Empty/error",
+      "condition": "Rejected speech returns to ready",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "transcribe",
+      "target": "route",
+      "event": "Reliable transcript",
+      "condition": "Default EN can be changed to FR or AR by spoken language request",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "route",
+      "target": "synthesis",
+      "event": "Reply needs speech",
+      "condition": "Clock can show silently. Music controls may omit spoken feedback.",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "synthesis",
+      "target": "speak",
+      "event": "First audio chunk",
+      "condition": "Pipe MP3 into cancellable local player",
+      "sourceReference": "eniac/audio/tts.py"
+    },
+    {
+      "source": "speak",
+      "target": "fallback",
+      "event": "Completion or interruption",
+      "condition": "Speech failure on reply path sets Error before ready; wake can preempt",
+      "sourceReference": "eniac/app/controller.py"
+    }
+  ],
+  "layoutRows": [
+    [
+      "wake",
+      "capture",
+      "resample",
+      "transcribe"
+    ],
+    [
+      "fallback",
+      "route",
+      "synthesis",
+      "speak"
+    ]
+  ]
+}

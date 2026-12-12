@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="2726" viewBox="0 0 1300 2726" role="img" aria-labelledby="title description">
+<title id="title">ENIAC state machine</title><desc id="description">Display states plus controller phases and conditions. The connection list supplies the full conditions.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#77ac93"/></marker></defs>
+<rect width="1300" height="2726" rx="14" fill="#121e19"/>
+<g font-family="Inter,Segoe UI,sans-serif">
+<text x="44" y="46" font-size="30" font-weight="700" fill="#f3eddb">ENIAC state machine</text>
+<text x="44" y="74" font-size="15" fill="#b9c9bc">Display states plus controller phases and conditions</text>
+<path d="M277.5 147 H365.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M602.5 147 H690.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M927.5 147 H1015.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M1137.5 184 V200.5 H487.5 V217" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M372.5 259 H284.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M602.5 259 H690.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M927.5 259 H1015.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M1137.5 296 V312.5 H910.0 V329" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M1025.0 371 H1048.0" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M505.0 371 H528.0" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M245.0 483 H268.0" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M765.0 483 H788.0" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M927.5 595 H1015.5" stroke="#77ac93" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<g id="loading"><rect x="47.5" y="112" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="61.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Loading</text>
+<text x="61.5" y="157" font-size="11.5" fill="#bfd2c4">Generated image strip with boot</text>
+<text x="61.5" y="172" font-size="11.5" fill="#bfd2c4">sound</text>
+</g>
+<g id="idle"><rect x="372.5" y="112" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="386.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Idle</text>
+<text x="386.5" y="157" font-size="11.5" fill="#bfd2c4">Ready face; blink is an overlay</text>
+</g>
+<g id="sleeping"><rect x="697.5" y="112" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="711.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Sleeping</text>
+<text x="711.5" y="157" font-size="11.5" fill="#bfd2c4">Random idle sleep and self-wake</text>
+</g>
+<g id="wake_sources"><rect x="1022.5" y="112" width="230" height="72" rx="8" fill="#3b3527" stroke="#617c6e"/>
+<text x="1036.5" y="137" font-size="15" font-weight="650" fill="#f3eddb">Wake reception</text>
+<text x="1036.5" y="157" font-size="11.5" fill="#bfd2c4">Wake listener owns available mic</text>
+</g>
+<g id="judge"><rect x="47.5" y="224" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="61.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Judge</text>
+<text x="61.5" y="269" font-size="11.5" fill="#bfd2c4">Command capture timed out</text>
+</g>
+<g id="listening"><rect x="372.5" y="224" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="386.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Listening</text>
+<text x="386.5" y="269" font-size="11.5" fill="#bfd2c4">VAD recorder ready</text>
+</g>
+<g id="thinking"><rect x="697.5" y="224" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="711.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Thinking</text>
+<text x="711.5" y="269" font-size="11.5" fill="#bfd2c4">STT and conversation UI</text>
+</g>
+<g id="route"><rect x="1022.5" y="224" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="1036.5" y="249" font-size="15" font-weight="650" fill="#f3eddb">Route transcript</text>
+<text x="1036.5" y="269" font-size="11.5" fill="#bfd2c4">Local, music, search, chat or stop</text>
+</g>
+<g id="searching"><rect x="15.0" y="336" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="29.0" y="361" font-size="15" font-weight="650" fill="#f3eddb">Searching</text>
+<text x="29.0" y="381" font-size="11.5" fill="#bfd2c4">Remote lookup activity</text>
+</g>
+<g id="speaking"><rect x="275.0" y="336" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="289.0" y="361" font-size="15" font-weight="650" fill="#f3eddb">Speaking</text>
+<text x="289.0" y="381" font-size="11.5" fill="#bfd2c4">Reply audio begins</text>
+</g>
+<g id="error"><rect x="535.0" y="336" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="549.0" y="361" font-size="15" font-weight="650" fill="#f3eddb">Error</text>
+<text x="549.0" y="381" font-size="11.5" fill="#bfd2c4">Failed reply playback</text>
+</g>
+<g id="ready"><rect x="795.0" y="336" width="230" height="72" rx="8" fill="#3b3527" stroke="#617c6e"/>
+<text x="809.0" y="361" font-size="15" font-weight="650" fill="#f3eddb">Ready resolver</text>
+<text x="809.0" y="381" font-size="11.5" fill="#bfd2c4">Returns to utility, music or idle</text>
+</g>
+<g id="music"><rect x="1055.0" y="336" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="1069.0" y="361" font-size="15" font-weight="650" fill="#f3eddb">Music</text>
+<text x="1069.0" y="381" font-size="11.5" fill="#bfd2c4">Playback loop with title and</text>
+<text x="1069.0" y="396" font-size="11.5" fill="#bfd2c4">overlays</text>
+</g>
+<g id="time"><rect x="15.0" y="448" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="29.0" y="473" font-size="15" font-weight="650" fill="#f3eddb">Time</text>
+<text x="29.0" y="493" font-size="11.5" fill="#bfd2c4">Clock or timer HH:MM</text>
+</g>
+<g id="timer_ringing"><rect x="275.0" y="448" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="289.0" y="473" font-size="15" font-weight="650" fill="#f3eddb">Timer ringing</text>
+<text x="289.0" y="493" font-size="11.5" fill="#bfd2c4">Alternating ring sprites</text>
+</g>
+<g id="pomo_main"><rect x="535.0" y="448" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="549.0" y="473" font-size="15" font-weight="650" fill="#f3eddb">Pomodoro main</text>
+<text x="549.0" y="493" font-size="11.5" fill="#bfd2c4">Focus HH:MM using Time sprite</text>
+</g>
+<g id="pomo_focus"><rect x="795.0" y="448" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="809.0" y="473" font-size="15" font-weight="650" fill="#f3eddb">Pomodoro watch</text>
+<text x="809.0" y="493" font-size="11.5" fill="#bfd2c4">Periodic focus and wink overlay</text>
+</g>
+<g id="pomo_break"><rect x="1055.0" y="448" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="1069.0" y="473" font-size="15" font-weight="650" fill="#f3eddb">Pomodoro break</text>
+<text x="1069.0" y="493" font-size="11.5" fill="#bfd2c4">Break face while break counter runs</text>
+</g>
+<g id="ok_wink"><rect x="47.5" y="560" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="61.5" y="585" font-size="15" font-weight="650" fill="#f3eddb">OK wink</text>
+<text x="61.5" y="605" font-size="11.5" fill="#bfd2c4">Registered sprite; appears in</text>
+<text x="61.5" y="620" font-size="11.5" fill="#bfd2c4">startup strip</text>
+</g>
+<g id="timer"><rect x="372.5" y="560" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="386.5" y="585" font-size="15" font-weight="650" fill="#f3eddb">Timer</text>
+<text x="386.5" y="605" font-size="11.5" fill="#bfd2c4">HH:MM:SS renderer is registered</text>
+</g>
+<g id="turning_off"><rect x="697.5" y="560" width="230" height="72" rx="8" fill="#243a34" stroke="#617c6e"/>
+<text x="711.5" y="585" font-size="15" font-weight="650" fill="#f3eddb">Turning off</text>
+<text x="711.5" y="605" font-size="11.5" fill="#bfd2c4">Voice shutdown and goodbye sound</text>
+</g>
+<g id="stop"><rect x="1022.5" y="560" width="230" height="72" rx="8" fill="#20352a" stroke="#617c6e"/>
+<text x="1036.5" y="585" font-size="15" font-weight="650" fill="#f3eddb">Stopped</text>
+<text x="1036.5" y="605" font-size="11.5" fill="#bfd2c4">Voice shutdown or service stop</text>
+</g>
+<path d="M44 673 H1256" stroke="#526a5c"/><text x="44" y="699" font-size="17" font-weight="700" fill="#f3eddb">Connections and conditions</text>
+<rect x="44" y="711" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="728" font-size="12.5" font-weight="650" fill="#edf0df">Loading → Idle</text>
+<text x="405" y="728" font-size="12.5" fill="#c8d6ca">Intro completes · Boot strip finishes; controller starts wake detection concurrently</text>
+<text x="56" y="762" font-size="12.5" font-weight="650" fill="#edf0df">Idle → Idle</text>
+<text x="405" y="762" font-size="12.5" fill="#c8d6ca">Blink timer · Plain Idle draws a blink frame and stays in Idle</text>
+<rect x="44" y="779" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="796" font-size="12.5" font-weight="650" fill="#edf0df">Idle → Sleeping</text>
+<text x="405" y="796" font-size="12.5" fill="#c8d6ca">Sleep timer · Plain Idle with no text or value reaches sampled 30–60 s deadline</text>
+<text x="56" y="830" font-size="12.5" font-weight="650" fill="#edf0df">Sleeping → Idle</text>
+<text x="405" y="830" font-size="12.5" fill="#c8d6ca">Self-wake deadline · Renderer automatically restores Idle</text>
+<rect x="44" y="847" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="864" font-size="12.5" font-weight="650" fill="#edf0df">Loading → Wake reception</text>
+<text x="405" y="864" font-size="12.5" fill="#c8d6ca">Wake detector active · Starts with display thread; intro can later set Idle</text>
+<text x="56" y="898" font-size="12.5" font-weight="650" fill="#edf0df">Idle → Wake reception</text>
+<text x="405" y="898" font-size="12.5" fill="#c8d6ca">Wake listener active · After startup or ready rearm</text>
+<rect x="44" y="915" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="932" font-size="12.5" font-weight="650" fill="#edf0df">Sleeping → Wake reception</text>
+<text x="405" y="932" font-size="12.5" fill="#c8d6ca">Wake listener active · Display sleep does not stop listener</text>
+<text x="56" y="966" font-size="12.5" font-weight="650" fill="#edf0df">Thinking → Wake reception</text>
+<text x="405" y="966" font-size="12.5" fill="#c8d6ca">Wake listener active · Rearmed after capture</text>
+<rect x="44" y="983" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1000" font-size="12.5" font-weight="650" fill="#edf0df">Searching → Wake reception</text>
+<text x="405" y="1000" font-size="12.5" fill="#c8d6ca">Wake listener active · Barge-in can supersede generation</text>
+<text x="56" y="1034" font-size="12.5" font-weight="650" fill="#edf0df">Speaking → Wake reception</text>
+<text x="405" y="1034" font-size="12.5" fill="#c8d6ca">Wake listener active · Speech gating applies in wake listener while reply plays</text>
+<rect x="44" y="1051" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1068" font-size="12.5" font-weight="650" fill="#edf0df">Time → Wake reception</text>
+<text x="405" y="1068" font-size="12.5" fill="#c8d6ca">Wake listener active · Silent clock rearms immediately; utility can pause on barge-in</text>
+<text x="56" y="1102" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro main → Wake reception</text>
+<text x="405" y="1102" font-size="12.5" fill="#c8d6ca">Wake listener active · Barge-in pauses focus</text>
+<rect x="44" y="1119" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1136" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro watch → Wake reception</text>
+<text x="405" y="1136" font-size="12.5" fill="#c8d6ca">Wake listener active · Barge-in pauses focus</text>
+<text x="56" y="1170" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro break → Wake reception</text>
+<text x="405" y="1170" font-size="12.5" fill="#c8d6ca">Wake listener active · Barge-in pauses break</text>
+<rect x="44" y="1187" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1204" font-size="12.5" font-weight="650" fill="#edf0df">Timer ringing → Wake reception</text>
+<text x="405" y="1204" font-size="12.5" fill="#c8d6ca">Wake listener active · New generation can interrupt the notification</text>
+<text x="56" y="1238" font-size="12.5" font-weight="650" fill="#edf0df">Music → Wake reception</text>
+<text x="405" y="1238" font-size="12.5" fill="#c8d6ca">Wake listener active · Playing, paused or loading music view can keep playback</text>
+<rect x="44" y="1255" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1272" font-size="12.5" font-weight="650" fill="#edf0df">Wake reception → Listening</text>
+<text x="405" y="1272" font-size="12.5" fill="#c8d6ca">Accepted wake · Mic ready, ordinary capture; new generation replaces previous work</text>
+<text x="56" y="1306" font-size="12.5" font-weight="650" fill="#edf0df">Wake reception → Music</text>
+<text x="405" y="1306" font-size="12.5" fill="#c8d6ca">Accepted wake in music view · Keep state; show listening overlay and use music capture cap</text>
+<rect x="44" y="1323" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1340" font-size="12.5" font-weight="650" fill="#edf0df">Listening → Judge</text>
+<text x="405" y="1340" font-size="12.5" fill="#c8d6ca">No request · VAD timeout on ordinary capture</text>
+<text x="56" y="1374" font-size="12.5" font-weight="650" fill="#edf0df">Judge → Ready resolver</text>
+<text x="405" y="1374" font-size="12.5" fill="#c8d6ca">Judge hold ends · Two-second hold if generation remains current</text>
+<rect x="44" y="1391" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1408" font-size="12.5" font-weight="650" fill="#edf0df">Listening → Thinking</text>
+<text x="405" y="1408" font-size="12.5" fill="#c8d6ca">Utterance captured · Stop VAD, set Thinking and restart wake listener</text>
+<text x="56" y="1442" font-size="12.5" font-weight="650" fill="#edf0df">Music → Ready resolver</text>
+<text x="405" y="1442" font-size="12.5" fill="#c8d6ca">Music capture empty · Clear listening overlay; music stays available</text>
+<rect x="44" y="1459" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1476" font-size="12.5" font-weight="650" fill="#edf0df">Music → Route transcript</text>
+<text x="405" y="1476" font-size="12.5" fill="#c8d6ca">Music capture transcribed · Keep view during STT; ignore pure filler</text>
+<text x="56" y="1510" font-size="12.5" font-weight="650" fill="#edf0df">Thinking → Ready resolver</text>
+<text x="405" y="1510" font-size="12.5" fill="#c8d6ca">No reliable transcript · Empty transcript including STT exception path</text>
+<rect x="44" y="1527" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1544" font-size="12.5" font-weight="650" fill="#edf0df">Thinking → Route transcript</text>
+<text x="405" y="1544" font-size="12.5" fill="#c8d6ca">Transcript received · Generation guard passes</text>
+<text x="56" y="1578" font-size="12.5" font-weight="650" fill="#edf0df">Route transcript → Searching</text>
+<text x="405" y="1578" font-size="12.5" fill="#c8d6ca">Search activity · Lookups drive activity callback and can pause music</text>
+<rect x="44" y="1595" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1612" font-size="12.5" font-weight="650" fill="#edf0df">Searching → Speaking</text>
+<text x="405" y="1612" font-size="12.5" fill="#c8d6ca">Search reply audio starts · Current generation and playable audio</text>
+<text x="56" y="1646" font-size="12.5" font-weight="650" fill="#edf0df">Searching → Error</text>
+<text x="405" y="1646" font-size="12.5" fill="#c8d6ca">Search reply TTS fails · Same failed reply handling as regular chat</text>
+<rect x="44" y="1663" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1680" font-size="12.5" font-weight="650" fill="#edf0df">Route transcript → Thinking</text>
+<text x="405" y="1680" font-size="12.5" fill="#c8d6ca">Ordinary answer from music context · Leave music view and pause if playing/loading</text>
+<text x="56" y="1714" font-size="12.5" font-weight="650" fill="#edf0df">Route transcript → Speaking</text>
+<text x="405" y="1714" font-size="12.5" fill="#c8d6ca">Reply audio starts · Chat or spoken local result without dedicated UI</text>
+<rect x="44" y="1731" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1748" font-size="12.5" font-weight="650" fill="#edf0df">Route transcript → Error</text>
+<text x="405" y="1748" font-size="12.5" fill="#c8d6ca">Reply TTS fails · _speak_reply sets Error for current generation</text>
+<text x="56" y="1782" font-size="12.5" font-weight="650" fill="#edf0df">Route transcript → Time</text>
+<text x="405" y="1782" font-size="12.5" fill="#c8d6ca">Local clock result · Silent result with five-second hold and early wake rearm</text>
+<rect x="44" y="1799" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1816" font-size="12.5" font-weight="650" fill="#edf0df">Route transcript → Ready resolver</text>
+<text x="405" y="1816" font-size="12.5" fill="#c8d6ca">Utility or silent operation · Local command may set a dedicated display and speak before ready</text>
+<text x="56" y="1850" font-size="12.5" font-weight="650" fill="#edf0df">Route transcript → Music</text>
+<text x="405" y="1850" font-size="12.5" fill="#c8d6ca">Supported music action · Display music face; play, queue, DJ or control</text>
+<rect x="44" y="1867" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1884" font-size="12.5" font-weight="650" fill="#edf0df">Route transcript → Turning off</text>
+<text x="405" y="1884" font-size="12.5" fill="#c8d6ca">Shutdown match · Cancel utilities, playback, VAD and wake; play goodbye sequence</text>
+<text x="56" y="1918" font-size="12.5" font-weight="650" fill="#edf0df">Turning off → Stopped</text>
+<text x="405" y="1918" font-size="12.5" fill="#c8d6ca">Shutdown sequence completes · Stop display and request OS shutdown</text>
+<rect x="44" y="1935" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="1952" font-size="12.5" font-weight="650" fill="#edf0df">Speaking → Ready resolver</text>
+<text x="405" y="1952" font-size="12.5" fill="#c8d6ca">Speech completes · Restore active utility, music or idle</text>
+<text x="56" y="1986" font-size="12.5" font-weight="650" fill="#edf0df">Error → Ready resolver</text>
+<text x="405" y="1986" font-size="12.5" fill="#c8d6ca">Controller hold ends · Failed reply playback waits one second if current</text>
+<rect x="44" y="2003" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="2020" font-size="12.5" font-weight="650" fill="#edf0df">Error → Idle</text>
+<text x="405" y="2020" font-size="12.5" fill="#c8d6ca">Renderer error timeout · Independent renderer reset if Error has not already been replaced</text>
+<text x="56" y="2054" font-size="12.5" font-weight="650" fill="#edf0df">Ready resolver → Idle</text>
+<text x="405" y="2054" font-size="12.5" fill="#c8d6ca">No active utility or music · Ready resolver fallback</text>
+<rect x="44" y="2071" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="2088" font-size="12.5" font-weight="650" fill="#edf0df">Ready resolver → Music</text>
+<text x="405" y="2088" font-size="12.5" fill="#c8d6ca">Active playback session · Playing, paused or loading and no utility snapshot</text>
+<text x="56" y="2122" font-size="12.5" font-weight="650" fill="#edf0df">Ready resolver → Time</text>
+<text x="405" y="2122" font-size="12.5" fill="#c8d6ca">Timer selected · Snapshot uses two-dot Time face; may be paused</text>
+<rect x="44" y="2139" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="2156" font-size="12.5" font-weight="650" fill="#edf0df">Ready resolver → Pomodoro main</text>
+<text x="405" y="2156" font-size="12.5" fill="#c8d6ca">Focus selected · Utility snapshot in focus phase</text>
+<text x="56" y="2190" font-size="12.5" font-weight="650" fill="#edf0df">Ready resolver → Pomodoro break</text>
+<text x="405" y="2190" font-size="12.5" fill="#c8d6ca">Break selected · Utility snapshot in break phase</text>
+<rect x="44" y="2207" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="2224" font-size="12.5" font-weight="650" fill="#edf0df">Time → Timer ringing</text>
+<text x="405" y="2224" font-size="12.5" fill="#c8d6ca">Timer expires · Notification only when controller is not busy or shutting down</text>
+<text x="56" y="2258" font-size="12.5" font-weight="650" fill="#edf0df">Timer ringing → Speaking</text>
+<text x="405" y="2258" font-size="12.5" fill="#c8d6ca">Ring hold ends · After three seconds, if current and announcement audio starts</text>
+<rect x="44" y="2275" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="2292" font-size="12.5" font-weight="650" fill="#edf0df">Timer ringing → Ready resolver</text>
+<text x="405" y="2292" font-size="12.5" fill="#c8d6ca">Ring speech does not start · Controller restores ready once speech attempt completes</text>
+<text x="56" y="2326" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro main → Pomodoro watch</text>
+<text x="405" y="2326" font-size="12.5" fill="#c8d6ca">Watch interval · Utility event displays watch if controller is free</text>
+<rect x="44" y="2343" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="2360" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro watch → Pomodoro main</text>
+<text x="405" y="2360" font-size="12.5" fill="#c8d6ca">Watch interval ends · Restore focus snapshot if controller is free</text>
+<text x="56" y="2394" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro main → Pomodoro break</text>
+<text x="405" y="2394" font-size="12.5" fill="#c8d6ca">Focus reaches zero · Switch to break and announce without changing face on speech callback</text>
+<rect x="44" y="2411" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="2428" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro watch → Pomodoro break</text>
+<text x="405" y="2428" font-size="12.5" fill="#c8d6ca">Focus reaches zero during watch · Break event can replace watch display</text>
+<text x="56" y="2462" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro break → Speaking</text>
+<text x="405" y="2462" font-size="12.5" fill="#c8d6ca">Break completes · If free, ask to restart; next transcript handles yes/no</text>
+<rect x="44" y="2479" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="2496" font-size="12.5" font-weight="650" fill="#edf0df">Music → Ready resolver</text>
+<text x="405" y="2496" font-size="12.5" fill="#c8d6ca">Track ends or operation completes · Queue/finish callbacks reevaluate display when controller is free</text>
+<text x="56" y="2530" font-size="12.5" font-weight="650" fill="#edf0df">Time → Ready resolver</text>
+<text x="405" y="2530" font-size="12.5" fill="#c8d6ca">Clock hold ends · Resolve current utility/music or idle; stale generation exits</text>
+<rect x="44" y="2547" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="2564" font-size="12.5" font-weight="650" fill="#edf0df">Time → Idle</text>
+<text x="405" y="2564" font-size="12.5" fill="#c8d6ca">Timer cancelled · Utility cancellation callback only when not busy</text>
+<text x="56" y="2598" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro main → Idle</text>
+<text x="405" y="2598" font-size="12.5" fill="#c8d6ca">Pomodoro cancelled · Utility cancellation callback only when not busy</text>
+<rect x="44" y="2615" width="1212" height="32" rx="4" fill="#1b2b23"/>
+<text x="56" y="2632" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro break → Idle</text>
+<text x="405" y="2632" font-size="12.5" fill="#c8d6ca">Pomodoro cancelled · Utility cancellation callback only when not busy</text>
+<text x="56" y="2666" font-size="12.5" font-weight="650" fill="#edf0df">Pomodoro watch → Idle</text>
+<text x="405" y="2666" font-size="12.5" fill="#c8d6ca">Pomodoro cancelled · Utility cancellation callback only when not busy</text>
+</g></svg>

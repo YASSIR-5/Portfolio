@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "title": "Local processing and remote AI",
+  "scope": "Local routing and inference boundary for the current build",
+  "verification": "Static inspection of local v2.7 working tree; no hardware or network execution.",
+  "nodes": [
+    {
+      "id": "transcript",
+      "label": "Filtered transcript",
+      "description": "Produced by Groq Whisper",
+      "domain": "Remote"
+    },
+    {
+      "id": "local",
+      "label": "Deterministic routing",
+      "description": "Regex and utility services on Pi",
+      "domain": "On device"
+    },
+    {
+      "id": "controller",
+      "label": "Controller context",
+      "description": "Recent history and music context",
+      "domain": "On device"
+    },
+    {
+      "id": "chat",
+      "label": "Groq GPT-OSS",
+      "description": "20B normal; 120B complex path",
+      "domain": "Remote"
+    },
+    {
+      "id": "search",
+      "label": "Groq browser search",
+      "description": "Explicit/selected remote lookup",
+      "domain": "Remote"
+    },
+    {
+      "id": "music",
+      "label": "Music tool → session",
+      "description": "Validate action and arguments",
+      "domain": "On device"
+    }
+  ],
+  "edges": [
+    {
+      "source": "transcript",
+      "target": "local",
+      "event": "Transcript received",
+      "condition": "Media controls, then explicit search, shutdown, restart prompt, local utility, then chat",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "local",
+      "target": "controller",
+      "event": "Local result",
+      "condition": "Run on Pi and show state or speak as needed",
+      "sourceReference": "eniac/commands/local.py"
+    },
+    {
+      "source": "local",
+      "target": "chat",
+      "event": "Conversation fallback",
+      "condition": "No general-purpose local LLM runtime in the inspected code",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "controller",
+      "target": "chat",
+      "event": "History and context",
+      "condition": "At most 16 stored user/assistant messages; includes music context when active",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "local",
+      "target": "search",
+      "event": "Explicit search",
+      "condition": "Direct search intent before ordinary local routing",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "chat",
+      "target": "search",
+      "event": "Search tool",
+      "condition": "Dedicated Groq browser search request can set Searching face",
+      "sourceReference": "eniac/brain/groq_client.py"
+    },
+    {
+      "source": "chat",
+      "target": "music",
+      "event": "Music tool call",
+      "condition": "Validated operations hand back to controller",
+      "sourceReference": "eniac/brain/groq_client.py"
+    },
+    {
+      "source": "music",
+      "target": "chat",
+      "event": "DJ recommendation loop",
+      "condition": "Remote model returns candidate queries for local queue",
+      "sourceReference": "eniac/brain/groq_client.py"
+    },
+    {
+      "source": "chat",
+      "target": "controller",
+      "event": "Reply",
+      "condition": "Discard stale generations and pass reply to TTS",
+      "sourceReference": "eniac/app/controller.py"
+    }
+  ],
+  "layoutRows": [
+    [
+      "transcript",
+      "local",
+      "controller"
+    ],
+    [
+      "chat",
+      "search",
+      "music"
+    ]
+  ]
+}

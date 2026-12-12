@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "title": "Music playback and DJ queue",
+  "scope": "Working-tree feature with network and local-cache paths",
+  "verification": "Static inspection of local v2.7 working tree; no hardware or network execution.",
+  "nodes": [
+    {
+      "id": "intent",
+      "label": "Voice controls",
+      "description": "Local parse or validated tool call",
+      "domain": "On device"
+    },
+    {
+      "id": "session",
+      "label": "MusicSession",
+      "description": "Queue, replay, history and DJ logic",
+      "domain": "On device"
+    },
+    {
+      "id": "lookup",
+      "label": "yt-dlp / YouTube",
+      "description": "Resolve audio for uncached tracks",
+      "domain": "Remote"
+    },
+    {
+      "id": "mpv",
+      "label": "mpv JSON IPC",
+      "description": "Pause, resume and volume",
+      "domain": "On device"
+    },
+    {
+      "id": "dj",
+      "label": "Groq recommendations",
+      "description": "DJ refill and feedback context",
+      "domain": "Remote"
+    },
+    {
+      "id": "store",
+      "label": "SQLite and audio cache",
+      "description": "Track identity, history, 250 MiB cap",
+      "domain": "On device"
+    },
+    {
+      "id": "face",
+      "label": "Music view",
+      "description": "Loop, title, mic and volume cues",
+      "domain": "On device"
+    },
+    {
+      "id": "speaker",
+      "label": "Audio output",
+      "description": "mpv with ALSA backend",
+      "domain": "Hardware"
+    }
+  ],
+  "edges": [
+    {
+      "source": "intent",
+      "target": "session",
+      "event": "Action chosen",
+      "condition": "Supports play, queue, DJ feedback, pause, resume, stop, skip, volume and history",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "session",
+      "target": "store",
+      "event": "Check cache",
+      "condition": "Use known local audio when available; persist track and play metadata",
+      "sourceReference": "eniac/audio/music_session.py"
+    },
+    {
+      "source": "session",
+      "target": "lookup",
+      "event": "Resolve missing audio",
+      "condition": "Needs network, yt-dlp and reachable content",
+      "sourceReference": "eniac/audio/music.py"
+    },
+    {
+      "source": "lookup",
+      "target": "mpv",
+      "event": "Audio bytes",
+      "condition": "Feed player via stdin when using downloader",
+      "sourceReference": "eniac/audio/music.py"
+    },
+    {
+      "source": "lookup",
+      "target": "store",
+      "event": "Cache streamed track",
+      "condition": "Temporary file promoted on successful completed transfer",
+      "sourceReference": "eniac/audio/music.py"
+    },
+    {
+      "source": "store",
+      "target": "mpv",
+      "event": "Cached file",
+      "condition": "Avoid network lookup when playable cache exists",
+      "sourceReference": "eniac/audio/music.py"
+    },
+    {
+      "source": "session",
+      "target": "mpv",
+      "event": "Player control",
+      "condition": "Socket-based JSON IPC; cancellable playback prep",
+      "sourceReference": "eniac/audio/music.py"
+    },
+    {
+      "source": "mpv",
+      "target": "speaker",
+      "event": "Playback",
+      "condition": "Separate from speech player's process",
+      "sourceReference": "eniac/audio/music.py"
+    },
+    {
+      "source": "session",
+      "target": "dj",
+      "event": "Refill or feedback",
+      "condition": "DJ can request more candidates as queue runs low",
+      "sourceReference": "eniac/audio/music_session.py"
+    },
+    {
+      "source": "dj",
+      "target": "session",
+      "event": "Recommended queries",
+      "condition": "Local queue resolves and prefetches candidates",
+      "sourceReference": "eniac/audio/music_session.py"
+    },
+    {
+      "source": "session",
+      "target": "face",
+      "event": "Playback status",
+      "condition": "Show track title and overlays; wake during music can preserve playback",
+      "sourceReference": "eniac/app/controller.py"
+    },
+    {
+      "source": "mpv",
+      "target": "session",
+      "event": "Track exit",
+      "condition": "Queue advances or returns controller to ready",
+      "sourceReference": "eniac/audio/music_session.py"
+    }
+  ],
+  "layoutRows": [
+    [
+      "intent",
+      "session",
+      "lookup",
+      "mpv"
+    ],
+    [
+      "dj",
+      "store",
+      "face",
+      "speaker"
+    ]
+  ]
+}
