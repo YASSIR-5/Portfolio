@@ -1,0 +1,29 @@
+{
+  "repository": "https://github.com/kha-adam/nasa-health",
+  "commit": "fefcfdaa8fea41bdb1a41cca6447428302643e5f",
+  "inspection_date": "2026-12-10",
+  "critical_sources": {
+    "backend/core/groq_chat.py": "https://github.com/kha-adam/nasa-health/blob/fefcfdaa8fea41bdb1a41cca6447428302643e5f/backend/core/groq_chat.py",
+    "backend/core/blue_context.py": "https://github.com/kha-adam/nasa-health/blob/fefcfdaa8fea41bdb1a41cca6447428302643e5f/backend/core/blue_context.py",
+    "backend/core/psychologist.py": "https://github.com/kha-adam/nasa-health/blob/fefcfdaa8fea41bdb1a41cca6447428302643e5f/backend/core/psychologist.py",
+    "backend/core/report_generator.py": "https://github.com/kha-adam/nasa-health/blob/fefcfdaa8fea41bdb1a41cca6447428302643e5f/backend/core/report_generator.py",
+    "backend/core/metrics.py": "https://github.com/kha-adam/nasa-health/blob/fefcfdaa8fea41bdb1a41cca6447428302643e5f/backend/core/metrics.py",
+    "backend/main.py": "https://github.com/kha-adam/nasa-health/blob/fefcfdaa8fea41bdb1a41cca6447428302643e5f/backend/main.py",
+    "frontend/package.json": "https://github.com/kha-adam/nasa-health/blob/fefcfdaa8fea41bdb1a41cca6447428302643e5f/frontend/package.json",
+    "frontend/src/app/globals.css": "https://github.com/kha-adam/nasa-health/blob/fefcfdaa8fea41bdb1a41cca6447428302643e5f/frontend/src/app/globals.css",
+    "Sources_NASA.md": "https://github.com/kha-adam/nasa-health/blob/fefcfdaa8fea41bdb1a41cca6447428302643e5f/Sources_NASA.md"
+  },
+  "user_confirmed": {
+    "team_size": 5,
+    "contribution": "Led LLM integration; helped software and UI/UX",
+    "local_model": "ollama run qwen3.5:9b-q8_0",
+    "memory": "16 GB reported, not benchmarked"
+  },
+  "presentation": "Presentation/PULSAR-original.pdf",
+  "planning_doc": "Private connected document inspected selectively; no full export",
+  "public_demo": {
+    "verified": false,
+    "github_homepage": null,
+    "github_deployments": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/kha-adam/nasa-health",
+  "public_live_demo": null,
+  "status": "No verified public deployment URL found in repository text or GitHub homepage/deployments metadata",
+  "local_frontend": "http://127.0.0.1:3010",
+  "local_backend": "http://127.0.0.1:8010",
+  "availability": "Capture-machine local services only; see RUN_LOCALLY.md",
+  "recordings": [
+    "Videos/application-walkthrough.mp4",
+    "Videos/check-in-walkthrough.mp4"
+  ]
+}

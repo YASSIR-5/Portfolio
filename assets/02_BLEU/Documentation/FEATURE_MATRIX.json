@@ -1,0 +1,59 @@
+{
+  "features": [
+    {
+      "feature": "Health dashboard and charts",
+      "status": "implemented",
+      "evidence_limit": "Local synthetic-data capture; shared backend source"
+    },
+    {
+      "feature": "Conversational check-in and report",
+      "status": "implemented",
+      "evidence_limit": "Groq optional; deterministic fallback and report generation in source"
+    },
+    {
+      "feature": "Wake word and voice controls",
+      "status": "implemented with browser/service constraints",
+      "evidence_limit": "Not validated hands-free across browsers in asset session"
+    },
+    {
+      "feature": "Groq LLM",
+      "status": "implemented remote integration",
+      "evidence_limit": "No paid/external calls made in capture"
+    },
+    {
+      "feature": "Fish speech",
+      "status": "implemented remote integration",
+      "evidence_limit": "Audio service not exercised; API key required"
+    },
+    {
+      "feature": "Crew streaks, badges and challenge",
+      "status": "implemented seeded demo",
+      "evidence_limit": "Shared crew-life state; restart resets memory"
+    },
+    {
+      "feature": "Fixed-band health statuses and reminders",
+      "status": "implemented demo rules",
+      "evidence_limit": "Not clinical predictions; reminders rotate each minute"
+    },
+    {
+      "feature": "Earth follow-up",
+      "status": "simulated",
+      "evidence_limit": "No actual Earth communication"
+    },
+    {
+      "feature": "Ollama Qwen local inference",
+      "status": "user-reported separate setup",
+      "evidence_limit": "No connector or runtime evidence in inspected repository"
+    },
+    {
+      "feature": "Fine-tuning and RAG",
+      "status": "not found",
+      "evidence_limit": "No training adapters, retrieval store or ingestion pipeline"
+    },
+    {
+      "feature": "Real sensor ingestion and mission validation",
+      "status": "not established",
+      "evidence_limit": "Synthetic seed files only"
+    }
+  ]
+}

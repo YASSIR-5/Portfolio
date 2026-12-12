@@ -1,0 +1,37 @@
+{
+  "classification": "Implemented demonstration rules, not clinical advice",
+  "source": "backend/core/metrics.py and frontend/src/components/DashboardReminders.tsx",
+  "thresholds": [
+    {
+      "metric": "heart_rate",
+      "unit": "BPM",
+      "watch_below": 40,
+      "watch_above": 110,
+      "urgent_below": 35,
+      "urgent_above": 130
+    },
+    {
+      "metric": "radiation_rate",
+      "unit": "µSv/h",
+      "watch_above": 120,
+      "urgent_above": 500
+    },
+    {
+      "metric": "sleep_duration",
+      "unit": "h",
+      "watch_below": 6,
+      "urgent_below": 4.5
+    }
+  ],
+  "reminders": {
+    "interval_seconds": 60,
+    "visible_page_only": true,
+    "rotation": [
+      "Daily check-in",
+      "Physical readings",
+      "Crew Life"
+    ]
+  },
+  "AI_generated": false,
+  "report_logic": "Rule-based report generator on explicit session finish; simulated Earth queue"
+}
