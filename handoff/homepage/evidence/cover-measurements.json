@@ -1,0 +1,189 @@
+{
+  "decodeGate": true,
+  "images": [
+    {
+      "url": "/media/home/eniac/collapsed.webp",
+      "width": 1080,
+      "height": 1920,
+      "complete": true
+    },
+    {
+      "url": "/media/home/eniac/expanded.webp",
+      "width": 2560,
+      "height": 1440,
+      "complete": true
+    },
+    {
+      "url": "/media/home/bleu/collapsed.webp",
+      "width": 1080,
+      "height": 1920,
+      "complete": true
+    },
+    {
+      "url": "/media/home/bleu/expanded.webp",
+      "width": 2560,
+      "height": 1440,
+      "complete": true
+    },
+    {
+      "url": "/media/home/stage/collapsed.webp",
+      "width": 1080,
+      "height": 1920,
+      "complete": true
+    },
+    {
+      "url": "/media/home/stage/expanded.webp",
+      "width": 2560,
+      "height": 1440,
+      "complete": true
+    },
+    {
+      "url": "/media/home/web/collapsed.webp",
+      "width": 1080,
+      "height": 1920,
+      "complete": true
+    },
+    {
+      "url": "/media/home/web/expanded.webp",
+      "width": 2560,
+      "height": 1440,
+      "complete": true
+    },
+    {
+      "url": "/media/home/erasmus/collapsed.webp",
+      "width": 1080,
+      "height": 1920,
+      "complete": true
+    },
+    {
+      "url": "/media/home/erasmus/expanded.webp",
+      "width": 2560,
+      "height": 1440,
+      "complete": true
+    },
+    {
+      "url": "/media/home/erasmus/logo.svg",
+      "width": 403,
+      "height": 100,
+      "complete": true
+    }
+  ],
+  "results": [
+    {
+      "slug": "eniac",
+      "panel": [
+        596,
+        558
+      ],
+      "layer": [
+        596,
+        558
+      ],
+      "image": [
+        596,
+        558
+      ],
+      "natural": [
+        2560,
+        1440
+      ],
+      "fit": "cover",
+      "focal": "51% 43%",
+      "mask": "none",
+      "synthesizedBlurPresent": false
+    },
+    {
+      "slug": "bleu",
+      "panel": [
+        596,
+        558
+      ],
+      "layer": [
+        596,
+        558
+      ],
+      "image": [
+        596,
+        558
+      ],
+      "natural": [
+        2560,
+        1440
+      ],
+      "fit": "cover",
+      "focal": "51% 41%",
+      "mask": "none",
+      "synthesizedBlurPresent": false
+    },
+    {
+      "slug": "internship",
+      "panel": [
+        596,
+        558
+      ],
+      "layer": [
+        596,
+        558
+      ],
+      "image": [
+        596,
+        558
+      ],
+      "natural": [
+        2560,
+        1440
+      ],
+      "fit": "cover",
+      "focal": "50% 46%",
+      "mask": "none",
+      "synthesizedBlurPresent": false
+    },
+    {
+      "slug": "web-development",
+      "panel": [
+        596,
+        558
+      ],
+      "layer": [
+        596,
+        558
+      ],
+      "image": [
+        596,
+        558
+      ],
+      "natural": [
+        2560,
+        1440
+      ],
+      "fit": "cover",
+      "focal": "50% 47%",
+      "mask": "none",
+      "synthesizedBlurPresent": false
+    },
+    {
+      "slug": "erasmus",
+      "panel": [
+        596,
+        558
+      ],
+      "layer": [
+        596,
+        558
+      ],
+      "image": [
+        596,
+        558
+      ],
+      "natural": [
+        2560,
+        1440
+      ],
+      "fit": "cover",
+      "focal": "50% 47%",
+      "mask": "none",
+      "synthesizedBlurPresent": false
+    }
+  ],
+  "narrowPreviewMouseHover": true
+}
