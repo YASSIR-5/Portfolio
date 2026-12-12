@@ -1,0 +1,11 @@
+{
+  "captured": "2026-12-10",
+  "synthetic": true,
+  "files": [
+    "02-mental-health-mobile.png",
+    "08-assistant-mobile.png",
+    "11-check-in-keyboard-mobile.png",
+    "16-surgeon-crew-overview-desktop.png"
+  ],
+  "note": "Local reproduction; no cloud-service calls; mobile viewport does not include physical device keyboard"
+}

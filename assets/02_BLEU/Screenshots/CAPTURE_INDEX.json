@@ -1,0 +1,117 @@
+{
+  "captures": [
+    {
+      "file": "01-dashboard-desktop.png",
+      "route": "/dashboard",
+      "viewport": "1920x1080 @1.5",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "02-mental-health-desktop.png",
+      "route": "/dashboard",
+      "viewport": "1920x1080 @1.5",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "03-heart-rate-desktop.png",
+      "route": "/dashboard/metrics/heart_rate",
+      "viewport": "1920x1080 @1.5",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "04-radiation-desktop.png",
+      "route": "/dashboard/metrics/radiation_rate",
+      "viewport": "1920x1080 @1.5",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "05-sleep-desktop.png",
+      "route": "/dashboard/metrics/sleep_duration",
+      "viewport": "1920x1080 @1.5",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "06-crew-life-desktop.png",
+      "route": "/dashboard/crew-life",
+      "viewport": "1920x1080 @1.5",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "07-reports-desktop.png",
+      "route": "/dashboard/reports",
+      "viewport": "1920x1080 @1.5",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "08-assistant-desktop.png",
+      "route": "/dashboard",
+      "viewport": "1920x1080 @1.5",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "01-dashboard-mobile.png",
+      "route": "/dashboard",
+      "viewport": "390x844 @2",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "03-heart-rate-mobile.png",
+      "route": "/dashboard/metrics/heart_rate",
+      "viewport": "390x844 @2",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "04-radiation-mobile.png",
+      "route": "/dashboard/metrics/radiation_rate",
+      "viewport": "390x844 @2",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "05-sleep-mobile.png",
+      "route": "/dashboard/metrics/sleep_duration",
+      "viewport": "390x844 @2",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "06-crew-life-mobile.png",
+      "route": "/dashboard/crew-life",
+      "viewport": "390x844 @2",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    },
+    {
+      "file": "07-reports-mobile.png",
+      "route": "/dashboard/reports",
+      "viewport": "390x844 @2",
+      "data": "Synthetic fictional 2035 crew data",
+      "captured": "2026-12-10",
+      "runtime": "Local reproduction; no cloud credentials"
+    }
+  ],
+  "pageErrors": []
+}

@@ -1,0 +1,53 @@
+{
+  "captures": [
+    {
+      "file": "09-reminders-desktop.png",
+      "route": "/dashboard",
+      "captured": "2026-12-10",
+      "data": "Synthetic fictional crew data",
+      "source": "Local reproduction; scripted assistant fallback"
+    },
+    {
+      "file": "10-export-desktop.png",
+      "route": "/dashboard",
+      "captured": "2026-12-10",
+      "data": "Synthetic fictional crew data",
+      "source": "Local reproduction; scripted assistant fallback"
+    },
+    {
+      "file": "11-check-in-keyboard-desktop.png",
+      "route": "/dashboard",
+      "captured": "2026-12-10",
+      "data": "Synthetic fictional crew data",
+      "source": "Local reproduction; scripted assistant fallback"
+    },
+    {
+      "file": "12-check-in-response-desktop.png",
+      "route": "/dashboard",
+      "captured": "2026-12-10",
+      "data": "Synthetic fictional crew data",
+      "source": "Local reproduction; scripted assistant fallback"
+    },
+    {
+      "file": "13-check-in-completed-desktop.png",
+      "route": "/dashboard",
+      "captured": "2026-12-10",
+      "data": "Synthetic fictional crew data",
+      "source": "Local reproduction; scripted assistant fallback"
+    },
+    {
+      "file": "14-reports-after-check-in-desktop.png",
+      "route": "/dashboard/reports",
+      "captured": "2026-12-10",
+      "data": "Synthetic fictional crew data",
+      "source": "Local reproduction; scripted assistant fallback"
+    },
+    {
+      "file": "15-report-detail-desktop.png",
+      "route": "/dashboard/reports",
+      "captured": "2026-12-10",
+      "data": "Synthetic fictional crew data",
+      "source": "Local reproduction; scripted assistant fallback"
+    }
+  ]
+}
