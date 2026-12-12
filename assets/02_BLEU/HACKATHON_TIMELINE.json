@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "framing": "48-hour collaborative hackathon, from user account; observed commits do not prove 48 continuous coding hours",
+  "team_size": 5,
+  "first_commit": "2026-11-14T13:30:17+01:00",
+  "last_commit": "2026-11-15T16:50:08+01:00",
+  "commits": [
+    {
+      "sha": "c1ebe00b397fdd36220a1410f7c4c3881190d83e",
+      "timestamp": "2026-11-14T13:30:17+01:00",
+      "author": "Khalloufi Adam",
+      "subject": "project scope and ai agent rules"
+    },
+    {
+      "sha": "24092f33ae271970dcb555bcecf1170bde368d62",
+      "timestamp": "2026-11-14T16:40:54+01:00",
+      "author": "Khalloufi Adam",
+      "subject": "scope and agents"
+    },
+    {
+      "sha": "ead54ca4cf7c1d23c5e1d364f3c8554f489c4cf3",
+      "timestamp": "2026-11-14T16:41:38+01:00",
+      "author": "Khalloufi Adam",
+      "subject": "gitignore"
+    },
+    {
+      "sha": "a7342897e278265f1b14ba33e37d4316d5a71ebb",
+      "timestamp": "2026-11-14T16:50:17+01:00",
+      "author": "Khalloufi Adam",
+      "subject": "added datasets"
+    },
+    {
+      "sha": "9feaf885678cf23448f6873f1b8fe7a7737f11a9",
+      "timestamp": "2026-11-14T16:57:51+01:00",
+      "author": "Khalloufi Adam",
+      "subject": "contracts created"
+    },
+    {
+      "sha": "82b4ee2f9be7ce5c4739730566cb1c820d9b6804",
+      "timestamp": "2026-11-14T17:31:58+01:00",
+      "author": "Khalloufi Adam",
+      "subject": "add BLUE check-in and Earth report generator"
+    },
+    {
+      "sha": "45ce91ec972f487ffaf6fde3346f4a6fa6b48da4",
+      "timestamp": "2026-11-14T19:03:41+01:00",
+      "author": "Bdexez",
+      "subject": "feat(crew-data): hybrid ETL, canonical astronauts.json seed and in-memory profile store"
+    },
+    {
+      "sha": "0bab40d9615c6c8876f8be92bb6ce8f9f50561b6",
+      "timestamp": "2026-11-14T19:03:41+01:00",
+      "author": "Bdexez",
+      "subject": "feat(psychologist-ai): deterministic BLUE engine (BRIEF_CHECKIN/DEEP_SUPPORT) and Earth report generator"
+    },
+    {
+      "sha": "f8cdc19f79c9f7169b61d48309a0dcbafce14788",
+      "timestamp": "2026-11-14T19:03:41+01:00",
+      "author": "Bdexez",
+      "subject": "feat(voice-blue): Talk to Blue FAB with text-mode session drawer; speech stub for later voice"
+    },
+    {
+      "sha": "0e7b84be66f4d4b3ccb6c2dd4d6bbdb5026a1c1a",
+      "timestamp": "2026-11-14T19:03:41+01:00",
+      "author": "Bdexez",
+      "subject": "feat(body-charts): crew selector, telemetry sparklines and interactive SVG body model"
+    },
+    {
+      "sha": "3188fc66343a0f11a2e8e4b22291e4b6f6cc08d8",
+      "timestamp": "2026-11-14T19:03:41+01:00",
+      "author": "Bdexez",
+      "subject": "feat(integration): FastAPI routes, dashboard layout, top switcher, reports feed, frontend scaffold and tests"
+    },
+    {
+      "sha": "033c6f9bc89997c1010f815f6412fcd632f3fbd0",
+      "timestamp": "2026-11-14T21:48:48+01:00",
+      "author": "VicD",
+      "subject": "Merge branch 'main' of github.com:kha-adam/nasa-health into feat/integration"
+    },
+    {
+      "sha": "0971ce65ae80225adf0b7529836aed992f3c9535",
+      "timestamp": "2026-11-14T22:51:19+01:00",
+      "author": "Bdexez",
+      "subject": "feat: login & privacy, primary-info dashboard with metric detail pages, ASTRA CSV-driven data"
+    },
+    {
+      "sha": "bb7d46944d69500bd1ad33db98570b08656722fc",
+      "timestamp": "2026-11-14T22:51:19+01:00",
+      "author": "Bdexez",
+      "subject": "Merge branch 'feat/auth-and-detail-views'"
+    },
+    {
+      "sha": "b2c47b643da5863632c208f3853f3f4056d57416",
+      "timestamp": "2026-11-14T23:22:05+01:00",
+      "author": "VicD",
+      "subject": "feat: add animated BLUE companion and hands-free voice conversations"
+    },
+    {
+      "sha": "eca69e0a6d1a82cd7a04d56f1da2eb09ba1bc0b4",
+      "timestamp": "2026-11-14T23:30:09+01:00",
+      "author": "VicD",
+      "subject": "Merge branch 'main' of github.com:kha-adam/nasa-health into feat/integration"
+    },
+    {
+      "sha": "4c730e127d0df5051cb8361c5b03b10eb4650d10",
+      "timestamp": "2026-11-14T23:30:54+01:00",
+      "author": "Bdexez",
+      "subject": "feat(dashboard): show out-of-range readings first and declutter home"
+    },
+    {
+      "sha": "b67f2c347e7a81f110fd83a5784f900017aa0d49",
+      "timestamp": "2026-11-14T23:33:01+01:00",
+      "author": "VicD",
+      "subject": "Merge pull request #3 from kha-adam/feat/integration"
+    },
+    {
+      "sha": "00c50468b274d10e9402d27e9e639c860145a42d",
+      "timestamp": "2026-11-14T23:36:49+01:00",
+      "author": "Bdexez",
+      "subject": "Merge branch 'feat/dashboard-priority-alerts'"
+    },
+    {
+      "sha": "2e050a6455c07ec5bfc095f632bda9e2b8013b3b",
+      "timestamp": "2026-11-15T01:17:57+01:00",
+      "author": "Bdexez",
+      "subject": "feat(frontend): night-navy console theme, app shell and detail pages"
+    },
+    {
+      "sha": "6303f3741718f8523f3feaaff722e13a4959774f",
+      "timestamp": "2026-11-15T03:18:11+01:00",
+      "author": "Bdexez",
+      "subject": "feat(frontend): refresh BLUE interface and simplify dashboard"
+    },
+    {
+      "sha": "0ebc1618f85212f0c3ddbdbf5a48991766a70e1b",
+      "timestamp": "2026-11-15T05:01:57+01:00",
+      "author": "Bdexez",
+      "subject": "feat(crew-life): weekly titles, crew challenge and check-in rewards API"
+    },
+    {
+      "sha": "57650dcd5130a6fe0241c8600b22f1d0e4d6b249",
+      "timestamp": "2026-11-15T05:01:57+01:00",
+      "author": "Bdexez",
+      "subject": "feat(frontend): Crew life page and prestige badges in the overview bar"
+    },
+    {
+      "sha": "7c47800743fc9e3fe61fd915d5f022566dbfd30a",
+      "timestamp": "2026-11-15T05:02:31+01:00",
+      "author": "Bdexez",
+      "subject": "Merge branch 'feat/crew-life'"
+    },
+    {
+      "sha": "94e385f8bd2eabd81bcbb766776c4b2674e8342c",
+      "timestamp": "2026-11-15T05:41:29+01:00",
+      "author": "Bdexez",
+      "subject": "feat(login): 16:9 scaling, animated BLUE logo and liquid glass panel"
+    },
+    {
+      "sha": "d5e0ccc9abf01d0928d4fcdc8343a2a9e76a3b14",
+      "timestamp": "2026-11-15T05:41:29+01:00",
+      "author": "Bdexez",
+      "subject": "feat(frontend): BLUE octopus launcher and cleaner app chrome"
+    },
+    {
+      "sha": "1b42681be85ddb329c024fc0d190a2a6d530ed0a",
+      "timestamp": "2026-11-15T06:14:50+01:00",
+      "author": "Bdexez",
+      "subject": "feat(frontend): blue liquid glass across the app and animated loader"
+    },
+    {
+      "sha": "28f858e627033b779212d472aca732fd6be704c2",
+      "timestamp": "2026-11-15T06:14:50+01:00",
+      "author": "Bdexez",
+      "subject": "perf(frontend): production demo script and compositor-only badge effects"
+    },
+    {
+      "sha": "a3776d120753b099eca5664d957eb39c1d041dbf",
+      "timestamp": "2026-11-15T07:54:35+01:00",
+      "author": "Bdexez",
+      "subject": "feat(transitions): render the BLUE login and logout clips"
+    },
+    {
+      "sha": "53ffccd3966765f6c25d1e2b54480aaa6fe51c8d",
+      "timestamp": "2026-11-15T07:54:35+01:00",
+      "author": "Bdexez",
+      "subject": "feat(frontend): BLUE flies between login and dashboard on sign-in and sign-out"
+    },
+    {
+      "sha": "e078afd9440588293a715f1af86749e64c942041",
+      "timestamp": "2026-11-15T08:03:30+01:00",
+      "author": "Bdexez",
+      "subject": "style(login): use the home page blue on the login wave"
+    },
+    {
+      "sha": "e925d7efe2d05552b3c8303d8672ebd5e7fefd5f",
+      "timestamp": "2026-11-15T08:44:36+01:00",
+      "author": "VicD",
+      "subject": "feat(blue): ground conversations in dashboard and crew context"
+    },
+    {
+      "sha": "87c3f7280bc7a43ae71acc215b8d8eeb6a808b4c",
+      "timestamp": "2026-11-15T11:26:39+01:00",
+      "author": "Yassir Ait Ali",
+      "subject": "Refine BLUE dashboard charts, badges, and voice interface"
+    },
+    {
+      "sha": "a464e4d4e74c362db2ba910c69b713a9821456ab",
+      "timestamp": "2026-11-15T15:16:33+01:00",
+      "author": "Yassir Ait Ali",
+      "subject": "Stream Bleu voice replies and sync Crew Life badges"
+    },
+    {
+      "sha": "532faeb20c78f8f60685db429da3afa86a8c1e58",
+      "timestamp": "2026-11-15T16:26:08+01:00",
+      "author": "Bdexez",
+      "subject": "feat(data): use the NASA-enriched ASTRA CSV as the single source"
+    },
+    {
+      "sha": "cf9b21bb03addb6176c04108a381c477beba5f71",
+      "timestamp": "2026-11-15T16:26:08+01:00",
+      "author": "Bdexez",
+      "subject": "fix(transitions): BLUE lands on Talk to Blue after sign-in again"
+    },
+    {
+      "sha": "fefcfdaa8fea41bdb1a41cca6447428302643e5f",
+      "timestamp": "2026-11-15T16:50:08+01:00",
+      "author": "Bdexez",
+      "subject": "docs: add English voiceover script for the 30-second BLUE film"
+    }
+  ],
+  "narrative": [
+    {
+      "stage": "Challenge selection",
+      "timing": "Exact time unknown",
+      "evidence": "Official challenge and team planning document"
+    },
+    {
+      "stage": "Research and broad medical concept",
+      "timing": "Planning doc created 2026-11-14T09:36:47.216Z; section time unknown",
+      "evidence": "Hackathon_Pulsar includes ASTRA v2 proposal; not an implemented feature list"
+    },
+    {
+      "stage": "Shift toward wellbeing and conversational check-ins",
+      "timing": "Exact time unknown",
+      "evidence": "Planning pitch and final presentation; do not animate an invented hour"
+    },
+    {
+      "stage": "Development and AI/UI integration",
+      "timing": "Repository timestamps in commits",
+      "evidence": "Commits support code evolution, not exclusive ownership"
+    },
+    {
+      "stage": "Prototype demonstration and final presentation",
+      "timing": "Exact event time unverified",
+      "evidence": "Six-slide PULSAR.pdf and supplied videos"
+    }
+  ],
+  "planning_document": {
+    "title": "Hackathon_Pulsar",
+    "url": "https://docs.google.com/document/d/1UpCqE9xZpbwwZiSpN2BVtSL1FKzPfbpgrpqZulBvS9c/edit",
+    "created": "2026-11-14T09:36:47.216Z",
+    "modified": "2026-11-15T23:17:29.399Z",
+    "handling": "Curated research only; full private document not copied"
+  }
+}

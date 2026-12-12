@@ -1,0 +1,38 @@
+[
+  {
+    "nasa_id": "as17-148-22727",
+    "title": "View of the Earth seen by the Apollo 17 crew traveling toward the moon",
+    "description": "AS17-148-22727 (7 Dec. 1972) --- This view of Earth was seen by the Apollo 17 crew as they traveled toward the moon on their NASA lunar landing mission. This outstanding trans-lunar coast photograph extends from the Mediterranean Sea area to the Antarctica south polar ice cap. This is the first time the Apollo trajectory made it possible to photograph the south polar ice cap. Note the heavy cloud cover in the Southern Hemisphere. Almost the entire coastline of Africa is clearly visible. The Arabian Peninsula can be seen at the northeastern edge of Africa. The large island off the coast of Africa is the Malagasy Republic. The Asian mainland is on the horizon toward the northeast. The Apollo 17 crew consisted of astronauts Eugene A. Cernan, mission commander; Ronald E. Evans, command module pilot; and Harrison H. Schmitt, lunar module pilot. While astronauts Cernan and Schmitt descended in the Lunar Module (LM) to explore the moon, astronaut Evans remained with the Command and Service Modules (CSM) in lunar orbit.",
+    "created": "1972-12-07T00:00:00Z",
+    "credit": "JSC",
+    "recommended_credit": "NASA / Apollo 17",
+    "source": "https://images.nasa.gov/details/as17-148-22727",
+    "download_url": "http://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~orig.jpg",
+    "metadata_api": "https://images-api.nasa.gov/search?nasa_id=as17-148-22727",
+    "rights": "Use in educational/editorial project context subject to NASA guidelines; no endorsement; verify third-party metadata before use",
+    "usage_guidelines": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "retrieved": "2026-12-10",
+    "files": [
+      "as17-148-22727-original.jpg",
+      "as17-148-22727-web.jpg"
+    ]
+  },
+  {
+    "nasa_id": "as08-14-2383",
+    "title": "Apollo 8 Mission image, Earth over the horizon of the moon",
+    "description": "AS08-14-2383 (24 Dec. 1968) --- The rising Earth is about five degrees above the lunar horizon in this telephoto view taken from the Apollo 8 spacecraft near 110 degrees east longitude. The horizon, about 570 kilometers (350 statute miles) from the spacecraft, is near the eastern limb of the moon as viewed from Earth. Width of the view at the horizon is about 150 kilometers (95 statute miles). On Earth 240,000 statute miles away the sunset terminator crosses Africa. The crew took the photo around 10:40 a.m. Houston time on the morning of Dec. 24, and that would make it 15:40 GMT on the same day. The South Pole is in the white area near the left end of the terminator. North and South America are under the clouds.",
+    "created": "1968-12-24T00:00:00Z",
+    "credit": "JSC",
+    "recommended_credit": "NASA / Apollo 8",
+    "source": "https://images.nasa.gov/details/as08-14-2383",
+    "download_url": "http://images-assets.nasa.gov/image/as08-14-2383/as08-14-2383~orig.jpg",
+    "metadata_api": "https://images-api.nasa.gov/search?nasa_id=as08-14-2383",
+    "rights": "Use in educational/editorial project context subject to NASA guidelines; no endorsement; verify third-party metadata before use",
+    "usage_guidelines": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "retrieved": "2026-12-10",
+    "files": [
+      "as08-14-2383-original.jpg",
+      "as08-14-2383-web.jpg"
+    ]
+  }
+]
