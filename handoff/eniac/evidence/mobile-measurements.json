@@ -1,0 +1,169 @@
+{
+  "scene": {
+    "start": 844,
+    "span": 2405,
+    "target": 844,
+    "wrapper": "pin-spacer"
+  },
+  "frames": [
+    {
+      "scroll": 844,
+      "state": "assembled",
+      "model": "ready",
+      "progress": 0,
+      "position": "relative",
+      "top": 0,
+      "handoff": "0.931544",
+      "canvas": [
+        390,
+        531
+      ],
+      "d": "",
+      "label": "Pensé dans les moindres détails.",
+      "width": 390
+    },
+    {
+      "scroll": 1409,
+      "state": "enclosure",
+      "model": "ready",
+      "progress": 0.2349272,
+      "position": "fixed",
+      "top": 0,
+      "handoff": "0.9985",
+      "canvas": [
+        390,
+        531
+      ],
+      "d": "M125 1060 H356.9194229877816 L524.9 281.5",
+      "label": "Un boîtier conçu sur mesure.",
+      "width": 390
+    },
+    {
+      "scroll": 1962,
+      "state": "screen",
+      "model": "ready",
+      "progress": 0.4648649,
+      "position": "fixed",
+      "top": 0,
+      "handoff": "1",
+      "canvas": [
+        390,
+        531
+      ],
+      "d": "M125 1060 H274.29720671743274 L382.4 517.1",
+      "label": "Un écran pour donner vie au robot.",
+      "width": 390
+    },
+    {
+      "scroll": 2244,
+      "state": "pi",
+      "model": "ready",
+      "progress": 0.5821206,
+      "position": "fixed",
+      "top": 0,
+      "handoff": "1",
+      "canvas": [
+        390,
+        531
+      ],
+      "d": "M125 1060 H373.95161192888384 L554.2 530.3",
+      "label": "Le cerveau d’ENIAC.",
+      "width": 390
+    },
+    {
+      "scroll": 2523,
+      "state": "speaker",
+      "model": "ready",
+      "progress": 0.6981289,
+      "position": "fixed",
+      "top": 0,
+      "handoff": "1",
+      "canvas": [
+        390,
+        531
+      ],
+      "d": "M125 1060 H241.8957404610513 L326.5 467.6",
+      "label": "La voix d’ENIAC.",
+      "width": 390
+    },
+    {
+      "scroll": 2751,
+      "state": "mic",
+      "model": "ready",
+      "progress": 0.7929314,
+      "position": "fixed",
+      "top": 0,
+      "handoff": "1",
+      "canvas": [
+        390,
+        531
+      ],
+      "d": "",
+      "label": "L’écoute.",
+      "width": 390
+    },
+    {
+      "scroll": 3009,
+      "state": "return",
+      "model": "ready",
+      "progress": 0.9002079,
+      "position": "fixed",
+      "top": 0,
+      "handoff": "1",
+      "canvas": [
+        390,
+        531
+      ],
+      "d": "",
+      "label": "Des composants à un système complet.",
+      "width": 390
+    },
+    {
+      "scroll": 3244,
+      "state": "return",
+      "model": "ready",
+      "progress": 0.997921,
+      "position": "fixed",
+      "top": 0,
+      "handoff": "1",
+      "canvas": [
+        390,
+        531
+      ],
+      "d": "",
+      "label": "Des composants à un système complet.",
+      "width": 390
+    }
+  ],
+  "images": [
+    {
+      "asset": "/media/eniac/prototype-front.webp",
+      "mask": "url(\"#eniac-photo-0\")",
+      "size": [
+        928,
+        1077
+      ]
+    },
+    {
+      "asset": "/media/eniac/prototype-open.webp",
+      "mask": "url(\"#eniac-photo-1\")",
+      "size": [
+        914,
+        649
+      ]
+    },
+    {
+      "asset": "/media/eniac/prototype-music.webp",
+      "mask": "url(\"#eniac-photo-2\")",
+      "size": [
+        836,
+        664
+      ]
+    }
+  ],
+  "modelRequests": [
+    200
+  ],
+  "errors": [],
+  "failed": []
+}

@@ -1,0 +1,56 @@
+{
+  "wheel": {
+    "initial": {
+      "top": 900,
+      "pin": "relative",
+      "phase": "assembled",
+      "model": "ready",
+      "actualFrame": "assembled",
+      "progress": 0
+    },
+    "after": {
+      "top": 2380,
+      "pin": "fixed",
+      "phase": "screen",
+      "model": "ready",
+      "actualFrame": "screen",
+      "progress": 0.450533
+    },
+    "reverse": {
+      "top": 1635,
+      "pin": "fixed",
+      "phase": "enclosure",
+      "model": "ready",
+      "actualFrame": "enclosure",
+      "progress": 0.223744
+    },
+    "issues": []
+  },
+  "touch": {
+    "initial": {
+      "top": 844,
+      "pin": "relative",
+      "phase": "assembled",
+      "model": "ready",
+      "actualFrame": "assembled",
+      "progress": 0
+    },
+    "after": {
+      "top": 1852,
+      "pin": "fixed",
+      "phase": "screen",
+      "model": "ready",
+      "actualFrame": "screen",
+      "progress": 0.419127
+    },
+    "reverse": {
+      "top": 1404,
+      "pin": "fixed",
+      "phase": "enclosure",
+      "model": "ready",
+      "actualFrame": "enclosure",
+      "progress": 0.232848
+    },
+    "issues": []
+  }
+}
