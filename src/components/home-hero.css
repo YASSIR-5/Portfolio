@@ -325,6 +325,6 @@
   .home-hero__cue-wrap { bottom: 32px; }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   .home-hero__cue-circle { transition: none; }
 }

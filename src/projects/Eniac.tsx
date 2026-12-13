@@ -16,7 +16,7 @@ import {
 import "./eniac.css";
 
 const Canvas = dynamic(() => import("./EniacAssemblyCanvas"), { ssr: false });
-const motionAllowed = "(prefers-reduced-motion: no-preference)";
+const motionAllowed = "all";
 const engineeringTitle = copy("Pensé dans les moindres détails.", "Designed down to the details.");
 const assembledTitle = copy("Des composants à un système complet.", "From individual components to a complete system.");
 const modelLabel = copy("Fusion V3 · Références électroniques", "Fusion V3 · Electronics fit references");

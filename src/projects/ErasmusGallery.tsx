@@ -23,7 +23,7 @@ type Flight = {
   closing: boolean;
 };
 
-const reducedMotion = "(prefers-reduced-motion: reduce)";
+const reducedMotion = "not all";
 const illustration = copy("Image illustrative générée", "Generated illustrative image");
 const corners = ["top-left", "top-right", "bottom-right", "bottom-left"] as const;
 
@@ -87,7 +87,7 @@ export default function ErasmusGallery() {
     const blockWheel = (event: WheelEvent) => event.preventDefault();
     viewer.addEventListener("wheel", blockWheel, { passive: false });
 
-    media.add("(prefers-reduced-motion: no-preference)", () => {
+    media.add("all", () => {
       gallery.dataset.motion = "";
       const turn = { value: 0 };
       let radius = 0;

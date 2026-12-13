@@ -122,7 +122,7 @@ img { object-fit: cover; }
 .theme-web .scene-heading .small-label { color: var(--project-ink); }
 .scene-heading h2 { font: 540 clamp(2.55rem, 6.3vw, 6.05rem)/.92 var(--display); letter-spacing: -.042em; max-width: 16ch; }
 .scene-heading > p { color: var(--project-muted); max-width: 46ch; font-size: clamp(.98rem, 1.63vw, 1.19rem); line-height: 1.53; }
-@media (prefers-reduced-motion: no-preference) {
+@media all {
   .scroll-scene.entered .scene-heading { animation: scene-enter .64s cubic-bezier(.2,.72,.24,1) both; }
   @keyframes scene-enter { from { opacity: .75; transform: translateY(17px); } to { opacity: 1; transform: none; } }
 }
@@ -246,7 +246,7 @@ input[type=range] { width: 100%; accent-color: var(--project-accent); height: 24
 .network-glyph { display: grid; place-items: center; width: 42px; height: 42px; color: inherit; border: 1px solid currentColor; background: #10283a; }
 .network-node.is-selected .network-glyph, .network-node.in-path .network-glyph { box-shadow: 0 0 16px currentColor; }
 .network-node.decision .network-glyph { color: #ffb79b; }
-@media (prefers-reduced-motion: no-preference) {
+@media all {
   .reveal-network.entered .network-node { animation: network-arrive .6s .35s ease both; }
   .reveal-network.entered .network-node:nth-of-type(1) { animation-delay: .04s; }
   .reveal-network.entered .network-node:nth-of-type(2) { animation-delay: .20s; }
@@ -341,7 +341,7 @@ input[type=range] { width: 100%; accent-color: var(--project-accent); height: 24
 
 ::view-transition-group(project-media) { animation-duration: .53s; animation-timing-function: cubic-bezier(.22,.74,.15,1); }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .32s; }
-@media (prefers-reduced-motion: no-preference) {
+@media all {
   @view-transition { navigation: auto; }
 }
 @media(max-width: 1050px) {
@@ -418,7 +418,7 @@ input[type=range] { width: 100%; accent-color: var(--project-accent); height: 24
   .network-node strong { font-size: .52rem; }
   .network-node small { font-size: .5rem; }
 }
-@media(prefers-reduced-motion: reduce) {
+@media not all {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; scroll-behavior: auto !important; transition-duration: .001ms !important; }
   .packet-dot { display: none; }

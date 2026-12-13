@@ -254,6 +254,6 @@
   .erasmus-gallery__stage[data-motion] .erasmus-photo { width: min(68vw,345px); }
   .erasmus-gallery__stage[data-motion] .erasmus-gallery__progress { width: min(27vw,140px); }
 }
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   .erasmus-cue, .erasmus-cue svg, .erasmus-viewer__close { transition: none; }
 }

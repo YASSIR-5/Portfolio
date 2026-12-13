@@ -12,7 +12,7 @@ import "./bleu.css";
 
 const media = "/media/bleu/";
 const repository = "https://github.com/kha-adam/nasa-health";
-const motionAllowed = "(prefers-reduced-motion: no-preference)";
+const motionAllowed = "all";
 
 const screens = [
   {

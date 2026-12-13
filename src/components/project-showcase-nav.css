@@ -48,6 +48,6 @@ nav.showcase-other h2 { font-family: var(--display); font-weight: 525; letter-sp
   .showcase-other__rail { grid-template-columns: 1fr 1fr; }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   .showcase-back, .showcase-back svg, .showcase-other img { transition: none; }
 }

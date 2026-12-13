@@ -14,7 +14,7 @@ export default function FlowExplorer({ stages, edges = [], title }: { stages: Fl
   const [playing, setPlaying] = useState(false);
   useEffect(() => {
     if (!playing) return;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (matchMedia("not all").matches) {
       setPlaying(false);
       return;
     }
@@ -44,7 +44,7 @@ export default function FlowExplorer({ stages, edges = [], title }: { stages: Fl
     {stage && <div className="flow-caption">
       <div aria-live={playing ? "off" : "polite"}><strong>{stage.label[language]}</strong><p>{stage.description[language]}</p></div>
       <button className="chip" onClick={() => {
-        if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        if (matchMedia("not all").matches) {
           setSelected(stages[(stages.findIndex(({ id }) => id === stage.id) + 1) % stages.length].id);
         } else setPlaying(!playing);
       }}>{playing ? copy("Pause", "Pause")[language] : copy("Parcourir le circuit", "Trace the flow")[language]}</button>

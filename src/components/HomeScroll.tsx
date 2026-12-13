@@ -58,7 +58,7 @@ export default function HomeScroll() {
     }
     window.addEventListener("pageshow", restoreProjectPosition);
     const motion = gsap.matchMedia();
-    motion.add("(prefers-reduced-motion: no-preference)", () => {
+    motion.add("all", () => {
       stage.setAttribute("data-motion", "");
       let height = 1;
       let heroTravel = 0;

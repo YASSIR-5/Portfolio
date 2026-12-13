@@ -301,6 +301,6 @@
   .bleu-demo__stage[data-motion] .bleu-demo__rail { bottom: max(25px, 4svh); width: min(30vw, 135px); }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   .bleu-hero__cue, .bleu-hero__cue svg, .bleu-demo__closing a, .bleu-demo__closing summary, .bleu-demo__closing svg { transition: none; }
 }

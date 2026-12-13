@@ -20,7 +20,7 @@ export class SceneBoundary extends Component<{ children: ReactNode }, { failed: 
 export function useVisualPreferences() {
   const [value, setValue] = useState({ reduce: false, compact: false });
   useEffect(() => {
-    const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+    const reduced = matchMedia("not all");
     const compact = matchMedia("(max-width: 760px)");
     const update = () => setValue({ reduce: reduced.matches, compact: compact.matches });
     update();

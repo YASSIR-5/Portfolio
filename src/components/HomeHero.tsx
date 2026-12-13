@@ -24,7 +24,7 @@ const scrollLabel = copy("Défiler pour explorer", "Scroll to explore");
 
 const readyEvent = "portfolio-hero-ready";
 const armEntrance = `try {
-  if (matchMedia("(prefers-reduced-motion: no-preference)").matches && !location.hash && !sessionStorage.getItem("${introKey}")) {
+  if (matchMedia("all").matches && !location.hash && !sessionStorage.getItem("${introKey}")) {
     const opening = new CSSStyleSheet();
     opening.replaceSync(".home-hero__plate-mask{clip-path:inset(0 0 100%);transform:scale(1.04)}.home-hero__portrait-enter{--portrait-reveal:0%;opacity:0}.home-hero__name-inner{transform:translateY(112%)}.home-hero :is(.home-hero__editorial,.home-hero__nav-group,.home-hero__cue,.home-hero__ornament){opacity:0}");
     document.adoptedStyleSheets = [...document.adoptedStyleSheets, opening];
@@ -46,7 +46,7 @@ export default function HomeHero() {
     const media = gsap.matchMedia();
     const select = gsap.utils.selector(element);
 
-    media.add("(prefers-reduced-motion: no-preference)", () => {
+    media.add("all", () => {
       if (window.scrollY > 24 || location.hash) return;
       let first = true;
       try {
@@ -78,7 +78,7 @@ export default function HomeHero() {
     }, element);
 
     const onPageShow = (event: PageTransitionEvent) => {
-      if (!event.persisted || window.scrollY > 24 || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if (!event.persisted || window.scrollY > 24 || matchMedia("not all").matches) return;
       gsap.fromTo(select(".home-hero__return"), { opacity: 0.64 }, { opacity: 1, duration: 0.36, ease: "power3.out" });
     };
     window.addEventListener("pageshow", onPageShow);

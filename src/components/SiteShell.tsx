@@ -100,7 +100,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
       updateLanguage(value);
       localStorage.setItem("portfolio-language", value);
     };
-    if (pathname === "/" && document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (pathname === "/" && document.startViewTransition && !matchMedia("not all").matches) {
       document.startViewTransition(() => flushSync(applyLanguage));
     } else {
       applyLanguage();

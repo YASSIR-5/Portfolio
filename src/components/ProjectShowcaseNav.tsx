@@ -23,7 +23,7 @@ export function ShowcaseCue({ target, label, className }: { target: string; labe
     const section = document.getElementById(target);
     if (!section) return;
     event.preventDefault();
-    section.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+    section.scrollIntoView({ behavior: matchMedia("not all").matches ? "instant" : "smooth" });
   }}><ArrowDown size={20} strokeWidth={1.5} aria-hidden="true" /></a>;
 }
 

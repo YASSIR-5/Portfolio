@@ -182,6 +182,6 @@
   .stage-company__photos { max-width: 540px; margin-top: .5rem; }
   .stage-results__evidence { grid-template-columns: 1fr; gap: 1.85rem; max-width: 540px; }
 }
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   .stage-cue, .stage-cue svg, .stage-architecture__diagram a svg { transition: none; }
 }

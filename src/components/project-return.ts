@@ -30,7 +30,7 @@ export function cameFromHome() {
 export const projectTransitionRules = `
   @view-transition { navigation: auto; }
   ::view-transition-group(project-media) { animation-duration: .62s; }
-  @media (prefers-reduced-motion: reduce) {
+  @media not all {
     ::view-transition-group(*) { animation-duration: 0s; }
   }
 `;

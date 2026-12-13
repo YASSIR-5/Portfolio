@@ -8,7 +8,7 @@ export function useShowcaseMotion(ref: RefObject<HTMLDivElement | null>) {
     gsap.registerPlugin(ScrollTrigger);
     const select = gsap.utils.selector(ref.current);
     const motion = gsap.matchMedia();
-    motion.add("(prefers-reduced-motion: no-preference)", () => {
+    motion.add("all", () => {
       gsap.timeline({ defaults: { ease: "power3.out" } })
         .fromTo(select("[data-hero-art] img"), { scale: 1.055, opacity: .25 }, { scale: 1, opacity: 1, duration: 1.03 }, 0)
         .fromTo(select("[data-showcase-hero] [data-masked]"), { yPercent: 110 }, { yPercent: 0, duration: .73, stagger: .08 }, .09)

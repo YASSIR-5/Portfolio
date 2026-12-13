@@ -20,7 +20,7 @@ type Drag = {
   dragging: boolean;
 };
 
-const reducedMotion = "(prefers-reduced-motion: reduce)";
+const reducedMotion = "not all";
 const maxIndex = websiteProjects.length - 1;
 const clamp = (value: number) => Math.min(Math.max(value, 0), maxIndex);
 
@@ -75,7 +75,7 @@ export default function Freelance() {
     }
     element.addEventListener("wheel", wheel, { passive: false });
     const media = gsap.matchMedia();
-    media.add("(prefers-reduced-motion: no-preference)", () => {
+    media.add("all", () => {
       gsap.timeline({ defaults: { ease: "power3.out" } })
         .fromTo(hero.querySelectorAll("[data-web-title]"), { yPercent: 105 }, { yPercent: 0, duration: .71, stagger: .08 })
         .fromTo(element, { clipPath: "inset(5% 0% 12%)", opacity: .56, y: 22 },

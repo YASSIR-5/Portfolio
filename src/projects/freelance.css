@@ -126,6 +126,6 @@
   .web-slide img { object-fit: cover; object-position: 50% 50%; }
   .web-carousel__controls { margin-top: clamp(25px, 6vh, 60px); }
 }
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   .web-slide img, .web-slide h2 svg, .web-carousel__controls button { transition: none; }
 }

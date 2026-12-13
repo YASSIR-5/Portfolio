@@ -23,7 +23,7 @@ export function PlaceholderBrowser({ mobile = false, variant = 0 }: { mobile?: b
 
 const defaultProject: ProjectSlug = "eniac";
 const isDesktop = () => window.matchMedia(homeDesktop).matches;
-const reducedQuery = "(prefers-reduced-motion: reduce)";
+const reducedQuery = "not all";
 
 function renderSelection(region: HTMLElement, slug: ProjectSlug, desktop: boolean, timeline?: gsap.core.Timeline) {
   function change(target: HTMLElement | null, property: string, value: number, duration: number, ease: string, start = 0) {

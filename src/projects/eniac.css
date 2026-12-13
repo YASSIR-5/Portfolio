@@ -200,7 +200,7 @@
 }
 .eniac-assembly__alternative dt { color: var(--gold); font-weight: 670; }
 .eniac-assembly__alternative dd { line-height: 1.5; }
-@media (prefers-reduced-motion: no-preference) {
+@media all {
   .eniac-engineering:not(:has(.eniac-assembly[data-status="fallback"])) .eniac-assembly__alternative { display: none; }
 }
 
@@ -333,7 +333,7 @@
   .eniac-assembly__alternative dl > div { grid-template-columns: 1fr; gap: .3rem; }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media not all {
   .eniac-repo svg { transition: none; }
   .eniac-assembly__progress,
   .eniac-assembly__leader { display: none; }

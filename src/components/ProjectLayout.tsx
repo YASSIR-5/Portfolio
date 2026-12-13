@@ -14,7 +14,7 @@ export function ProjectHero({ slug, label, title, lead, image, alt, children }: 
     if (slug !== "bleu" && slug !== "erasmus") return;
     const element = hero.current;
     const picture = element?.querySelector(".project-hero-image > img");
-    if (!element || !picture || !matchMedia("(min-width: 761px) and (prefers-reduced-motion: no-preference)").matches) return;
+    if (!element || !picture || !matchMedia("(min-width: 761px)").matches) return;
     let active = true;
     let dispose: (() => void) | undefined;
     Promise.all([import("gsap"), import("gsap/ScrollTrigger")]).then(([{ gsap }, { ScrollTrigger }]) => {
