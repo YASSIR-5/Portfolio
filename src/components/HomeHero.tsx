@@ -30,7 +30,7 @@ const armEntrance = `try {
     document.adoptedStyleSheets = [...document.adoptedStyleSheets, opening];
     const release = () => { document.adoptedStyleSheets = document.adoptedStyleSheets.filter(sheet => sheet !== opening); };
     window.addEventListener("${readyEvent}", release, {once:true});
-    setTimeout(release, 2500);
+    setTimeout(release, 1500);
   }
 } catch {}`;
 
@@ -55,7 +55,7 @@ export default function HomeHero() {
       } catch {
         // The layout remains available when session storage is disabled.
       }
-      const time = gsap.timeline({ defaults: { ease: "power3.out" } });
+      const time = gsap.timeline({ defaults: { ease: "power3.out" } }).timeScale(1.3);
       if (first) {
         time.fromTo(select(".home-hero__plate-mask"), { clipPath: "inset(0% 0% 100% 0%)", scale: 1.04 }, { clipPath: "inset(0% 0% 0% 0%)", scale: 1, duration: 0.7 }, 0)
           .fromTo(select(".home-hero__portrait-enter"), { "--portrait-reveal": "0%", y: 29, opacity: 0 }, { "--portrait-reveal": "113%", y: 0, opacity: 1, duration: 0.9 }, 0.3)
