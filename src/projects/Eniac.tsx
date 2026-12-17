@@ -13,13 +13,14 @@ import {
   activeMoment, components, eniacCover, eniacMedia, eniacRepository, introduction,
   prototypePhotos, voiceSteps, type Moment,
 } from "./eniac-content";
+import { loadEniacModel } from "./eniac-model";
 import "./eniac.css";
 
-const Canvas = dynamic(() => import("./EniacAssemblyCanvas"), { ssr: false });
+const loadCanvas = () => import("./EniacAssemblyCanvas");
+const Canvas = dynamic(loadCanvas, { ssr: false });
 const motionAllowed = "all";
 const engineeringTitle = copy("Pensé dans les moindres détails.", "Designed down to the details.");
 const assembledTitle = copy("Des composants à un système complet.", "From individual components to a complete system.");
-const modelLabel = copy("Fusion V3 · Références électroniques", "Fusion V3 · Electronics fit references");
 
 class CanvasFallback extends Component<{ children: ReactNode; onFailure: () => void }, { failed: boolean }> {
   state = { failed: false };
@@ -59,15 +60,20 @@ function Engineering({ language }: { language: Language }) {
     const pinned = stage.current;
     if (!element || !pinned) return;
     gsap.registerPlugin(ScrollTrigger);
+    if ("WebGL2RenderingContext" in window) {
+      void loadCanvas().catch(() => undefined);
+      void loadEniacModel().catch(() => undefined);
+    }
     const media = gsap.matchMedia();
     media.add(motionAllowed, () => {
       pinned.dataset.motion = "true";
+      // Fetch and initialize the renderer while the hero is still visible.
       const observer = new IntersectionObserver(([entry]) => {
         if (!entry.isIntersecting) return;
         observer.disconnect();
         if ("WebGL2RenderingContext" in window) setRequestModel(true);
         else onFailure();
-      }, { rootMargin: "0px 0px -14% 0px" });
+      }, { rootMargin: `${Math.ceil(window.innerHeight * 1.75)}px 0px` });
       observer.observe(element);
       const playhead = { value: 0 };
       let rendered: Moment = "assembled";
@@ -129,7 +135,6 @@ function Engineering({ language }: { language: Language }) {
       <div className="eniac-assembly__editorial" ref={notes}>
         <AssemblyNotes language={language} moment={active} />
       </div>
-      <p className="eniac-assembly__source">{modelLabel[language]}</p>
       <div className="eniac-assembly__progress" aria-hidden="true" />
     </div>
     <div className="eniac-assembly__alternative">
@@ -181,6 +186,7 @@ export default function Eniac() {
   }, []);
 
   return <div className="eniac-showcase" ref={route}>
+    <link rel="preload" href={`${eniacMedia}eniac-v3-showcase.glb`} as="fetch" crossOrigin="anonymous" />
     <style>{projectTransitionRules}</style>
     <ShowcaseBack />
 

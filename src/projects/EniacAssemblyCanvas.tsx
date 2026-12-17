@@ -8,6 +8,7 @@ import {
 } from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { activeMoment, assemblyParts, components, eniacMedia, viewpoints } from "./eniac-content";
+import { loadEniacModel } from "./eniac-model";
 
 type Props = {
   frame: RefObject<number>;
@@ -73,17 +74,13 @@ function Assembly({ frame, redraw, leader, point, onLoad }: Props) {
     let owned: Group | undefined;
     let face: Texture | undefined;
     let originalGlass: Material | Material[] | undefined;
-    const abort = new AbortController();
-    const resource = `${eniacMedia}eniac-v3-showcase.glb`;
     const canvas = gl.domElement;
     const lostContext = () => { if (active) onLoad(false); };
     canvas.addEventListener("webglcontextlost", lostContext);
     redraw.current = invalidate;
     void (async () => {
       try {
-        const response = await fetch(resource, { signal: abort.signal });
-        if (!response.ok) throw Error("ENIAC assembly unavailable");
-        const gltf = await new GLTFLoader().parseAsync(await response.arrayBuffer(), eniacMedia);
+        const gltf = await new GLTFLoader().parseAsync(await loadEniacModel(), eniacMedia);
         owned = gltf.scene;
         if (!active) {
           release(owned);
@@ -113,7 +110,6 @@ function Assembly({ frame, redraw, leader, point, onLoad }: Props) {
     })();
     return () => {
       active = false;
-      abort.abort();
       redraw.current = null;
       canvas.removeEventListener("webglcontextlost", lostContext);
       if (owned) release(owned);

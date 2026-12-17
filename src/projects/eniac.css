@@ -161,8 +161,7 @@
   max-width: 30ch;
   margin-top: 1rem;
 }
-.eniac-eyebrow,
-.eniac-assembly__source {
+.eniac-eyebrow {
   color: #dfc59c;
   font-size: .73rem;
   font-weight: 720;
@@ -170,13 +169,6 @@
   text-transform: uppercase;
 }
 .eniac-eyebrow { margin-bottom: 1rem; }
-.eniac-assembly__source {
-  position: absolute;
-  bottom: 27px;
-  right: 3.6vw;
-  letter-spacing: .1em;
-  font-size: .68rem;
-}
 .eniac-assembly__progress {
   position: absolute;
   inset: auto 0 0;
@@ -321,7 +313,6 @@
   .eniac-assembly__editorial { inset: auto var(--gutter) 7.1%; width: auto; }
   .eniac-assembly__editorial .eniac-assembly__heading { font-size: clamp(2.25rem, 8vw, 4.6rem); }
   .eniac-assembly__description { max-width: 42ch; margin-top: .48rem; }
-  .eniac-assembly__source { bottom: 14px; right: var(--gutter); font-size: .57rem; }
   .eniac-voice { grid-template-columns: 1fr; gap: 36px; }
   .eniac-voice__interface { width: min(77%, 420px); }
   .eniac-voice__flow li { font-size: clamp(.68rem, 2.8vw, .96rem); gap: 5px; align-items: flex-start; }

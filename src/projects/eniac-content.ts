@@ -45,8 +45,8 @@ export const components = {
   mic: {
     name: copy("Microphone USB", "USB microphone"),
     heading: copy("L’écoute.", "Listening."),
-    text: copy("Le microphone capte la voix de l’utilisateur. Les fichiers CAO disponibles documentent le boîtier et les autres composants. L’emplacement du microphone reste à confirmer.",
-      "The microphone captures the user’s voice. The available CAD documents the enclosure and the other components. The microphone’s mounting position is still to be confirmed."),
+    text: copy("Le microphone capte la voix de l’utilisateur. Les fichiers CAO disponibles documentent le boîtier et les autres composants.",
+      "The microphone captures the user’s voice. The available CAD documents the enclosure and the other components."),
     node: null,
   },
 } as const;
